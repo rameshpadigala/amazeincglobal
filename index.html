@@ -6,7 +6,7 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
     <meta content="" name="description">
-        
+
     <link href="img/common/favicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -25,7 +25,63 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
     <style>
-        
+        .cta-buttons {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .services-btn {
+            background: #336699;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            width: 26%;
+            padding: 5px;
+        }
+
+        .products-btn {
+            background: #a1bf36;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            width: 26%;
+            padding: 5px;
+        }
+
+        .home-head-section {
+            text-align: center;
+            margin-top: 105px;
+            /*padding: 100px;*/
+        }
+
+        .head-font {
+            color: grey;
+            letter-spacing: 3.5px;
+            font-size: 12px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .heading-font {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            color: black;
+            font-size: 35px;
+            font-weight: 700;
+        }
+
+        .home-para {
+            color: grey;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
     </style>
 </head>
 
@@ -69,27 +125,26 @@
         </div>
     </header>
 
-    <main style="margin-top:110px;">
-        <div class="container-fluid">
-           
+    <div class="row">
+        <div class="col-3"></div>
+        <div class="col-6 home-head-section">
+
+            <label class="head-font">BRING TECHNOLOGY AND THE FUTURE CLOSER WITH AMAZE ONE USA.</label>
+            <h1><b class="heading-font">Best Digital Marketing & Software<br /> Company in the USA</b></h1>
+            <div>
+                <p class="home-para">
+                    Exploring new technologies, we empower our clients and businesses <br />of all sizes and deliver innovative solutions.
+                    We create tech products <br />and services that are seamless to our clients' visions.
+                </p>
+            </div>
+            <div class="cta-buttons">
+                <button class="services-btn">Check Our Amazing Services</button>
+                <button class="products-btn">Amaze One's SaaS Products</button>
+            </div>
+
         </div>
-    </main>
-    <br /><br /><br />
-    <footer id="footer">
-       
-    </footer>
-
-    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-    <!-- Uncomment below i you want to use a preloader -->
-    <div id="preloader"></div>
-
-    <!-- Template Main Javascript File -->
-    <script src="js/main.js"></script>
-
-    <script>
-        document.getElementById("year").innerHTML = new Date().getFullYear();
-    </script>
+        <div class="col-3"></div>
+    </div>
 
 </body>
 </html>
