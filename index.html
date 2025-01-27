@@ -142,17 +142,27 @@
             margin: 0 10px;
         }
 
-            .nav-menu li a {
-                color: #000;
-                transition: color 0.3s;
+        .nav-menu li a {
+            color: #000;
+            transition: color 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            .showinweb {
+                display: none !important;
             }
+            .showinmob {
+                display: block !important;
+            }
+        }
+
     </style>
 </head>
 
 <body>
     <header>
         <div class="container-fluid">
-            <div class="row header-bar">
+            <div class="row header-bar showinweb">
                 <div class="col-1 mt-2">
                     <div id="logo" class="pull-left">
                         <a href="index.html">
@@ -182,6 +192,11 @@
                     <!--<a href="#" class="btn">Enquire Now</a>-->
 
                 </div>
+            </div>
+
+
+            <div class="showinmob">
+
             </div>
         </div>
     </header>
