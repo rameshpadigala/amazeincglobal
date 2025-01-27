@@ -26,31 +26,29 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f9f9f9;
-            color: #333;
+            /*background-color: #f9f9f9;*/
+            color: #333;           
         }
-
-        .container {
-            padding: 20px;
-            text-align: center;
-            background: linear-gradient(to bottom right, #f9fdd7, #fff);
+        h6{
+            text-align:start;
+            color:grey;
         }
-
         h1 {
             font-size: 2rem;
             color: #333;
+            text-align: start;
+        }
+        h2{
+            text-align:center;
         }
 
-            h1 span {
-                color: #0073e6;
-            }
-
         p {
-            font-size: 1rem;
-            color: #555;
-            margin: 15px 0;
+            color: var(--00-neutral-600, #6A7682);
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 27px;
+            letter-spacing: 0.5px;
+            text-align: start;
         }
 
         .buttons {
@@ -83,6 +81,23 @@
             .services:hover {
                 background-color: #76c776;
             }
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            animation: marquee 10s linear infinite;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
     </style>
 </head>
 <body>
@@ -121,23 +136,27 @@
     </header>
     <main style="margin-top:100px;">
         <div class="container-fluid">
-            <div class="container">
-                <h1>WHAT DRIVES US</h1>
-                <h1>Amaze One: <span>We are Tech pioneers</span> crafting IT excellence across the USA for sustainable business growth.</h1>
-                <p>
-                    We are the visionary pioneers, crafting innovative solutions with our cutting-edge IT products & services for businesses & enterprises. We empower organisations to conquer the digital realm with our Digital Marketing Solutions.
-                </p>
-                <div class="buttons">
-                    <a href="reach-us.html" class="products">Products</a>
-                    <a href="#" class="services">Services</a>
+            <div class="row" style=" background: linear-gradient(to bottom right,#fff,#f9fdd7);">
+                <div class="col-lg-8" style="margin-top: 100px;">
+                    <h6>WHAT DRIVES US</h6>
+                    <h1><b>Amaze One:We are Tech pioneerscrafting IT excellence across the USA for sustainable business growth.</b></h1>
+                    <p>
+                        We are the visionary pioneers, crafting innovative solutions with our cutting-edge IT products & services for businesses & enterprises. We empower organisations to conquer the digital realm with our Digital Marketing Solutions.
+                    </p>
+                    <div class="buttons">
+                        <a href="saas-products.html" class="products">Products</a>
+                        <a href="#" class="services">Services</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
                 </div>
             </div>
+            <h2><b>Trusted by over 100+ startups and business</b></h2>
+            <marquee behavior="scroll" direction="left">
+                <img src="img/about-us/aboutus-logo 1.png" />
+            </marquee>
         </div>
     </main>
-    <br /><br /><br />
-    <footer id="footer">
-    </footer>
-   
 </body>
 </html>
 
