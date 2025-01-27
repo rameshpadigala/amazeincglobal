@@ -115,40 +115,220 @@
             border-radius: 5px;
             color: white;
         }
+         
+        header {
+            background: #fff !important;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1) !important;
+            position: fixed !important;
+            top: 0;
+            width: 100% !important;
+            z-index: 1000 !important;
+        }
+
+        .showinweb {
+            display: block !important;
+        }
+
+        .showinmob {
+            display: none !important;
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            height: 100px;
+            padding: 0 15px;
+        }
+
+        #logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            margin-right: 20px;
+        }
+
+            #logo img {
+                height: 50px;
+                width: auto;
+            }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 20px;
+            flex-grow: 1;
+        }
+
+            .nav-menu li {
+                font-size: 14px;
+                font-weight: bold;
+                text-transform: capitalize;
+                margin: 0 10px;
+            }
+
+                .nav-menu li a {
+                    color: #000;
+                    transition: color 0.3s;
+                }
+
+        .enquire-now {
+            background: #336699;
+            color: white;
+            width: 145px;
+            height: 42px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: auto;
+        }
+
+        .dropdown a {
+            position: relative;
+            padding-right: 10px;
+        }
+
+            .dropdown a::after {
+                content: '▼';
+                font-size: 10px;
+                margin-left: 5px;
+            }
+
+        .dropdown-container {
+            position: relative;
+        }
+
+        .navbar-toggler {
+            cursor: pointer;
+        }
+
+        #dropdownMenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+            #dropdownMenu ul {
+                list-style-type: none;
+                padding: 0;
+                margin: 0;
+            }
+
+                #dropdownMenu ul li {
+                    padding: 10px 15px;
+                }
+
+                    #dropdownMenu ul li a {
+                        color: #333;
+                        text-decoration: none;
+                    }
+
+        @media only screen and (max-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            #dropdownMenu {
+                display: block;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .showinweb {
+                display: block !important;
+            }
+
+            .showinmob {
+                display: none !important;
+            }
+        }
+
     </style>
 </head>
 <body>
-    <header id="header">
+    <header>
         <div class="container-fluid">
-            <div id="logo" class="pull-left">
-                <a href="index.html">
-                    <img src="img/common/logo.png" style="width: auto; height: 100px; padding: 5%;" />
-                </a>
+            <div class="showinweb">
+
+
+                <div class="row header-bar">
+                    <div class="col-1 mt-2">
+                        <div id="logo" class="pull-left">
+                            <a href="index.html">
+                                <img src="img/common/logo.png" alt="Logo" />
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-9" style="display: flex; justify-content: center;">
+                        <nav id="nav-menu-container">
+                            <ul class="nav-menu">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about-us.html">About Us</a></li>
+                                <li class="dropdown">
+                                    <a href="#">Products</a>
+                                </li>
+                                <li class="dropdown">
+                                    <a href="#">Services</a>
+                                </li>
+                                <li><a href="careers.html">Careers</a></li>
+                                <li><a href="reach-us.html">Reach Us</a></li>
+                                <li><a href="blogs.html">Blogs</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-2 mt-4">
+                        <button class="enquire-now"> Enquire Now</button>
+
+                    </div>
+                </div>
             </div>
-            <nav id="nav-menu-container">
-                <ul class="nav-menu">
-                    <li class="menu-active">
-                        <a href="Home.html" style=" font-size: 18px;">
-                            HOME
-                        </a>
-                    </li>
-                    <li class="menu-active">
-                        <a href="about-us.html" style=" font-size: 18px;">
-                            About US
-                        </a>
-                    </li>
-                    <li class="menu-active">
-                        <a href="products.html" style=" font-size: 18px;">
-                            PRODUCTS
-                        </a>
-                    </li>
-                    <li class="menu-active">
-                        <a href="reach-us.html" style=" font-size: 18px;">
-                            REACH US
-                        </a>
-                    </li>
-                </ul>
-            </nav>
+
+            <div class="showinmob">
+
+
+                <div class="row header-bar">
+                    <div class="col-1">
+                        <div id="logo" class="pull-left">
+                            <a href="index.html">
+                                <img src="img/common/logo.png" alt="Logo" />
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-10" style="display: flex; justify-content: flex-end;">
+                        <div class="dropdown-container">
+                            <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
+                            <div id="dropdownMenu" class="dropdown-menu">
+                                <ul>
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="about-us.html">About Us</a></li>
+                                    <li><a href="#">Products</a></li>
+                                    <li><a href="#">Services</a></li>
+                                    <li><a href="careers.html">Careers</a></li>
+                                    <li><a href="reach-us.html">Reach Us</a></li>
+                                    <li><a href="blogs.html">Blogs</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-1 mt-2"></div>
+                </div>
+            </div>
         </div>
     </header>
 
