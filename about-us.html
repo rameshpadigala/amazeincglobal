@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <title>Amaze One</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
 
     <link href="img/common/favicon.png" rel="icon">
 
@@ -28,11 +30,32 @@
         }
 
         h2 {
+            font-size: 2rem;
             text-align: center;
+        }
+
+        .stats-section h2 {
+            font-size: 3rem;
+            text-align: center;
+            font-weight: 600;
         }
 
         label {
             letter-spacing: 1px;
+        }
+
+        .card label {
+            font-weight: 700;
+            letter-spacing: 1px;
+            display:flex;
+        }
+
+        .submibtn {
+            background-color: #4173ae;
+            border: 3px solid #4173ae;
+            padding: 1%;
+            border-radius: 5px;
+            color: white;
         }
 
         p {
@@ -70,87 +93,24 @@
             }
         }
 
-
-
-        .boxcontainer {
-            display: flex;
-            background-color: #2c3e50;
+        .card {
+            padding: 2%;
         }
 
-        .contact-info {
-            width: 40%;
-            padding: 20px;
+        .middiv {
+            color: #fff;
+            text-align: start;
         }
 
-            .contact-info h2 {
-                color: #a6ce39;
-            }
-
-            .contact-info p {
-                font-size: 16px;
-                margin-bottom: 20px;
-            }
-
-            .contact-info .details {
-                display: flex;
-                align-items: center;
-                margin-bottom: 15px;
-            }
-
-                .contact-info .details img {
-                    width: 20px;
-                    margin-right: 10px;
-                }
-
-        .contact-form {
-            width: 60%;
-            padding: 20px;
+        form {
+            color: #fff;
         }
 
-            .contact-form label {
-                font-size: 16px;
-                display: block;
-                margin-top: 10px;
-            }
-
-            .contact-form input, .contact-form textarea {
-                width: 100%;
-                padding: 10px;
-                margin-top: 5px;
-                border: none;
-                border-radius: 5px;
-            }
-
-            .contact-form button {
-                background-color: #5cacee;
-                color: white;
-                padding: 10px 20px;
-                border: none;
-                border-radius: 5px;
-                font-size: 16px;
-                cursor: pointer;
-                margin-top: 10px;
-            }
-
-        .country-list {
-            list-style: none;
-            padding: 0;
+        .forminput {
+            width: 90%;
+            padding: 2%;
+            border-radius: 5px;
         }
-
-            .country-list li {
-                background-color: white;
-                color: black;
-                padding: 10px;
-                margin-bottom: 5px;
-                display: flex;
-                justify-content: space-between;
-                border-radius: 5px;
-                cursor: pointer;
-            }
-
-                .country-list li.active {
-                    border-left: 5px solid #a6ce39;
-                }
 
         header {
             background: #fff;
@@ -242,6 +202,24 @@
             .showinmob {
                 display: none !important;
             }
+        }
+
+        .stats-section {
+            background-color: #a3c038;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .stat-box img {
+            margin-bottom: 25px;
         }
     </style>
 </head>
@@ -352,49 +330,116 @@
                 <h2>Delivering Exceptional Digital Solutions</h2>
                 <img style="width:100%" src="img/about-us/aboutus2.png" />
             </div>
+
+            <div>
+                <div class="row" style="background-color: #2c3e50;">
+                    <div class="col-lg-2 mt-4">
+                        <div class="row">
+                            <div class="col-lg-12 card">
+                                <label>INDIA<img style="width:13%;margin-left:auto;" src="img/about-us/india.png" /></label>
+                            </div>
+                            <div class="col-lg-12 mt-4 card">
+                                <label>PHILLIPINES<img style="width: 13%; margin-left: auto;" src="img/about-us/phillipines.png" /></label>
+                            </div>
+                            <div class="col-lg-12 mt-4 card">
+                                <label>SINGAPORE<img style="width: 13%; margin-left: auto;" src="img/about-us/singapore.png" /></label>
+                            </div>
+                            <div class="col-lg-12 mt-4 card">
+                                <label>SOUTH AFRICA<img style="width: 13%; margin-left: auto;" src="img/about-us/south-africa.png" /></label>
+                            </div>
+                            <div class="col-lg-12 mt-4 card">
+                                <label>USA <img style="width: 13%; margin-left: auto;" src="img/about-us/united-states-of-america.png" /></label>
+                            </div>
+                            <div class="col-lg-12 mt-4 card">
+                                <label>UAE <img style="width: 13%; margin-left: auto;" src="img/about-us/united-arab-emirates.png" /></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 mt-4 ms-5 middiv">
+                        <label><b>Contact Us</b></label>
+                        <h1 style="color: #A1BF36"><b>Get in Touch with us Today!</b></h1>
+                        <label>We provide a complete services for all your HRMS needs. We would love to hear from you…. Here’s how you can reach us!</label>
+                        <div class="mt-4">
+                            <div class="mt-3">
+                                <span><img src="img/about-us/mail.png" /></span> <label class="ms-3"> info@amazeincglobal.com</label><br />
+                            </div>
+                            <div class="mt-2">
+                                <span><img src="img/about-us/location.png" style="margin-bottom:30px" /></span> <label class="ms-3">Axis Thillai, 547, First floor, 9th Cross Rd, 3rd Phase,JP Nagar,<br /> Bangalore, India, Karnataka</label><br />
+                            </div>
+                            <div class="mt-2">
+                                <span><img src="img/about-us/phone.png" /></span> <label class="ms-3">+91 8792146879</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-4">
+                        <form>
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <label>Full Name *</label><br />
+                                    <input class="forminput" type="text" placeholder="Enter Name" required>
+                                </div>
+                                <div class="col-lg-12">
+                                    <label>Email Address *</label><br />
+                                    <input class="forminput" type="email" placeholder="Enter Email" required>
+                                </div>
+                                <div class="col-lg-12">
+                                    <label>Phone No *</label><br />
+                                    <input class="forminput" type="tel" placeholder="Enter Phone" required>
+                                </div>
+                                <div class="col-lg-12">
+                                    <label>Message</label><br />
+                                    <textarea class="forminput" rows="4" placeholder="Type something..."></textarea>
+                                </div>
+                                <div class="col-lg-12">
+                                    <button class="submibtn mt-1" style="color:#fff;margin-bottom:10px">Send Enquiry</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="boxcontainer">
-            <div class="contact-info">
-                <h2>Get in Touch with us Today!</h2>
-                <p>We provide complete services for all your HRMS needs. We would love to hear from you. Here’s how you can reach us:</p>
-                <ul class="country-list">
-                    <li class="active">INDIA <img src="india.png" width="20"></li>
-                    <li>PHILIPPINES <img src="philippines.png" width="20"></li>
-                    <li>SINGAPORE <img src="singapore.png" width="20"></li>
-                    <li>SOUTH AFRICA <img src="southafrica.png" width="20"></li>
-                    <li>USA <img src="usa.png" width="20"></li>
-                    <li>UAE <img src="uae.png" width="20"></li>
-                </ul>
-                <div class="details">
-                    <img src="email-icon.png">
-                    <span>info@amazeincglobal.com</span>
+        <div class="stats-section">
+            <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
+            <h2>Help Business Grow Faster than Ever</h2>
+            <div class="stats-container mt-5">
+                <div class="stat-box">
+                    <h2>9</h2>
+                    <span><img src="img/about-us/rocket_launch.png"> <label>Years in <br /> Business</label></span>
                 </div>
-                <div class="details">
-                    <img src="location-icon.png">
-                    <span>Axis Thillai, 547, First floor, 9th Cross Rd, 3rd Phase, JP Nagar, Bangalore, India, Karnataka</span>
+                <div class="stat-box">
+                    <h2>200+</h2>
+                    <span> <img src="img/about-us/smile.png"></span><label>Retaining <br /> Customers</label>
                 </div>
-                <div class="details">
-                    <img src="phone-icon.png">
-                    <span>+91 8792146879</span>
+                <div class="stat-box">
+                    <h2>80</h2>
+                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>200</h2>
+                    <span><img src="img/about-us/web.png"></span><label>Web Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>120</h2>
+                    <span><img src="img/about-us/award.png"> <label>Amazing <br /> Amazeians</label></span>
                 </div>
             </div>
-            <div class="contact-form">
-                <form>
-                    <label>Full Name *</label>
-                    <input type="text" placeholder="Enter Name" required>
-
-                    <label>Email Address *</label>
-                    <input type="email" placeholder="Enter Email" required>
-
-                    <label>Phone No *</label>
-                    <input type="tel" placeholder="Enter Phone" required>
-
-                    <label>Message</label>
-                    <textarea rows="4" placeholder="Type something..."></textarea>
-
-                    <button type="submit">Send Enquiry</button>
-                </form>
+        </div>
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
+            <div class="col-12 col-md-4 text-center mb-3 mb-md-0" style="background-image: url('img/common/Frame 2383.png');width:30% ">
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
             </div>
+            <div class="col-12 col-md-8 text-center text-md-start" style="margin-left:40px">
+                <p style="color:#fff">CONNECT WITH US</p>
+                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <label class="mt-2" style="color:#fff">
+                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    you need to set the right goals - and the tools you need.
+                </label><br />
+                <button class="submibtn mt-3" style="color:#fff"><img src="img/about-us/Send.png" />Send Enquiry</button>
+
+            </div>
+
         </div>
     </main>
 </body>
