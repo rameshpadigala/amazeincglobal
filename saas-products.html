@@ -207,8 +207,133 @@
             .showinmob {
                 display: none !important;
             }
-        } 
-     
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .footer-logo {
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+
+            .footer-logo img {
+                width: 150px;
+                height: auto;
+                margin-bottom: 10px;
+            }
+
+            .footer-logo p {
+                font-size: 14px;
+                color: #666;
+            }
+
+        .footer-links {
+            min-width: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+            .footer-links h3 {
+                color: #476D9D;
+                font-size: 20px;
+                font-weight: 700;
+            }
+
+            .footer-links ul {
+                list-style: none;
+                padding: 0;
+            }
+
+            .footer-links li {
+                margin-bottom: 8px;
+            }
+
+                .footer-links li a {
+                    font-size: 14px;
+                    color: #6A7682;
+                    text-decoration: none;
+                }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            gap: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+            .social-icons a:hover {
+                color: #007bff;
+            }
+
+        .footer-txt {
+            color: #6A7682;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+        }
+
+        @media only screen and (min-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .showinweb {
+                display: block !important;
+            }
+
+            .showinmob {
+                display: none !important;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                margin-top: 20px;
+            }
+        }
 
     </style>
 </head>
@@ -381,7 +506,57 @@
             </div>
         </div>
     </main>
-    <footer id="footer">
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/common/logo.png" alt="Amaze One Logo">
+                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Popular Services</h3>
+                <ul>
+                    <li><a href="#">Mobile App Development</a></li>
+                    <li><a href="#">Amaze Starter Kit</a></li>
+                    <li><a href="#">Web App Development</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Popular Products</h3>
+                <ul>
+                    <li><a href="#">digiFMS</a></li>
+                    <li><a href="#">digiCMS</a></li>
+                    <li><a href="#">digiPM</a></li>
+                    <li><a href="#">digiOffice</a></li>
+                    <li><a href="#">digiLMP</a></li>
+                    <li><a href="#">digiHospital</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#"><img src="/img/icons/ic-facebook.svg" /></a>
+                <a href="#"><img src="/img/icons/ic-insta.svg" /></a>
+                <a href="#"><img src="/img/icons/ic-linkedin.svg" /></a>
+                <a href="#" class="footer-txt">Terms of Service</a>
+                <a href="#" class="footer-txt">Privacy Policy</a>
+                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+            </div>
+
+        </div>
     </footer>
+
 </body>
 </html>
