@@ -127,7 +127,6 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
             /*height: 100px;*/
             padding: 0 15px;
         }
@@ -154,31 +153,7 @@
             text-transform: capitalize;
             margin: 0 10px;
         }
-        .frame2label {
-            color: #6a7682;
-            font-size: 10px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: normal;
-            letter-spacing: 3.5px;
-            text-transform: uppercase;
-        }
-        .frame2heading {
-            color: Black;
-            font-size: 32px;
-            font-style: normal;
-            font-weight: 700;
-            line-height: normal;
-            letter-spacing: 0.25px;
-        }
-        .frame-para {
-            color: #6a7682;
-            font-size: 15px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: 27px;
-            letter-spacing: 0.5px;
-        }
+
             .nav-menu li a {
                 color: #000;
                 transition: color 0.3s;
@@ -216,7 +191,9 @@
         }
 
         .homeimg {
-            width: 100%;
+            max-width: 100%;
+            height: auto;
+            display: block;
         }
 
         .framebg {
@@ -250,9 +227,11 @@
             top: 0;
             width: 100%;
             z-index: 1000;
+            display: flex;
+            justify-content: center;
         }
 
-         
+
         .container {
             width: 100%;
             padding-right: 15px;
@@ -267,12 +246,12 @@
             justify-content: center;
         }
 
-        
 
-        
+
+
         .digicard {
             max-width: 260px;
-            height: 290px; 
+            height: 290px;
             text-align: center;
             border: 1px solid #ddd;
             border-radius: 25px;
@@ -294,7 +273,7 @@
             }
 
 
-        
+
 
         @media (max-width: 576px) {
             .digicard {
@@ -335,6 +314,7 @@
             margin-left: 95px;
             margin-top: 10px;
         }
+
         .cardlabel {
             color: var(--amaze-one-brand-colors-primary-1, #476D9D);
             text-align: center;
@@ -349,15 +329,15 @@
 
 
 
-         
+
         .mobile-view-container {
             display: none;
         }
 
-        
+
         @media (max-width: 768px) {
             .mobile-view-container {
-                display: block;  
+                display: block;
             }
 
                 .mobile-view-container .container {
@@ -424,12 +404,12 @@
                     margin-top: 10px;
                 }
 
-               
+
                 .mobile-view-container .nav-buttons {
                     display: flex;
                     position: absolute;
                     width: 100%;
-                    top: 50%;
+                    top: 60%;
                     transform: translateY(-50%);
                     justify-content: space-between;
                     padding: 0 15px;
@@ -456,13 +436,282 @@
 
 
         .webview-container {
-            display: block; 
+            display: block;
         }
 
-        
+
         @media (max-width: 768px) {
             .webview-container {
-                display: none;  
+                display: none;
+            }
+        }
+
+
+
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            overflow-x: hidden;
+        }
+
+
+        .main-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        .text-section {
+            flex: 1;
+            max-width: 50%;
+            padding: 20px;
+        }
+
+            .text-section h2 {
+                font-size: 28px;
+                color: #333;
+            }
+
+            .text-section p {
+                font-size: 16px;
+                color: #555;
+            }
+
+
+        .services {
+            margin-top: 20px;
+        }
+
+        .service {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+
+        .service-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+
+
+        .service-content {
+            flex: 1;
+        }
+
+
+        .learn-more {
+            padding: 10px 20px;
+            background-color: #476d9d;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+
+
+        .image-section {
+            flex: 1;
+            max-width: 50%;
+            text-align: center;
+        }
+
+            .image-section img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+
+        @media screen and (max-width: 768px) {
+            .main-wrapper {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .text-section, .image-section {
+                max-width: 100%;
+            }
+
+                .image-section img {
+                    height: auto;
+                }
+        }
+
+        .frame-background {
+            background-color: #2E3C4E;
+            padding: 2%;
+            height: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .frame-card {
+            background-color: #fff;
+            color: #333;
+            border-radius: 10px;
+            padding: 1%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            max-width: 300px;
+            margin: 10px;
+        }
+
+
+        .frame-icon {
+            width: 100%;
+            height: auto;
+            border-radius: 2px;
+        }
+
+        .frame-section {
+            color: #476D9D;
+            font-weight: 700;
+            font-size: 17px;
+            margin: 4% 0;
+        }
+
+        .frame-description {
+            color: #6A7682;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 24px;
+            letter-spacing: 0.5px;
+        }
+
+
+        @media (max-width: 768px) {
+            .frame-card {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .frame-card {
+                width: 30%;
+            }
+        }
+
+        .framelink {
+            border: none;
+            outline: none;
+            background: none;
+            color: #A1BF36;
+            text-align: left;
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .footer-logo {
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo img {
+            width: 150px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .footer-links {
+            min-width: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .footer-links h3 {
+            color: #476D9D;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        .footer-links li a {
+            font-size: 14px;
+            color: #6A7682;
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            gap: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+
+        .social-icons a:hover {
+            color: #007bff;
+        }
+
+        .footer-txt {
+            color: #6A7682;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                margin-top: 20px;
             }
         }
 
@@ -471,7 +720,7 @@
 
 <body>
     <header>
-        <div class="showinweb">
+        <div class="showinweb mt-3">
             <div class="header-bar">
                 <div id="logo">
                     <a href="index.html">
@@ -573,10 +822,10 @@
                     WE ARE THE BRIDGE TO SUCCESS, OUR SERVICES SEAMLESSLY CONNECT BUSINESS AND<br /> TECHNOLOGY.
 
                 </b>
-                <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label> 
-            </div> 
+                <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
+            </div>
         </div>
-        <div class="webview-container"> 
+        <div class="webview-container">
             <div class="container cardsrow">
                 <div class="row" style="gap: 20px; margin: -100px; ">
                     <div class="digicard">
@@ -641,78 +890,83 @@
                     </div>
                 </div>
                 <div class="nav-buttons">
-                    <img class="prev-btn" src="img/icons/prvtn.svg">
-                    <img class="next-btn" src="img/icons/nextbtn.svg"> 
+                    <img class="prev-btn" src="img/icons/prvtn.svg" style="width: 35px;">
+                    <img class="next-btn" src="img/icons/nextbtn.svg" style="width: 35px;">
                 </div>
+            </div>
+        </div>
+        <div class="main-wrapper" style=" margin-top: 10%">
+            <div class="text-section">
+                <label style="color: #6a7682; font-size: 12px; ">Elevate Your Business</label>
+                <h2 style="font-size: 34px;"><b>Unleashing Innovation and <br /> Efficiency</b></h2>
+                <p style="color: #6a7682; font-size: 18px ">Maximize Your Business Potential with our Expert IT Consulting.</p>
+                <div class="services">
+                    <div class="service">
+                        <img src="/img/index/websitecloud.png" alt="Website and Cloud Solutions" class="service-icon">
+                        <div class="service-content">
+                            <h3>Website and Cloud Solutions</h3>
+                            <p>We craft an extensive range of web design and development services and deploy web applications, as well as cloud-based solutions.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <img src="/img/index/mobile_development.png" alt="Mobile Development Icon" class="service-icon">
+                        <div class="service-content">
+                            <h3>Mobile Application Development</h3>
+                            <p>Our team creates seamless interfaces, designs, develops, and deploys constantly evolving mobile apps for iOS and Android platforms.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <img src="/img/index/applicationtest.png" alt="Application Testing" class="service-icon">
+                        <div class="service-content">
+                            <h3>Application Testing</h3>
+                            <p>Ensure flawless performance and exceptional quality with our application testing services. Your application's features work as intended.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="learn-more">Learn More<img class="cardbtmimg" src="img/icons/Icon Right.svg"></button>
+            </div>
+            <div class="image-section">
+                <img src="/img/index/frame2.png" alt="Business services">
             </div>
         </div>
 
 
-        <div class="row" style=" margin-top: 10%">
-            <div class="col-2"></div>
-            <div class="col-4">
+
+
+        <div class="row frame-background" style="display: flex; justify-content: center;">
+            <div class="col-3 frame-card">
+                <img src="img/index/digimartframe.png" class="frame-icon" />
                 <div>
-                    <label class="frame2label">Elevate Your Business</label><br>
-                    <b class="frame2heading"> Unleashing Innovation and Efficiency</b>
-                    <p class="frame-para">Maximize Your Business Potential with our Expert IT Consulting.</p>
+                    <h6 class="frame-section">Digitial Marketing</h6>
 
-                    <div class="buisnessTopic">
-                        <div>
-                            <img class="mainlistlastimg" src="img/home/undraw_browser_stats_re_j7wy 1.svg">
-                        </div>
-                        <div class="bussinesssubTopic">
-                            <b class="mainlistlabel">Website and Cloud Solutions</b>
-                            <p class="mainlistlabeltext">
-                                We craft an extensive range of web design and development services and deploy web applications, as well as cloud-based solutions.
-                            </p>
+                    <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>
+            </div>
 
-                        </div>
+            <div class="col-3 frame-card">
+                <img src="img/index/searchengineframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Search Engine Optimization</h6>
+                    <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>
+            </div>
 
-                    </div>
+            <div class="col-3 frame-card">
+                <img src="img/index/amazekitframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Amaze Starter Kitn</h6>
+                    <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
 
-                    <div class="buisnessTopic">
-                        <div>
-                            <img class="mainsecondlistimg" src="img/home/undraw_mobile_development_re_wwsn 1.png">
-
-                        </div>
-
-                        <div class="bussinesssubTopic">
-                            <b class="mainlistlabel">Mobile Application Development</b>
-                            <label class="mainlistlabeltext">
-                                Our team creates seamless interfaces, designs, develops, and deploys constantly evolving mobile apps for iOS and Android platforms.
-
-                            </label>
-                        </div>
-                    </div>
-                    <div class=" buisnessTopic">
-                        <div>
-                            <img class="mainlistimg" src="img/home/5052907_Artboard 1 copy 1.png">
-                        </div>
-                        <div class="bussinesssubTopic">
-                            <b class="mainlistlabel">Application Testing</b>
-                            <label class="mainlistlabeltext">
-                                Ensure flawless performance and exceptional quality with our application testing services. Your application's features work as intended.
-                            </label>
-                        </div>
-
-                    </div>
-
-                    <div>
-                        <button class="digicardbutton">Learn More <img class="cardbtmimg" src="img/icons/Icon Right.svg"></button>
-
-                    </div>
 
                 </div>
             </div>
-            <div class="col-4">
-                <img src="/img/index/frame2.png" style="width: 96%; height: auto; padding-top: 18%;" />
-            </div>
-            <div class="col-2"></div>
         </div>
 
-
-
-        <div class="row" style="background-color: #a1bf36; padding: 3%; margin-top: 10%">
+        <div class="row" style="background-color: #a1bf36; padding: 3%;">
             <div class="col-lg-12" style=" text-align: center; color: white;">
                 <h4>WE’RE ON A MISSION TO</h4>
                 <h2><b>Help Business Grow Faster than Ever</b></h2>
@@ -758,35 +1012,89 @@
 
     </main>
 
+    
 
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const wrapper = document.querySelector(".mobile-view-container .cards-wrapper");
-            const nextBtn = document.querySelector(".mobile-view-container .next-btn");
-            const prevBtn = document.querySelector(".mobile-view-container .prev-btn");
+        <footer>
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <img src="img/common/logo.png" alt="Amaze One Logo">
+                    <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+                </div>
 
-            if (wrapper && nextBtn && prevBtn) {
-                let currentIndex = 0;
+                <div class="footer-links">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blogs</a></li>
+                    </ul>
+                </div>
 
-                nextBtn.addEventListener("click", () => {
-                    const cards = document.querySelectorAll(".mobile-view-container .digicard");
-                    if (currentIndex < cards.length - 1) {
-                        currentIndex++;
-                        const offset = -currentIndex * wrapper.clientWidth;
-                        wrapper.style.transform = `translateX(${offset}px)`;
-                    }
-                });
+                <div class="footer-links">
+                    <h3>Popular Services</h3>
+                    <ul>
+                        <li><a href="#">Mobile App Development</a></li>
+                        <li><a href="#">Amaze Starter Kit</a></li>
+                        <li><a href="#">Web App Development</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                    </ul>
+                </div>
 
-                prevBtn.addEventListener("click", () => {
-                    if (currentIndex > 0) {
-                        currentIndex--;
-                        const offset = -currentIndex * wrapper.clientWidth;
-                        wrapper.style.transform = `translateX(${offset}px)`;
-                    }
-                });
-            }
-        });
-    </script>
+                <div class="footer-links">
+                    <h3>Popular Products</h3>
+                    <ul>
+                        <li><a href="#">digiFMS</a></li>
+                        <li><a href="#">digiCMS</a></li>
+                        <li><a href="#">digiPM</a></li>
+                        <li><a href="#">digiOffice</a></li>
+                        <li><a href="#">digiLMP</a></li>
+                        <li><a href="#">digiHospital</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="social-icons">
+                    <a href="#"><img src="/img/icons/ic-facebook.svg" /></a>
+                    <a href="#"><img src="/img/icons/ic-insta.svg" /></a>
+                    <a href="#"><img src="/img/icons/ic-linkedin.svg" /></a>
+                    <a href="#" class="footer-txt">Terms of Service</a>
+                    <a href="#" class="footer-txt">Privacy Policy</a>
+                    <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+                </div>
+                
+            </div>
+        </footer>
+ 
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const wrapper = document.querySelector(".mobile-view-container .cards-wrapper");
+        const nextBtn = document.querySelector(".mobile-view-container .next-btn");
+        const prevBtn = document.querySelector(".mobile-view-container .prev-btn");
+
+        if (wrapper && nextBtn && prevBtn) {
+            let currentIndex = 0;
+
+            nextBtn.addEventListener("click", () => {
+                const cards = document.querySelectorAll(".mobile-view-container .digicard");
+                if (currentIndex < cards.length - 1) {
+                    currentIndex++;
+                    const offset = -currentIndex * wrapper.clientWidth;
+                    wrapper.style.transform = `translateX(${offset}px)`;
+                }
+            });
+
+            prevBtn.addEventListener("click", () => {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    const offset = -currentIndex * wrapper.clientWidth;
+                    wrapper.style.transform = `translateX(${offset}px)`;
+                }
+            });
+        }
+    });
+</script>
 
 </body>
 </html>
