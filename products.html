@@ -29,37 +29,51 @@
 </head>
 
 <body>
-    <header id="header">
-        <div class="container-fluid">
-            <div id="logo" class="pull-left">
-                <a href="index.html">
-                    <img src="img/common/logo.png" style="width: auto; height: 100px; padding: 5%;" />
-                </a>
+    <header>
+        <div class="showinweb">
+            <div class="header-bar">
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="img/common/logo.png" alt="Logo" />
+                    </a>
+                </div>
+                <nav id="nav-menu-container">
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li class="dropdown"><a href="#">Products</a></li>
+                        <li class="dropdown"><a href="#">Services</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="reach-us.html">Reach Us</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                    </ul>
+                </nav>
+                <button class="enquire-now">Enquire Now</button>
             </div>
-            <nav id="nav-menu-container">
-                <ul class="nav-menu">
-                    <li class="menu-active">
-                        <a href="Home.html" style=" font-size: 18px;">
-                            HOME
-                        </a>
-                    </li>
-                    <li class="menu-active">
-                        <a href="about-us.html" style=" font-size: 18px;">
-                            About US
-                        </a>
-                    </li>
-                    <li class="menu-active">
-                        <a href="products.html" style=" font-size: 18px;">
-                            PRODUCTS
-                        </a>
-                    </li>
-                    <li class="menu-active">
-                        <a href="reach-us.html" style=" font-size: 18px;">
-                            REACH US
-                        </a>
-                    </li>
-                </ul>
-            </nav>
+        </div>
+
+        <div class="showinmob">
+            <div class="header-bar">
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="img/common/logo.png" alt="Logo" />
+                    </a>
+                </div>
+                <div class="dropdown-container">
+                    <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
+                    <div id="dropdownMenu" class="dropdown-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about-us.html">About Us</a></li>
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="reach-us.html">Reach Us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
 
