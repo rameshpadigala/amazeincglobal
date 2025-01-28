@@ -16,17 +16,23 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <style>
-        h6{
-            text-align:start;
-            color:grey;
+        h6 {
+            text-align: start;
+            color: grey;
         }
+
         h1 {
             font-size: 2rem;
             color: #333;
             text-align: start;
         }
-        h2{
-            text-align:center;
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            letter-spacing: 1px;
         }
 
         p {
@@ -37,12 +43,15 @@
             letter-spacing: 0.5px;
             text-align: start;
         }
-        .submibtn {            
+
+        .submibtn {
             padding: 1%;
             border-radius: 5px;
             color: white;
-            border:none;
+            border: none;
+            width: 23%;
         }
+
         .marquee {
             width: 100%;
             overflow: hidden;
@@ -175,6 +184,86 @@
                         text-decoration: none;
                     }
 
+        .boxcontainer {
+            display: flex;
+            background-color: #2c3e50;
+        }
+
+        .contact-info {
+            width: 40%;
+            padding: 20px;
+        }
+
+            .contact-info h2 {
+                color: #a6ce39;
+            }
+
+            .contact-info p {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .contact-info .details {
+                display: flex;
+                align-items: center;
+                margin-bottom: 15px;
+            }
+
+                .contact-info .details img {
+                    width: 20px;
+                    margin-right: 10px;
+                }
+
+        .contact-form {
+            width: 60%;
+            padding: 20px;
+        }
+
+            .contact-form label {
+                font-size: 16px;
+                display: block;
+                margin-top: 10px;
+            }
+
+            .contact-form input, .contact-form textarea {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                border: none;
+                border-radius: 5px;
+            }
+
+            .contact-form button {
+                background-color: #5cacee;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+                cursor: pointer;
+                margin-top: 10px;
+            }
+
+        .country-list {
+            list-style: none;
+            padding: 0;
+        }
+
+            .country-list li {
+                background-color: white;
+                color: black;
+                padding: 10px;
+                margin-bottom: 5px;
+                display: flex;
+                justify-content: space-between;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+                .country-list li.active {
+                    border-left: 5px solid #a6ce39;
+                }
+
         @media only screen and (max-width: 600px) {
             .showinweb {
                 display: none !important;
@@ -202,18 +291,12 @@
                 display: none !important;
             }
         }
-
-
-
-
     </style>
 </head>
 <body>
     <header>
         <div class="container-fluid">
             <div class="showinweb">
-
-
                 <div class="row header-bar">
                     <div class="col-1 mt-2">
                         <div id="logo" class="pull-left">
@@ -246,9 +329,7 @@
                 </div>
             </div>
 
-            <div class="showinmob">
-
-
+            <!--<div class="showinmob">
                 <div class="row header-bar">
                     <div class="col-1">
                         <div id="logo" class="pull-left">
@@ -273,27 +354,28 @@
                             </div>
                         </div>
 
-                    </div>
-                    <div class="col-1 mt-2"></div>
+                    </div>-->
+                    <!--<div class="col-1 mt-2"></div>
                 </div>
-            </div>
+            </div>-->
         </div>
     </header>
     <main style="margin-top:100px;">
         <div class="container-fluid">
             <div class="row" style=" background: linear-gradient(to bottom right,#fff,#f9fdd7);">
-                <div class="col-lg-8" style="margin-top: 100px;">
+                <div class="col-lg-6" style="margin-top: 100px;">
                     <h6>WHAT DRIVES US</h6>
                     <h1><b>Amaze One:We are Tech pioneerscrafting IT excellence across the USA for sustainable business growth.</b></h1>
                     <p>
                         We are the visionary pioneers, crafting innovative solutions with our cutting-edge IT products & services for businesses & enterprises. We empower organisations to conquer the digital realm with our Digital Marketing Solutions.
                     </p>
-                    <div class="buttons">
+                    <div class="buttons ms-5">
                         <button type="button" class="submibtn" onclick="window.location.href='saas-products.html'" style="background-color: #4173ae;">Products</button>
                         <button type="button" class="submibtn" style="background-color: #A1BF36;">Services</button>
                     </div>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-6">
+                    <img style="width:100%" src="img/about-us/Frame 2305.png" />
                 </div>
             </div>
             <h2><b>Trusted by over 100+ startups and business</b></h2>
@@ -305,26 +387,80 @@
                     <img style="width:100%" src="img/about-us/about us 1.png" />
                 </div>
                 <div class="col-lg-6">
-                    <label>
+                    <label style="color:grey;">
                         In Today's Fast-paced And Increasingly Digital World
-
-                        Empowering Success Through Innovative Solutions
-                        Our Mission
-                        Our mission is to deliver unparalleled IT products and services globally by harnessing the power of innovation, creativity, and technology.
-                        We aim to reshape industries and empower our clients to achieve their boldest ambitions.
-                        Our Vision
-                        We are committed to delivering innovative and high-quality solutions. Our foremost vision is to cultivate long-term relationships with clients with unwavering dedication to outperform client expectations.
-                        Why Choose Us
-                        Here, we sculpt our clients, moulding their vision from scratch into masterpieces with meticulous attention to detail.
-                        Our uniqueness lies in understanding every objective to bring inventive innovation & creativity.
                     </label>
-                </div>              
+                    <h1 class="mt-2"><b>Empowering Success Through Innovative Solutions</b> </h1>
+                    <div class="mt-4">
+                        <h4><b> Our Mission</b></h4>
+                        <label>
+                            Our mission is to deliver unparalleled IT products and services globally by harnessing the power of innovation, creativity, and technology.
+                            <br /> We aim to reshape industries and empower our clients to achieve their boldest ambitions.
+                        </label>
+                    </div>
+                    <div class="mt-4">
+                        <h4><b>Our Vision</b></h4>
+                        <label>
+                            We are committed to delivering innovative and high-quality solutions. Our foremost vision is to cultivate long-term relationships with clients with unwavering dedication to outperform client expectations.
+                        </label>
+                    </div>
+                    <div class="mt-4">
+                        <h4><b>Why Choose Us</b></h4>
+                        <label>
+                            Here, we sculpt our clients, moulding their vision from scratch into masterpieces with meticulous attention to detail.
+                            Our uniqueness lies in understanding every objective to bring inventive innovation & creativity.
+                        </label>
+                    </div>
+                </div>
             </div>
-            <div class="container" style="text-align:center">
-                <label>  HOW IT WORKS  </label>
-                <h2>Delivering Exceptional Digital Solutions</h2>                   
-             
+            <div class="container mt-4" style="text-align:center">
+                <label style="color:grey;">  HOW IT WORKS  </label>
+                <h2>Delivering Exceptional Digital Solutions</h2>
+
                 <img style="width:100%" src="img/about-us/aboutus2.png" />
+            </div>
+        </div>
+        <div class="boxcontainer">
+            <div class="contact-info">
+                <h2>Get in Touch with us Today!</h2>
+                <p>We provide complete services for all your HRMS needs. We would love to hear from you. Here’s how you can reach us:</p>
+                <ul class="country-list">
+                    <li class="active">INDIA <img src="india.png" width="20"></li>
+                    <li>PHILIPPINES <img src="philippines.png" width="20"></li>
+                    <li>SINGAPORE <img src="singapore.png" width="20"></li>
+                    <li>SOUTH AFRICA <img src="southafrica.png" width="20"></li>
+                    <li>USA <img src="usa.png" width="20"></li>
+                    <li>UAE <img src="uae.png" width="20"></li>
+                </ul>
+                <div class="details">
+                    <img src="email-icon.png">
+                    <span>info@amazeincglobal.com</span>
+                </div>
+                <div class="details">
+                    <img src="location-icon.png">
+                    <span>Axis Thillai, 547, First floor, 9th Cross Rd, 3rd Phase, JP Nagar, Bangalore, India, Karnataka</span>
+                </div>
+                <div class="details">
+                    <img src="phone-icon.png">
+                    <span>+91 8792146879</span>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <label>Full Name *</label>
+                    <input type="text" placeholder="Enter Name" required>
+
+                    <label>Email Address *</label>
+                    <input type="email" placeholder="Enter Email" required>
+
+                    <label>Phone No *</label>
+                    <input type="tel" placeholder="Enter Phone" required>
+
+                    <label>Message</label>
+                    <textarea rows="4" placeholder="Type something..."></textarea>
+
+                    <button type="submit">Send Enquiry</button>
+                </form>
             </div>
         </div>
     </main>
