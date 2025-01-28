@@ -96,7 +96,7 @@
             letter-spacing: 0.5px;
         }
 
-        .dropdown a {
+  /*      .dropdown a {
             position: relative;
             padding-right: 10px;
         }
@@ -105,7 +105,7 @@
                 content: '▼';
                 font-size: 10px;
                 margin-left: 5px;
-            }
+            }*/
 
         #logo {
             display: flex;
@@ -714,7 +714,47 @@
                 margin-top: 20px;
             }
         }
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
 
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+            .dropdown a {
+                text-decoration: none;
+                color: #000;
+                padding: 10px;
+                cursor: pointer;
+                margin-bottom:10px;
+            }
+
+            .dropdown input[type="checkbox"] {
+                display: none;
+            }
+
+        .arrow {
+            margin-left: 5px;
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: -42rem;
+            background-color: #f9f9f9;
+            min-width: 96rem;
+            min-height: 10rem;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        }
+
+        .dropdown input[type="checkbox"]:checked ~ .dropdown-content {
+            display: block;
+        }
     </style>
 </head>
 
@@ -731,8 +771,26 @@
                     <ul class="nav-menu">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about-us.html">About Us</a></li>
-                        <li class="dropdown"><a href="#">Products</a></li>
-                        <li class="dropdown"><a href="#">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <!--<li class="dropdown">
+                            <a href="#">Services</a>
+                            <label for="dropdownToggle" class="arrow">▼</label>
+                            <input type="checkbox" id="dropdownToggle">
+                            <div class="dropdown-content">
+                                <div class="row">
+                                    <div class="col-lg-4">
+                                        <h4>Mobile App Development</h4>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <h4>Mobile App Development</h4>
+                                    </div>
+                                    <div class="col-lg-4">
+                                         <h4>Mobile App Development</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>-->
                         <li><a href="careers.html">Careers</a></li>
                         <li><a href="reach-us.html">Reach Us</a></li>
                         <li><a href="blogs.html">Blogs</a></li>
