@@ -70,29 +70,22 @@
             }
         }
 
+
         header {
-            background: #fff !important;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1) !important;
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
             position: fixed !important;
             top: 0;
-            width: 100% !important;
+            width: 100%;
             z-index: 1000 !important;
         }
 
-        .showinweb {
-            display: block !important;
-        }
-
-        .showinmob {
-            display: none !important;
-        }
 
         .header-bar {
             display: flex;
             align-items: center;
             justify-content: space-between;
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-            height: 100px;
             padding: 0 15px;
         }
 
@@ -139,7 +132,6 @@
             cursor: pointer;
             margin-left: auto;
         }
-
         .dropdown a {
             position: relative;
             padding-right: 10px;
@@ -263,7 +255,6 @@
                 .country-list li.active {
                     border-left: 5px solid #a6ce39;
                 }
-
         @media only screen and (max-width: 600px) {
             .showinweb {
                 display: none !important;
@@ -272,13 +263,15 @@
             .showinmob {
                 display: block !important;
             }
+        }
 
-            .nav-menu {
-                display: none;
+        @media only screen and (min-width: 600px) {
+            .showinweb {
+                display: none !important;
             }
 
-            #dropdownMenu {
-                display: block;
+            .showinmob {
+                display: block !important;
             }
         }
 
@@ -294,7 +287,7 @@
     </style>
 </head>
 <body>
-    <header>
+    <!--<header>
         <div class="container-fluid">
             <div class="showinweb">
                 <div class="row header-bar">
@@ -326,9 +319,27 @@
                         <button class="enquire-now"> Enquire Now</button>
 
                     </div>
+        <div class="showinweb">
+            <div class="header-bar">
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="img/common/logo.png" alt="Logo" />
+                    </a>
                 </div>
+                <nav id="nav-menu-container">
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li class="dropdown"><a href="#">Products</a></li>
+                        <li class="dropdown"><a href="#">Services</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="reach-us.html">Reach Us</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                    </ul>
+                </nav>
+                <button class="enquire-now">Enquire Now</button>
             </div>
-
+        </div>-->
             <!--<div class="showinmob">
                 <div class="row header-bar">
                     <div class="col-1">
@@ -356,10 +367,33 @@
 
                     </div>-->
                     <!--<div class="col-1 mt-2"></div>
+=======
+        <div class="showinmob">
+            <div class="header-bar">
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="img/common/logo.png" alt="Logo" />
+                    </a>
+                </div>
+                <div class="dropdown-container">
+                    <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
+                    <div id="dropdownMenu" class="dropdown-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about-us.html">About Us</a></li>
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="reach-us.html">Reach Us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                        </ul>
+                    </div>
+>>>>>>> a85d1ae9ec9d076bc1d02581a07e7cfde3702b6b
                 </div>
             </div>-->
-        </div>
-    </header>
+        <!--</div>
+    </header>-->
+
     <main style="margin-top:100px;">
         <div class="container-fluid">
             <div class="row" style=" background: linear-gradient(to bottom right,#fff,#f9fdd7);">
@@ -416,7 +450,6 @@
             <div class="container mt-4" style="text-align:center">
                 <label style="color:grey;">  HOW IT WORKS  </label>
                 <h2>Delivering Exceptional Digital Solutions</h2>
-
                 <img style="width:100%" src="img/about-us/aboutus2.png" />
             </div>
         </div>
