@@ -641,16 +641,16 @@
             margin-bottom: 20px;
         }
 
-        .footer-logo img {
-            width: 150px;
-            height: auto;
-            margin-bottom: 10px;
-        }
+            .footer-logo img {
+                width: 150px;
+                height: auto;
+                margin-bottom: 10px;
+            }
 
-        .footer-logo p {
-            font-size: 14px;
-            color: #666;
-        }
+            .footer-logo p {
+                font-size: 14px;
+                color: #666;
+            }
 
         .footer-links {
             min-width: 200px;
@@ -660,26 +660,29 @@
             margin-top: 20px;
         }
 
-        .footer-links h3 {
-            color: #476D9D;
-            font-size: 20px;
-            font-weight: 700;
-        }
+            .footer-links h3 {
+                color: #476D9D;
+                font-size: 20px;
+                font-weight: 700;
+            }
 
-        .footer-links ul {
-            list-style: none;
-            padding: 0;
-        }
+            .footer-links ul {
+                list-style: none;
+                padding: 0;
+            }
 
-        .footer-links li {
-            margin-bottom: 8px;
-        }
+            .footer-links li {
+                margin-bottom: 8px;
+            }
 
-        .footer-links li a {
-            font-size: 14px;
-            color: #6A7682;
-            text-decoration: none;
-        }
+                .footer-links li a {
+                    font-size: 14px;
+                    color: #6A7682;
+                    text-decoration: none;
+                }
+
+
+
 
         .footer-bottom {
             display: flex;
@@ -691,32 +694,88 @@
             gap: 10px;
         }
 
-        .social-icons {
-            display: flex;
-            gap: 20px;
-        }
+            .footer-bottom .social-icons {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+            }
 
-
-        .social-icons a:hover {
-            color: #007bff;
-        }
-
-        .footer-txt {
-            font-size: 12px;
-            text-align: center;
-            color: #476D9D;
-            text-decoration: none;
-        }
 
         @media (max-width: 768px) {
-            .footer-container {
+            .footer-bottom {
                 flex-direction: column;
+                align-items: center;
             }
 
-            .footer-links {
-                margin-top: 20px;
+            .social-icons {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                text-align: center;
+                color: #476D9D !important;
+                text-decoration: none;
+            }
+
+            .footer-bottom .social-icons a,
+            .footer-bottom .social-icons .footer-txt,
+            .footer-bottom .social-icons span {
+                display: inline-block;
+                margin-right: 10px;
             }
         }
+
+        @media (max-width: 480px) {
+            .social-icons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                text-align: center;
+                color: #476D9D;
+                text-decoration: none;
+                margin-top: 10px;
+            }
+        }
+
+        @media only screen and (max-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+        }
+
+        @media only screen and (min-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .showinweb {
+                display: block !important;
+            }
+
+            .showinmob {
+                display: none !important;
+            }
+        }
+
+         
+
+         
         ul {
             list-style: none;
             margin: 0;

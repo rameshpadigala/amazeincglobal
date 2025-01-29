@@ -302,6 +302,247 @@
                 margin-top: 20px;
             }
         }
+
+        .stats-section h2 {
+            font-size: 3rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .stats-section {
+            background-color: #a3c038;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+
+        .stats-container {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .stat-box img {
+            margin-bottom: 25px;
+        }
+
+
+
+
+        .frame-background {
+            background-color: #2E3C4E;
+            padding: 2%;
+            height: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .frame-card {
+            background-color: #fff;
+            color: #333;
+            border-radius: 10px;
+            padding: 1%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            max-width: 300px;
+            margin: 10px;
+        }
+
+
+        .frame-icon {
+            width: 100%;
+            height: auto;
+            border-radius: 2px;
+        }
+
+        .frame-section {
+            color: #476D9D;
+            font-weight: 700;
+            font-size: 17px;
+            margin: 4% 0;
+        }
+
+        .frame-description {
+            color: #6A7682;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 24px;
+            letter-spacing: 0.5px;
+        }
+
+
+        @media (max-width: 768px) {
+            .frame-card {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .frame-card {
+                width: 30%;
+            }
+        }
+
+        .framelink {
+            border: none;
+            outline: none;
+            background: none;
+            color: #A1BF36;
+            text-align: left;
+        }
+
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            animation: marquee 10s linear infinite;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        .trusted {
+            color: #3B4859;
+            text-align: center;
+            font-size: 27px !important;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+        }
+
+
+        .background-frame {
+            background-image: url('img/mob-app/green-frame.png');
+            background-position: center left;
+            background-repeat: no-repeat;
+            min-height: 300px;
+            background-position: bottom;
+        }
+
+        .mobileview {
+            display: none !important;
+        }
+
+
+        @media (max-width: 768px) {
+            .webview {
+                display: none !important;
+            }
+
+            .background-frame {
+                background-image: none;
+                background-size: cover;
+                background-position: center left;
+                background-repeat: no-repeat;
+                min-height: 300px;
+            }
+
+            .mobileview {
+                display: flex !important;
+                justify-content: center;
+            }
+        }
+
+        .submibtn {
+            background-color: #476D9D;
+            border: 3px solid #476D9D;
+            padding: 1%;
+            border-radius: 5px;
+            color: white;
+        }
+
+        .content-description {
+            color: grey;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 27px;
+            letter-spacing: 0.5px;
+        }
+        .frame-head {
+            color: #6A7682;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 3.5px;
+            text-transform: uppercase;
+        }
+        .mobileimage {
+            height: auto;
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+            display: block;
+        }
+        @media only screen and (max-width: 600px) {
+            .mobileimage {
+                height: 100% !important;
+                width: 50%;
+                /* margin-left: 0px !important; */
+                margin-top: 0px !important;
+            }
+        }
+
+
+        .small-cards {
+            background-color: #2e3c4e;
+            color: white;
+            width: 100%;
+            max-width: 200px;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: nowrap;
+        }
+
+        .icons-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .small-cards img {
+            width: 30px;
+            height: 30px;
+        }
+
+        .small-cards span {
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        @media (min-width: 992px) {
+            .small-cards mobileview {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .small-cards webview {
+                display: none !important
+            }
+        }
+
     </style>
 </head>
 
@@ -354,10 +595,158 @@
         </div>
     </header>
 
-    <main style="margin-top:100px;">
-        <div class="container-fluid">
+    <main style="margin-top:50px;">
+        <div class="row align-items-center">
+            <div class="col-md-1 d-none d-md-block">
+                <img src="img/common/left-frame.png" style="width:90%" />
+            </div>
+
+            <div class="col-md-5 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column">
+                <label class="frame-head">Shaping the next tech revolution</label>
+                <h1><b>Mobile App Development<br /> Company USA</b></h1>
+                <p class="content-description">Amaze One leading app development company in the USA. Our passion lies in user-centric design, creating impeccable interfaces for your clientele.</p>
+                <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'" style="width:30%">Contact Us Now</button>
+
+
+            </div>
+
+
+            <div class="col-md-6 col-12 background-frame d-flex justify-content-md-end justify-content-center webview">
+                <img src="img/mob-app/iPhone 13.png" class="img-fluid" />
+            </div>
+            <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
+                <img src="img/mob-app/mobileframe.png" class="img-fluid" />
+            </div>
+
+            <div class="col-12 mt-3 mobileview">
+                <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'" style=" width: 95%;">Contact Us Now</button>
+            </div>
 
         </div>
+        <div class="row mt-5 mb-4">
+            <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
+                <h2 class="trusted">Trusted by over 100+ startups and business</h2>
+                <marquee behavior="scroll" direction="left">
+                    <img src="img/about-us/aboutus-logo 1.png" />
+                </marquee>
+            </div>
+
+        </div>
+
+
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-12 text-center mobileview">
+                    <img src="img/mob-app/iPhone 14 Pro.png" class="mobileimage" alt="Mobile Mockup">
+                </div>
+                <div class="col-lg-6 text-center text-lg-start">
+                    <label class="frame-head">Our Technologies</label>
+                    <h1><b>Enhance Accessibility to<br /> the Next Level</b></h1>
+                    <p class="content-description">Our innovative tech team harnesses and synthesizes your imaginative concepts and notions. Leveraging cutting-edge Android and iOS technologies.</p>
+                    <div class="icons-section">
+                        <div class="small-cards">
+                            <img src="img/mob-app/carbon_application-mobile.svg" alt="iOS">
+                            <span>iOS</span>
+                        </div>
+                        <div class="small-cards">
+                            <img src="img/mob-app/android.svg" alt="Android">
+                            <span>Android</span>
+                        </div>
+                        <div class="small-cards">
+                            <img src="img/mob-app/chybrid-networking.svg" alt="Hybrid">
+                            <span>Hybrid</span>
+                        </div>
+                        <div class="small-cards">
+                            <img src="img/mob-app/mdi_xamarin.svg" alt="Xamarin">
+                            <span>Xamarin</span>
+                        </div>
+                        <div class="small-cards">
+                            <img src="img/mob-app/carbon_application-mobile.svg" alt="Cross Platform">
+                            <span>Cross Platform</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center webview">
+                    <img src="img/mob-app/mobile.png" class="mobileimage" alt="Mobile Mockup">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row frame-background" style="display: flex; justify-content: center;">
+            <div class="col-3 frame-card">
+                <img src="img/index/digimartframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Digitial Marketing</h6>
+
+                    <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>
+            </div>
+
+            <div class="col-3 frame-card">
+                <img src="img/index/searchengineframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Search Engine Optimization</h6>
+                    <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>
+            </div>
+
+            <div class="col-3 frame-card">
+                <img src="img/index/amazekitframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Amaze Starter Kitn</h6>
+                    <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+
+
+                </div>
+            </div>
+        </div>
+        <div class="stats-section">
+            <p style="color:white;text-align:center">WE RE ON A MISSION TO</p>
+            <h2>Help Business Grow Faster than Ever</h2>
+            <div class="stats-container mt-5">
+                <div class="stat-box">
+                    <h2>9</h2>
+                    <span><img src="img/about-us/rocket_launch.png"> <label>Years in <br /> Business</label></span>
+                </div>
+                <div class="stat-box">
+                    <h2>200+</h2>
+                    <span> <img src="img/about-us/smile.png"></span><label>Retaining <br /> Customers</label>
+                </div>
+                <div class="stat-box">
+                    <h2>80</h2>
+                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>200</h2>
+                    <span><img src="img/about-us/web.png"></span><label>Web Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>120</h2>
+                    <span><img src="img/about-us/award.png"> <label>Amazing <br /> Amazeians</label></span>
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
+            <div class="col-12 col-md-4 text-center mb-3 mb-md-0" style="background-image: url('img/common/Frame 2383.png');width:30% ">
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+            </div>
+            <div class="col-12 col-md-8 text-center text-md-start" style="margin-left:40px">
+                <p style="color:#fff">CONNECT WITH US</p>
+                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <label class="mt-2" style="color:#fff">
+                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    you need to set the right goals - and the tools you need.
+                </label><br />
+                <button class="submibtn mt-3" style="color:#fff"><img src="img/about-us/Send.png" />Send Enquiry</button>
+
+            </div>
+
+        </div>
+
     </main>
     <footer>
         <div class="footer-container">
@@ -412,17 +801,6 @@
         </div>
     </footer>
 
-    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-    <!-- Uncomment below i you want to use a preloader -->
-    <div id="preloader"></div>
-
-    <!-- Template Main Javascript File -->
-    <script src="js/main.js"></script>
-
-    <script>
-        document.getElementById("year").innerHTML = new Date().getFullYear();
-    </script>
-
+   
 </body>
 </html>
