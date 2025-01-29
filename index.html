@@ -140,7 +140,9 @@
             border-radius: 5px;
             cursor: pointer;
             margin-left: auto;
+            margin-bottom: 15px;
         }
+
 
         #logo img {
             height: 50px;
@@ -219,14 +221,14 @@
             justify-content: center;
         }
 
-
         header {
+            /*padding:1rem;*/
             background: #fff;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-            position: fixed;
+            /*box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);*/
+            position: fixed !important;
             top: 0;
             width: 100%;
-            z-index: 1000;
+            z-index: 1000 !important;
             display: flex;
             justify-content: center;
         }
@@ -790,7 +792,7 @@
             <div class="header-bar">
                 <div id="logo">
                     <a href="index.html">
-                        <img src="img/common/logo.png" alt="Logo" />
+                        <img src="img/common/logo.png" alt="Logo" style="margin-bottom:10px"/>
                     </a>
                 </div>
                 <nav id="nav-menu-container">
