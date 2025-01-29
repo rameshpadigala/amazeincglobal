@@ -187,6 +187,8 @@
                     text-decoration: none;
                 }
 
+
+
         .footer-bottom {
             display: flex;
             flex-direction: column;
@@ -197,19 +199,48 @@
             gap: 10px;
         }
 
-        .social-icons {
-            display: flex;
-            gap: 20px;
-        }
-
-            .social-icons a:hover {
-                color: #007bff;
+            .footer-bottom .social-icons {
+                display: flex;
+                gap: 20px;
+                align-items: center;
             }
 
-        .footer-txt {
-            color: #6A7682;
-            font-size: 14px;
-            text-decoration: none;
+
+        @media (max-width: 768px) {
+            .footer-bottom {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                text-align: center;
+            }
+
+            .footer-bottom .social-icons a,
+            .footer-bottom .social-icons .footer-txt,
+            .footer-bottom .social-icons span {
+                display: inline-block;
+                margin-right: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .social-icons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                margin-top: 10px;
+            }
         }
 
         @media only screen and (max-width: 600px) {
@@ -498,36 +529,53 @@
         .frame-background {
             background-color: #2E3C4E;
             padding: 2%;
-            height: auto;
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             flex-wrap: wrap;
-        }
-
-
-        .frame-section {
-            color: #fff;
-            font-weight: 900;
-            font-size: 17px; 
-        }
-
-        .frame-description {
-            color: #fff;
-            font-size: 14px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: 24px;
-            letter-spacing: 0.5px;
+            gap: 20px;
         }
 
         .frame-card {
             display: flex;
             flex-direction: column;
-        }
-        .frame-card img{
-            width:15%
+             
+            flex: 1 1 calc(33.333% - 20px);
+            max-width: calc(33.333% - 20px);
         }
 
+            .frame-card img {
+                width: 50px;
+                height: auto;
+            }
+
+        .frame-section {
+            color: #fff;
+            font-weight: 900;
+            font-size: 17px;
+            margin-top: 10px;
+        }
+
+        .frame-description {
+            color: #fff;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 992px) {
+            .frame-card {
+                flex: 1 1 calc(50% - 20px);
+                max-width: calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .frame-card {
+                flex: 1 1 100%;
+                max-width: 100%;
+            }
+        }
 
         .stats-section h2 {
             font-size: 3rem;
@@ -697,55 +745,38 @@
         </div>
 
 
-        <div class="row frame-background" style="display: flex;">
-            <div class="col-4 frame-card">
+        <div class="frame-background">
+            <div class="frame-card">
                 <img src="img/careers/ic-learn.svg" />
                 <span class="frame-section">Learning Environment</span>
-                <p class="frame-description">
-                    At Amaze One. you will get a learning environment from which leads you to the path to be preached for the future.
-                </p>
+                <p class="frame-description">At Amaze One, you will get a learning environment that leads you to the path for the future.</p>
             </div>
-
-            <div class="col-4 frame-card">
+            <div class="frame-card">
                 <img src="img/careers/ic-citycenter.svg" />
-                <label class="frame-section">Close to City Center</label>
-                <p class="frame-description">
-                    We are located at the center of the heart of the city, easy to commute and reside locally.
-                </p>
+                <span class="frame-section">Close to City Center</span>
+                <p class="frame-description">We are located at the heart of the city, easy to commute and reside locally.</p>
             </div>
-            <div class="col-4 frame-card">
+            <div class="frame-card">
                 <img src="img/careers/ic-awsome.svg" />
-                <label class="frame-section">Awesome Clients</label>
-                <p class="frame-description">
-                    Amaze One. has a proven record of retained clients as well as welcoming new clients.
-                </p>
-
+                <span class="frame-section">Awesome Clients</span>
+                <p class="frame-description">Amaze One has a proven record of retaining clients and welcoming new ones.</p>
             </div>
-            <div class="col-4 frame-card">
+            <div class="frame-card">
                 <img src="img/careers/ic-grateppl.svg" />
-                <label class="frame-section">Great People</label>
-                <p class="frame-description">
-                    Working with great experienced people Amaze One. is the exciting future we assure.
-                </p>
-
+                <span class="frame-section">Great People</span>
+                <p class="frame-description">Working with experienced professionals at Amaze One assures an exciting future.</p>
             </div>
-            <div class="col-4 frame-card">
+            <div class="frame-card">
                 <img src="img/careers/ic-awardtm.svg" />
-                <label class="frame-section">Award Winning Team</label>
-                <p class="frame-description">
-                    Amaze One. has won the awards for the the best delivery of services through our mission and vision
-                </p>
-
+                <span class="frame-section">Award-Winning Team</span>
+                <p class="frame-description">Amaze One has won awards for delivering outstanding services aligned with our mission and vision.</p>
             </div>
-            <div class="col-4 frame-card">
+            <div class="frame-card">
                 <img src="img/careers/ic-env.svg" />
-                <label class="frame-section">Creative Environment</label>
-                <p class="frame-description">
-                    Creativity is a lifeline for Amaze One. breaking the rules of monotonous.
-                </p>
-
+                <span class="frame-section">Creative Environment</span>
+                <p class="frame-description">Creativity is a lifeline at Amaze One, breaking monotonous norms.</p>
             </div>
-        </div>
+        </div> 
 
 
 
@@ -838,7 +869,7 @@
                     <a href="#"><img src="/img/icons/ic-linkedin.svg" /></a>
                     <a href="#" class="footer-txt">Terms of Service</a>
                     <a href="#" class="footer-txt">Privacy Policy</a>
-                    <span class="footer-txt">� 2025 Amaze One. All rights reserved.</span>
+                    <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
                 </div>
 
             </div>
