@@ -273,6 +273,9 @@
                     text-decoration: none;
                 }
 
+
+
+
         .footer-bottom {
             display: flex;
             flex-direction: column;
@@ -283,19 +286,48 @@
             gap: 10px;
         }
 
-        .social-icons {
-            display: flex;
-            gap: 20px;
-        }
-
-            .social-icons a:hover {
-                color: #007bff;
+            .footer-bottom .social-icons {
+                display: flex;
+                gap: 20px;
+                align-items: center;
             }
 
-        .footer-txt {
-            color: #6A7682;
-            font-size: 14px;
-            text-decoration: none;
+
+        @media (max-width: 768px) {
+            .footer-bottom {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                text-align: center;
+            }
+
+            .footer-bottom .social-icons a,
+            .footer-bottom .social-icons .footer-txt,
+            .footer-bottom .social-icons span {
+                display: inline-block;
+                margin-right: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .social-icons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                margin-top: 10px;
+            }
         }
 
         @media only screen and (max-width: 600px) {
@@ -416,20 +448,20 @@
                 <div class="icon"><img src="img/services/web app.svg" alt="Icon"></div>
                 <div class="title">Web App Development</div>
                 <div class="description">Crafting technology through web application.</div>
-                <a href="#" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
+                <a href="web-app-development-usa.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
             </div>
             <div class="card">
                 <div class="icon"><img src="img/services/mob app dev.svg" alt="Icon"></div>
                 <div class="title">Mobile App Development</div>
                 <div class="description">Developing novel mobile applications.</div>
-                <a href="#" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
+                <a href="mobile-app-development-usa.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
             </div>
 
             <div class="card">
                 <div class="icon"><img src="img/services/test.svg" alt="Icon"></div>
                 <div class="title">Application Testing</div>
                 <div class="description">Fine-tuning software developments through QA</div>
-                <a href="#" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
+                <a href="application-testing.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
             </div>
             <div class="card">
                 <div class="icon"><img src="img/services/amaze kit.svg" alt="Icon"></div>
@@ -559,12 +591,13 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img src="/img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img src="/img/icons/ic-insta.svg" /></a>
-                <a href="#"><img src="/img/icons/ic-linkedin.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-facebook.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-insta.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-twitter.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">� 2025 Amaze One. All rights reserved.</span>
+                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
             </div>
 
         </div>
