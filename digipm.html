@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Amaze One</title>
+    <title>digiPM Enquiry Form</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
     <meta content="" name="description">
@@ -17,109 +17,52 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
     <style>
-        h6 {
-            text-align: start;
-            color: grey;
+        @media only screen and (max-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
         }
 
-        h1 {
-            font-size: 2rem;
-            color: #333;
-            text-align: start;
+        @media only screen and (min-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
         }
 
-        h2 {
-            font-size: 2rem;
-            text-align: center;
+        @media (min-width: 769px) {
+            .showinweb {
+                display: block !important;
+            }
+
+            .showinmob {
+                display: none !important;
+            }
         }
 
-        .stats-section h2 {
-            font-size: 3rem;
-            text-align: center;
-            font-weight: 600;
-        }
-
-        label {
-            letter-spacing: 1px;
-        }
-
-        .card label {
-            font-weight: 700;
-            letter-spacing: 1px;
-            display: flex;
-        }
-
-        .submibtn {
-            background-color: #4173ae;
-            border: 3px solid #4173ae;
-            padding: 1%;
-            border-radius: 5px;
+        .enquire-now {
+            background: #336699;
             color: white;
-        }
-
-        p {
-            color: #6A7682;
-            font-size: 18px;
-            font-weight: 400;
-            line-height: 27px;
-            letter-spacing: 0.5px;
-            text-align: start;
-        }
-
-        .submibtn {
-            padding: 1%;
-            border-radius: 5px;
-            color: white;
+            width: 145px;
+            height: 42px;
             border: none;
-            width: 23%;
-        }
-
-        .marquee {
-            width: 100%;
-            overflow: hidden;
-            white-space: nowrap;
-            box-sizing: border-box;
-            animation: marquee 10s linear infinite;
-        }
-
-        @keyframes marquee {
-            from {
-                transform: translateX(100%);
-            }
-
-            to {
-                transform: translateX(-100%);
-            }
-        }
-
-        .card {
-            padding: 2%;
-        }
-
-        .middiv {
-            color: #fff;
-            text-align: start;
-        }
-
-            .middiv img {
-                width: 30px;
-            }
-
-        form {
-            color: #fff;
-        }
-
-        .forminput {
-            width: 90%;
-            padding: 2%;
             border-radius: 5px;
+            cursor: pointer;
+            margin-left: auto;
+            margin-bottom: 15px;
         }
 
         header {
-            /*padding:1rem;*/
             background: #fff;
-            /*box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);*/
             position: fixed !important;
             top: 0;
             width: 100%;
@@ -168,192 +111,11 @@
                     color: #000;
                     transition: color 0.3s;
                 }
-
-        .enquire-now {
-            background: #336699;
-            color: white;
-            width: 145px;
-            height: 42px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-left: auto;
-            margin-bottom: 15px;
-        }
-
-        @media only screen and (max-width: 600px) {
-            .showinweb {
-                display: none !important;
-            }
-
-            .showinmob {
-                display: block !important;
-            }
-        }
-
-        @media only screen and (min-width: 600px) {
-            .showinweb {
-                display: none !important;
-            }
-
-            .showinmob {
-                display: block !important;
-            }
-        }
-
-        @media (min-width: 769px) {
-            .showinweb {
-                display: block !important;
-            }
-
-            .showinmob {
-                display: none !important;
-            }
-        }
-
-        .stats-section {
-            background-color: #a3c038;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        .stats-container {
-            display: flex;
-            justify-content: space-evenly;
-            flex-wrap: wrap;
-            gap: 50px;
-        }
-
-        .stat-box img {
-            margin-bottom: 25px;
-        }
-
-
-        .footer-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            max-width: 1200px;
-            margin: auto;
-            padding: 20px;
-        }
-
-        .footer-logo {
-            max-width: 300px;
-            margin-bottom: 20px;
-        }
-
-            .footer-logo img {
-                width: 150px;
-                height: auto;
-                margin-bottom: 10px;
-            }
-
-            .footer-logo p {
-                font-size: 14px;
-                color: #666;
-            }
-
-        .footer-links {
-            min-width: 200px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
-        }
-
-            .footer-links h3 {
-                color: #476D9D;
-                font-size: 20px;
-                font-weight: 700;
-            }
-
-            .footer-links ul {
-                list-style: none;
-                padding: 0;
-            }
-
-            .footer-links li {
-                margin-bottom: 8px;
-            }
-
-                .footer-links li a {
-                    font-size: 14px;
-                    color: #6A7682;
-                    text-decoration: none;
-                }
-
-        .footer-bottom {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px 0;
-            border-top: 1px solid #ddd;
-            text-align: center;
-            gap: 10px;
-        }
-
-        .social-icons {
-            display: flex;
-            gap: 20px;
-        }
-
-            .social-icons a:hover {
-                color: #007bff;
-            }
-
-        .footer-txt {
-            color: #6A7682;
-            font-size: 14px;
-            text-decoration: none;
-        }
-
-        @media only screen and (max-width: 600px) {
-            .showinweb {
-                display: none !important;
-            }
-
-            .showinmob {
-                display: block !important;
-            }
-        }
-
-        @media only screen and (min-width: 600px) {
-            .showinweb {
-                display: none !important;
-            }
-
-            .showinmob {
-                display: block !important;
-            }
-        }
-
-        @media (min-width: 769px) {
-            .showinweb {
-                display: block !important;
-            }
-
-            .showinmob {
-                display: none !important;
-            }
-        }
-
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
-            }
+        /*body*/
+        .container-fluid {
+            background-size: cover;
+            background-image: url('img/digiproducts_services/digipm 2.png');
+            height:50rem;
         }
     </style>
 </head>
@@ -405,229 +167,21 @@
             </div>
         </div>
     </header>
-
     <main style="margin-top:100px;">
         <div class="container-fluid">
-            <div class="row" style=" background: linear-gradient(to bottom right,#fff,#f9fdd7);">
-                <div class="col-lg-6" style="margin-top: 100px;">
-                    <h6>WHAT DRIVES US</h6>
-                    <h1><b>Amaze One:We are Tech pioneerscrafting IT excellence across the USA for sustainable business growth.</b></h1>
-                    <p>
-                        We are the visionary pioneers, crafting innovative solutions with our cutting-edge IT products & services for businesses & enterprises. We empower organisations to conquer the digital realm with our Digital Marketing Solutions.
-                    </p>
-                    <div class="buttons ms-5">
-                        <button type="button" class="submibtn" onclick="window.location.href='saas-products.html'" style="background-color: #4173ae;">Products</button>
-                        <button type="button" class="submibtn" style="background-color: #A1BF36;">Services</button>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <img style="width:100%" src="img/about-us/Frame 2305.png" />
-                </div>
-            </div>
-            <h2 class="mt-3"><b>Trusted by over 100+ startups and business</b></h2>
-            <marquee behavior="scroll" direction="left">
-                <img src="img/about-us/aboutus-logo 1.png" />
-            </marquee>
             <div class="row">
                 <div class="col-lg-6">
-                    <img style="width:100%" src="img/about-us/about us 1.png" />
+                    Software Solution for Real Estate companies
+                    What is digiPM?
+                    Digital Property Management Software for Real Estate companies to digitally market their properties.
                 </div>
                 <div class="col-lg-6">
-                    <label style="color:grey;">
-                        In Today's Fast-paced And Increasingly Digital World
-                    </label>
-                    <h1 class="mt-2"><b>Empowering Success Through Innovative Solutions</b> </h1>
-                    <div class="mt-4">
-                        <h4><b> Our Mission</b></h4>
-                        <label>
-                            Our mission is to deliver unparalleled IT products and services globally by harnessing the power of innovation, creativity, and technology.
-                            <br /> We aim to reshape industries and empower our clients to achieve their boldest ambitions.
-                        </label>
-                    </div>
-                    <div class="mt-4">
-                        <h4><b>Our Vision</b></h4>
-                        <label>
-                            We are committed to delivering innovative and high-quality solutions. Our foremost vision is to cultivate long-term relationships with clients with unwavering dedication to outperform client expectations.
-                        </label>
-                    </div>
-                    <div class="mt-4">
-                        <h4><b>Why Choose Us</b></h4>
-                        <label>
-                            Here, we sculpt our clients, moulding their vision from scratch into masterpieces with meticulous attention to detail.
-                            Our uniqueness lies in understanding every objective to bring inventive innovation & creativity.
-                        </label>
-                    </div>
-                </div>
-            </div>
-            <div class="container mt-4" style="text-align:center">
-                <label style="color:grey;">  HOW IT WORKS  </label>
-                <h2>Delivering Exceptional Digital Solutions</h2>
-                <img style="width:100%" src="img/about-us/aboutus2.png" />
-            </div>
 
-            <div>
-                <div class="row" style="background-color: #2c3e50;">
-                    <div class="col-lg-2 mt-4">
-                        <div class="row">
-                            <div class="col-lg-12 card">
-                                <label>INDIA<img style="width:13%;margin-left:auto;" src="img/about-us/india.png" /></label>
-                            </div>
-                            <div class="col-lg-12 mt-4 card">
-                                <label>PHILLIPINES<img style="width: 13%; margin-left: auto;" src="img/about-us/phillipines.png" /></label>
-                            </div>
-                            <div class="col-lg-12 mt-4 card">
-                                <label>SINGAPORE<img style="width: 13%; margin-left: auto;" src="img/about-us/singapore.png" /></label>
-                            </div>
-                            <div class="col-lg-12 mt-4 card">
-                                <label>SOUTH AFRICA<img style="width: 13%; margin-left: auto;" src="img/about-us/south-africa.png" /></label>
-                            </div>
-                            <div class="col-lg-12 mt-4 card">
-                                <label>USA <img style="width: 13%; margin-left: auto;" src="img/about-us/united-states-of-america.png" /></label>
-                            </div>
-                            <div class="col-lg-12 mt-4 card">
-                                <label>UAE <img style="width: 13%; margin-left: auto;" src="img/about-us/united-arab-emirates.png" /></label>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5 mt-4 ms-5 middiv">
-                        <label><b>Contact Us</b></label>
-                        <h1 style="color: #A1BF36"><b>Get in Touch with us Today!</b></h1>
-                        <label>We provide a complete services for all your HRMS needs. We would love to hear from you…. Here’s how you can reach us!</label>
-                        <div class="mt-4">
-                            <div class="mt-3">
-                                <span><img src="img/about-us/mail.svg" /></span> <label class="ms-3"> info@amazeincglobal.com</label><br />
-                            </div>
-                            <div class="mt-2">
-                                <span><img src="img/about-us/gps.svg" style="margin-bottom:30px" /></span> <label class="ms-3">Axis Thillai, 547, First floor, 9th Cross Rd, 3rd Phase,JP Nagar,<br /> Bangalore, India, Karnataka</label><br />
-                            </div>
-                            <div class="mt-2">
-                                <span><img src="img/about-us/mobile.svg" /></span> <label class="ms-3">+91 8792146879</label>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 mt-4">
-                        <form>
-                            <div class="row">
-                                <div class="col-lg-12">
-                                    <label>Full Name *</label><br />
-                                    <input class="forminput" type="text" placeholder="Enter Name" required>
-                                </div>
-                                <div class="col-lg-12">
-                                    <label>Email Address *</label><br />
-                                    <input class="forminput" type="email" placeholder="Enter Email" required>
-                                </div>
-                                <div class="col-lg-12">
-                                    <label>Phone No *</label><br />
-                                    <input class="forminput" type="tel" placeholder="Enter Phone" required>
-                                </div>
-                                <div class="col-lg-12">
-                                    <label>Message</label><br />
-                                    <textarea class="forminput" rows="4" placeholder="Type something..."></textarea>
-                                </div>
-                                <div class="col-lg-12">
-                                    <button class="submibtn mt-1" style="color:#fff;margin-bottom:10px">Send Enquiry</button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="stats-section">
-            <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
-            <h2>Help Business Grow Faster than Ever</h2>
-            <div class="stats-container mt-5">
-                <div class="stat-box">
-                    <h2>9</h2>
-                    <span><img src="img/about-us/rocket_launch.png"> <label>Years in <br /> Business</label></span>
-                </div>
-                <div class="stat-box">
-                    <h2>200+</h2>
-                    <span> <img src="img/about-us/smile.png"></span><label>Retaining <br /> Customers</label>
-                </div>
-                <div class="stat-box">
-                    <h2>80</h2>
-                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
-                </div>
-                <div class="stat-box">
-                    <h2>200</h2>
-                    <span><img src="img/about-us/web.png"></span><label>Web Apps <br /> Developed</label>
-                </div>
-                <div class="stat-box">
-                    <h2>120</h2>
-                    <span><img src="img/about-us/award.png"> <label>Amazing <br /> Amazeians</label></span>
-                </div>
-            </div>
-        </div>
-        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
-            <div class="row">
-                <div class="col-5" style="background-image: url('img/common/Frame 2383.png');width:30% ">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
-                </div>
-                <div class="col-7" style="margin:30px 0px 0px 50px">
-                    <p style="color:#fff">CONNECT WITH US</p>
-                    <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
-                    <label class="mt-2" style="color:#fff">
-                        Book a personalized demo to see how Amaze One provides the visibility <br />
-                        you need to set the right goals - and the tools you need.
-                    </label><br />
-                    <button class="submibtn mt-3" style="color:#fff"><img src="img/about-us/Send.png" />Send Enquiry</button>
                 </div>
             </div>
         </div>
     </main>
 
-    <footer>
-        <div class="footer-container">
-            <div class="footer-logo">
-                <img src="img/common/logo.png" alt="Amaze One Logo">
-                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
-            </div>
 
-            <div class="footer-links">
-                <h3>Company</h3>
-                <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Blogs</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-links">
-                <h3>Popular Services</h3>
-                <ul>
-                    <li><a href="#">Mobile App Development</a></li>
-                    <li><a href="#">Amaze Starter Kit</a></li>
-                    <li><a href="#">Web App Development</a></li>
-                    <li><a href="#">Digital Marketing</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-links">
-                <h3>Popular Products</h3>
-                <ul>
-                    <li><a href="#">digiFMS</a></li>
-                    <li><a href="#">digiCMS</a></li>
-                    <li><a href="#">digiPM</a></li>
-                    <li><a href="#">digiOffice</a></li>
-                    <li><a href="#">digiLMP</a></li>
-                    <li><a href="#">digiHospital</a></li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <div class="social-icons">
-                <a href="#"><img src="/img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img src="/img/icons/ic-insta.svg" /></a>
-                <a href="#"><img src="/img/icons/ic-linkedin.svg" /></a>
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
-            </div>
-
-        </div>
-    </footer>
 </body>
 </html>
-
