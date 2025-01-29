@@ -225,6 +225,7 @@
                 flex-wrap: wrap;
                 gap: 10px;
             }
+
             .footer-txt {
                 font-size: 12px;
                 text-align: center;
@@ -301,7 +302,30 @@
                 margin-top: 20px;
             }
         }
+        .stats-section h2 {
+            font-size: 3rem;
+            text-align: center;
+            font-weight: 600;
+        }
 
+        .stats-section {
+            background-color: #a3c038;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+
+        .stats-container {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .stat-box img {
+            margin-bottom: 25px;
+        }
 
 
 
@@ -400,12 +424,12 @@
 
 
         .home-head-section {
-            text-align: center; 
+            text-align: center;
             /*padding: 100px;*/
         }
 
         .head-font {
-            color:white;
+            color: white;
             text-align: center;
             font-size: 12px;
             font-style: normal;
@@ -422,8 +446,8 @@
 
         .heading-font {
             display: flex;
-            justify-content: center; 
-            color:White;
+            justify-content: center;
+            color: White;
             text-align: center;
             font-size: 34px;
             font-style: normal;
@@ -466,7 +490,7 @@
             }
 
             .icon-item {
-                width: 25%; 
+                width: 25%;
                 max-width: 150px;
             }
 
@@ -478,7 +502,124 @@
                     font-size: 12px;
                 }
         }
+        .card-container {
+            display: flex; 
+            gap: 20%;
+            justify-content: center;
+            flex-wrap:wrap;
+        }
 
+        .card {
+            display: flex;
+            width: 23%;
+            padding: 24px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            background: #2E3C4E;
+            border-radius: 2rem;
+            height: 334px;
+            margin-top: 17px;
+        }
+
+            .card .icon {
+                width: 50px;
+                height: 50px;
+                margin: 0 auto 15px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+                .card .icon img {
+                    height: 50px;
+                }
+
+            .card .title {
+                color: white;
+                text-align: center;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: normal;
+                letter-spacing: 0.15px;
+                margin-top: 10px;
+            }
+
+            .card .description {
+                color: white;
+                text-align: center;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 23px;
+                letter-spacing: 0.5px;
+            }
+
+            
+        @media (max-width: 768px) {
+            .card {
+                width:70%; 
+            }
+        }
+
+        .background-frame {
+            background-image: url('img/web-app/sw-js-blob-svg.png');
+            background-size: cover;
+            background-position: center left;
+            background-repeat: no-repeat;
+            min-height: 300px;
+        }
+
+        .mobileview {
+            display: none !important;
+        }
+
+       
+        @media (max-width: 768px) {
+            .webview {
+                display: none !important;  
+            }
+
+            .background-frame {
+                background-image: none;
+                background-size: cover;
+                background-position: center left;
+                background-repeat: no-repeat;
+                min-height: 300px;
+            }
+            .mobileview {
+                display:flex !important;
+                justify-content: center;
+            }
+        }
+        .submibtn {
+            background-color: #4173ae;
+            border: 3px solid #4173ae;
+            padding: 1%;
+            border-radius: 5px;
+            color: white;
+        }
+        .content-description {
+            color: grey;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 27px;
+            letter-spacing: 0.5px;
+        }
+
+
+        .frame-head {
+            color: #6A7682;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 3.5px;
+            text-transform: uppercase;
+        }
     </style>
 </head>
 
@@ -531,14 +672,99 @@
         </div>
     </header>
 
-    <main style="margin-top:100px;">
+    <main style="margin-top:50px;">
 
-        <div class="row mt-4 mb-4">
+
+        <div class="row align-items-center">
+            <div class="col-md-1 d-none d-md-block">
+                <img src="img/common/left-frame.png" style="width:90%" />
+            </div>
+
+            <div class="col-md-5 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column">
+                <label class="frame-head">Innovation begins with us discovering infinite possibilities.</label>
+                <h1><b>Web App Development Company in USA</b></h1>
+                <p class="content-description">Customized web development in USA services to empower your business and delight your users.</p>
+                <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'" style="width:30%">Contact Us Now</button>
+
+
+            </div>
+
+
+            <div class="col-md-6 col-12 background-frame d-flex justify-content-md-end justify-content-center webview">
+                <img src="img/web-app/macbook.png" class="img-fluid" />
+            </div>
+            <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
+                <img src="img/web-app/mobile-viewmac.png" class="img-fluid" />
+            </div>
+
+            <div class="col-12 mt-3 mobileview">
+                <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'" style=" width: 95%;">Contact Us Now</button>
+            </div>
+
+        </div>
+
+
+
+
+
+        <div class="row mt-5 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
                 <h2 class="trusted">Trusted by over 100+ startups and business</h2>
                 <marquee behavior="scroll" direction="left">
                     <img src="img/about-us/aboutus-logo 1.png" />
                 </marquee>
+            </div>
+
+        </div>
+
+        <div class="row" style="background-color: #F4F7FA;margin-bottom: 5%; margin-top: 5%;">
+            <div class="col-12 text-center home-head-section">
+                <label class="head-font" style="color:#2e3c4e">Empower Your Business</label>
+                <h1><b class="heading-font" style="color:#2e3c4e">Web App Development Solutions</b></h1>
+            </div>
+
+            <div class="col-1">
+                <img src="img/common/left-frame.png" />
+            </div>
+            <div class="col-10">
+
+                <div class="card-container">
+                    <div class="card">
+                        <div class="icon"><img src="img/icons/entpress.svg" alt="Icon"></div>
+                        <h1 class="title">Enterprise Solutions</h1>
+                        <div class="description">We work closely with enterprise-level clients; we create outstanding, high-performing custom web apps & Websites; we understand the specific functionality and requirements of businesses; and we develop solutions that align with your goals and objectives..</div>
+
+                    </div>
+                    <div class="card">
+                        <div class="icon"><img src="img/icons/bxs_store.svg" alt="Icon"></div>
+                        <h1 class="title">E-Commerce</h1>
+                        <div class="description">At Amaze we specialize in building e-commerce portals from scratch enhancing platforms. we create user-friendly interfaces, attractive designs, and seamless navigation to ensure a smooth shopping experience.</div>
+                    </div>
+
+                </div>
+                <div class="card-container">
+
+
+                    <div class="card">
+                        <div class="icon"><img src="img/icons/contmag.svg" alt="Icon"></div>
+                        <h1 class="title">Content Management</h1>
+                        <div class="description">We develop custom CMS solutions that cater to specific content management needs. Our CMS solutions enable businesses to efficiently manage and update website content, including text, images, videos, and other multimedia elements.</div>
+                    </div>
+
+                    <div class="card">
+                        <div class="icon"><img src="img/icons/cosweb.svg" alt="Icon"></div>
+                        <h1 class="title">Custom Web</h1>
+                        <div class="description">At Amaze, we offer custom web application development services, we create solutions from scratch, tailored to meet specific requirements and unique design preferences. We offer more flexibility and control over the design and functionality.</div>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+            <div class="col-1" style="margin-top:15%">
+                <img src="img/common/right-frame.png" />
             </div>
         </div>
         <div class="row frame-background" style="display: flex; justify-content: center;">
@@ -598,7 +824,7 @@
                     </div>
                 </div>
             </div>
-        </div> 
+        </div>
 
         <div class="row frame-background" style="display: flex; justify-content: center;">
             <div class="col-3 frame-card">
@@ -631,6 +857,51 @@
                 </div>
             </div>
         </div>
+        <div class="stats-section">
+            <p style="color:white;text-align:center">WE RE ON A MISSION TO</p>
+            <h2>Help Business Grow Faster than Ever</h2>
+            <div class="stats-container mt-5">
+                <div class="stat-box">
+                    <h2>9</h2>
+                    <span><img src="img/about-us/rocket_launch.png"> <label>Years in <br /> Business</label></span>
+                </div>
+                <div class="stat-box">
+                    <h2>200+</h2>
+                    <span> <img src="img/about-us/smile.png"></span><label>Retaining <br /> Customers</label>
+                </div>
+                <div class="stat-box">
+                    <h2>80</h2>
+                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>200</h2>
+                    <span><img src="img/about-us/web.png"></span><label>Web Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>120</h2>
+                    <span><img src="img/about-us/award.png"> <label>Amazing <br /> Amazeians</label></span>
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
+            <div class="col-12 col-md-4 text-center mb-3 mb-md-0" style="background-image: url('img/common/Frame 2383.png');width:30% ">
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+            </div>
+            <div class="col-12 col-md-8 text-center text-md-start" style="margin-left:40px">
+                <p style="color:#fff">CONNECT WITH US</p>
+                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <label class="mt-2" style="color:#fff">
+                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    you need to set the right goals - and the tools you need.
+                </label><br />
+                <button class="submibtn mt-3" style="color:#fff"><img src="img/about-us/Send.png" />Send Enquiry</button>
+
+            </div>
+
+        </div>
+
+
+
     </main>
     <footer>
         <div class="footer-container">
@@ -674,9 +945,9 @@
         <div class="footer-bottom">
             <div class="social-icons">
                 <a href="#"><img style="width:25px" src="/img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px"  src="/img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px"  src="/img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px"  src="/img/icons/ic-linkedin.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-insta.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-twitter.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
                 <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
@@ -685,17 +956,7 @@
         </div>
     </footer>
 
-    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-    <!-- Uncomment below i you want to use a preloader -->
-    <div id="preloader"></div>
-
-    <!-- Template Main Javascript File -->
-    <script src="js/main.js"></script>
-
-    <script>
-        document.getElementById("year").innerHTML = new Date().getFullYear();
-    </script>
+  
 
 </body>
 </html>
