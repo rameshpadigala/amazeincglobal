@@ -148,7 +148,11 @@
             box-sizing: border-box;
             animation: marquee 10s linear infinite;
         }
-
+        .boxdiv h3 {
+            font-size: 18px;
+            font-weight: 800;
+            margin-top: 5px;
+        }
         .container label {
             color: grey;
         }
@@ -161,6 +165,39 @@
         .thirdmiddiv label {
             color: #fff;
         }
+        .thirdsecdiv label {
+            color: #fff;
+        }
+        .middiv label {
+            color: #fff;
+        }
+        .input-group {
+            max-width: 30%;
+        }
+
+            .input-group img {
+                position: absolute;
+                left: 10px;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 20px;
+                height: 20px;
+            }
+
+            .input-group input {
+                width: 100%;
+                padding: 10px 10px 10px 40px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+            }
+
+            .input-group textarea {
+                width: 100%;
+                padding: 10px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                font-size: 16px;
+            }
         /*footer*/
         .footer-container {
             display: flex;
@@ -390,38 +427,70 @@
                     <div class="col-lg-11">
                         <div class="row">
                             <div class="col-lg-12 mt-4">
-                                <input class="forminput" type="text" placeholder="Enter Name" required>
+                                <div class="input-group">
+                                    <img src="img/digiproducts_services/name.svg" alt="Name Icon">
+                                    <input class="forminput" style="border-radius:7px" type="text" placeholder="Your Name" required>
+                                </div>
                             </div>
-                            <div class="col-lg-12 mt-4" style="width:50%">
-                                <input class="forminput" type="tel" placeholder="Enter Phone" required>
-
-                                <input class="forminput ms-1" type="email" placeholder="Enter Email" required>
+                            <div class="col-lg-12 mt-4" style="width:49%;display:flex">
+                                <div class="input-group">
+                                    <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                    <input class="forminput" style="border-radius:7px" type="tel" placeholder="Enter Phone" required>
+                                </div>
+                                <div class="input-group ms-3">
+                                    <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                    <input class="forminput" style="border-radius:7px" type="email" placeholder="Enter Email" required>
+                                </div>
                             </div>
                             <div class="col-lg-12 mt-4">
-                                <textarea class="forminput" rows="4" placeholder="Type something..."></textarea>
+                                <textarea class="forminput" style="border-radius:7px" rows="4" placeholder="Type something..."></textarea>
                             </div>
                             <div class="col-lg-12 mt-4">
                                 <button class="submibtn" style="width:30%"><img src="img/about-us/Send.png" />Send Enquiry</button>
                             </div>
+
                         </div>
                     </div>
                 </div>
             </form>
         </div>
-        <div style="text-align:center">
+        <div>
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ startups and business</b></h2>
             <marquee behavior="scroll" direction="left">
                 <img src="img/about-us/aboutus-logo 1.png" />
             </marquee>
+        </div>
+        <div class="container" style="background-color: #476D9D; border-radius: 0px 0px 70px 70px; width: 75%; padding: 20px; ">
+            <div class="row" style="color:#fff">
+                <div class="col-lg-3">
+                    <img src="img/digiproducts_services/digioffice 1.png" />
+                </div>
+                <div class="col-lg-1"></div>
+                <div class="col-lg-7">
+                    <h2><b>Experience Exponential Growth with digiOffice HRMS software.</b></h2>
+                    <label class="mt-2" style="color:#fff">
+                        <b>
+                            digiOffice Core HR software efficiently manages employee data and processes, including payroll, time tracking, and attendance tracking.
+                            It supports learning and development with tailored courses, measurable performance improvements, and performance management that
+                            facilitates experiential growth, value creation, and Online assessment platforms for recruitment enable competency-based talent hiring,
+                            changing the recruitment process.
+                        </b>
+                    </label>
+                    <button class="submibtn mt-3" type="button" style="float: inline-end; background: #A1BF36; color: white;">Know more</button>
+                </div>
+                <div class="col-lg-1"></div>
+            </div>
+        </div>
+        <div class="mt-3" style="text-align:center">
             <label style="font-size:16px">
                 It is a collaboration platform for employees to collaborate and work remotely. Be it working from home or working at the office,<br />
                 digiOffice helps employers to track productivity of their employees.
             </label>
         </div>
-        <div class="container mt-4">
+        <div class="container boxdiv mt-4">
             <div class="row">
                 <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm mob.svg" />
+                    <img src="img/digiproducts_services/dgioffice icon1.svg" />
                     <h3>digiOffice Core HR</h3>
                     <label>
                         Efficiently manage and maintain employee data and HR processes.
@@ -430,7 +499,7 @@
                     </label>
                 </div>
                 <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm web app.svg" />
+                    <img src="img/digiproducts_services/digioffice icon2.svg" />
                     <h3>digiOffice Payroll</h3>
                     <label>
                         The payroll management system supports your employees by handling all requirements relating to accounting
@@ -439,7 +508,7 @@
                     </label>
                 </div>
                 <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm management.svg" />
+                    <img src="img/digiproducts_services/digioffice icon3.svg" />
                     <h3>digiOffice Learning and Development</h3>
                     <label>
                         Enhance your employees' abilities with tailored hr training and development courses that result
@@ -447,7 +516,7 @@
                     </label>
                 </div>
                 <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm management.svg" />
+                    <img src="img/digiproducts_services/digioffice icon4.svg" />
                     <h3>digiOffice Performance Management</h3>
                     <label>
                         Initiate experiential growth of employee performance by facilitating a new work mindset with high levels
@@ -456,7 +525,7 @@
                     </label>
                 </div>
                 <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm management.svg" />
+                    <img src="img/digiproducts_services/digioffie icon5.svg" />
                     <h3>digiOffice Recruitment</h3>
                     <label>
                         Getting end-to-end online assessment platforms for recruitment enable organizations to execute competency-based
@@ -924,7 +993,7 @@
             <div class="container ">
                 <div class="row">
                     <div class="col-lg-1"></div>
-                    <div class="col-lg-7">
+                    <div class="col-lg-7 mb-5">
                         <h3 class="mt-5"><b>Performance Management</b></h3>
                         <div class="row mt-5">
                             <div class="col-lg-6">
@@ -1178,7 +1247,7 @@
                 <div class="col-5" style="background-image: url('img/common/Frame 2383.png');width:30% ">
                     <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
                 </div>
-                <div class="col-7" style="margin:30px 0px 0px 50px">
+                <div class="col-7 mb-5" style="margin:30px 0px 0px 50px">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
