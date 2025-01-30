@@ -430,13 +430,7 @@
             line-height: normal;
         }
 
-        .background-frame {
-            background-image: url('img/mob-app/green-frame.png');
-            background-position: center left;
-            background-repeat: no-repeat;
-            min-height: 300px;
-            background-position: bottom;
-        }
+        
 
         .mobileview {
             display: none !important;
@@ -448,13 +442,7 @@
                 display: none !important;
             }
 
-            .background-frame {
-                background-image: none;
-                background-size: cover;
-                background-position: center left;
-                background-repeat: no-repeat;
-                min-height: 300px;
-            }
+            
 
             .mobileview {
                 display: flex !important;
@@ -488,6 +476,89 @@
             letter-spacing: 3.5px;
             text-transform: uppercase;
         }
+
+
+        
+
+        .home-head-section {
+            text-align: center;
+            margin-top: 105px;
+        }
+
+        .head-font {
+            color: #6a7682;
+            font-size: 12px;
+            letter-spacing: 2.5px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .heading-font {
+            color: #2E3C4E;
+            text-align: center;
+            font-size: 34px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 0.25px;
+        }
+
+
+        .testing-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .testing-card { 
+            max-width: 500px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+        }
+         
+
+            .testing-card img {
+                width: 50px;
+                height: 50px;
+                margin-bottom: 10px;
+            }
+
+            .testing-card h6 {
+                font-size: 20px;
+                font-weight: bold;
+                margin-bottom: 10px;
+                color: black;
+            }
+
+            .testing-card p {
+                margin-top:4%;
+                font-size: 14px;
+                color: dimgrey;
+            }
+
+         
+        @media (max-width: 1024px) {
+            .testing-card {
+                flex: 1 1 calc(50% - 20px); 
+            }
+        }
+
+        @media (max-width: 768px) {
+            .testing-card {
+                flex: 1 1 100%; 
+            }
+        }
+
 
     </style>
 </head>
@@ -546,11 +617,11 @@
 
         <div class="row align-items-center">
             <div class="col-md-1 d-none d-md-block">
-                <img src="img/common/left-frame.png" style="width:90%" />
+
             </div>
 
-            <div class="col-md-5 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column">
-                <label class="frame-head">Shaping the next tech revolution</label>
+            <div class="col-md-5 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column" style="margin-bottom:25%">
+                <label class="frame-head">Amaze One guarantees precise software testing, never leaving quality to chance.</label>
                 <h1><b>Best Application Testing <br /> Services in USA</b></h1>
                 <p class="content-description">Our QA engineers ensure a fine-tuned methodology for every facet of a software project from its very core before delivery.</p>
                 <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'" style="width:30%">Contact Us Now</button>
@@ -559,17 +630,17 @@
             </div>
 
 
-            <div class="col-md-6 col-12 background-frame d-flex justify-content-md-end justify-content-center webview">
-                <img src="img/mob-app/iPhone 13.png" class="img-fluid" />
+            <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center webview">
+                <img src="img/apptesting/backgroundframe.svg" class="img-fluid" />
             </div>
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
-                <img src="img/mob-app/mobileframe.png" class="img-fluid" />
+                <img src="img/apptesting/mobileframe.png" class="img-fluid" />
             </div>
 
             <div class="col-12 mt-3 mobileview">
                 <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'" style=" width: 95%;">Contact Us Now</button>
             </div>
-
+            
         </div>
         <div class="row mt-5 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
@@ -580,6 +651,95 @@
             </div>
 
         </div>
+
+        <div class="row">
+            <div class="col-12 home-head-section">
+
+                <label class="head-font">QA Testing services</label>
+                <h1><b class="heading-font">Elevate Quality and Ensure Flawless Performance</b></h1>
+            </div>
+            <div class="col-1">
+                <img src="img/common/left-frame.png" />
+            </div>
+            <div class="col-10 testing-container">
+                <div class="testing-card">
+                    <img src="img/apptesting/testplanning.svg" alt="Strategic Test Planning">
+                    <h6>Strategic Test Planning</h6>
+                    <p>We analyse requirements to develop the best test strategy in software testing, ensuring a comprehensive design and regulation of the process.</p>
+                </div>
+
+                <div class="testing-card">
+                    <img src="img/apptesting/QAdoc.svg" alt="QA Documentation">
+                    <h6>QA Documentation</h6>
+                    <p>We are the vigilant guardians of service quality, using our expertise to detect, assess, and rectify any software issues that might impact the user experience..</p>
+                </div>
+
+                <div class="testing-card">
+                    <img src="img/apptesting/manualQAtest.svg" alt="Manual QA Testing">
+                    <h6>Manual QA Testing</h6>
+                    <p>In the realm of manual testing, we use a manual approach to detect and pinpoint flaws and glitches within software systems.</p>
+                </div>
+
+                <div class="testing-card">
+                    <img src="img/apptesting/network-settings.svg" alt="Web Testing Automation">
+                    <h6>Web Testing Automation</h6>
+                    <p>Our experts are dedicated to providing exceptional value through automation testing, recognizing reliability & efficiency in the rapidly evolving digital landscape.</p>
+                </div>
+
+                <div class="testing-card">
+                    <img src="img/apptesting/mobileapptesting.svg" alt="Mobile App Testing">
+                    <h6>Mobile App Testing</h6>
+                    <p>We harness the potential of A/B testing to refine mobile app and deliver exceptional experiences that drive success.</p>
+                </div>
+
+                <div class="testing-card">
+                    <img src="img/apptesting/performancetesting.svg" alt="Performance Testing">
+                    <h6>Performance Testing</h6>
+                    <p>Through rigorous performance testing, we thoroughly assess various system parameters, guaranteeing that our services exceed the highest standards of quality and reliability.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/functtesting.svg" alt="Performance Testing">
+                    <h6>Functional Testing</h6>
+                    <p>Functional testing is a crucial service that we provide to ensure the seamless performance and reliability of applications and systems.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/black-boxtesting.svg" alt="Performance Testing">
+                    <h6>Black Box Testing</h6>
+                    <p>With our black-box testing expertise, we assure that software will perform as intended, ensuring the overall success of the project.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/smoketesting.svg" alt="Performance Testing">
+                    <h6>Smoke Testing</h6>
+                    <p>We conduct smoke tests on each build to ensure the product is ready for testing, preventing further testing from being time-consuming and resource-intensive.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/intetesting.svg" alt="Performance Testing">
+                    <h6>Integration Testing</h6>
+                    <p>Our dedicated testers diligently assess how each module of our service performs within the integrated environment.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/loadtesting.svg" alt="Performance Testing">
+                    <h6>Stress/Load Testing</h6>
+                    <p>We leverage tools and methodologies to conduct comprehensive load tests to improve performance bottlenecks and ensure stability on sites, applications, and systems.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/whiteboxtesting.svg" alt="Performance Testing">
+                    <h6>White-Box Testing</h6>
+                    <p>White box testing is an indispensable part of our service offering, designed to provide a reliable software solution.</p>
+                </div>
+                <div class="testing-card">
+                    <img src="img/apptesting/regressionTesting.svg" alt="Performance Testing">
+                    <h6>Regression Testing</h6>
+                    <p>At our service, we prioritise regression testing to identify and rectify any potential issues that might arise as code evolves and maintain impeccable performance.</p>
+                </div>
+            </div>
+            <div class="col-1" style="margin-top:20%">
+                <img src="img/common/right-frame.png" />
+            </div>
+
+        </div>
+        
+
 
         <div class="row frame-background" style="display: flex; justify-content: center;">
             <div class="col-3 frame-card">

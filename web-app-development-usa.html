@@ -502,60 +502,59 @@
                     font-size: 12px;
                 }
         }
-        .card-container {
-            display: flex; 
-            gap: 20%;
-            justify-content: center;
-            flex-wrap:wrap;
-        }
-
-        .card {
+        .testing-container {
             display: flex;
-            width: 23%;
-            padding: 24px;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            border-radius: 20px;
-            background: #2E3C4E;
-            border-radius: 2rem;
-            height: 334px;
-            margin-top: 17px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
         }
 
-            .card .icon {
+        .testing-card {
+            max-width: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #2E3C4E;
+        }
+
+
+            .testing-card img {
                 width: 50px;
                 height: 50px;
-                margin: 0 auto 15px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
+                margin-bottom: 10px;
             }
 
-                .card .icon img {
-                    height: 50px;
-                }
-
-            .card .title {
-                color: white;
-                text-align: center;
+            .testing-card h6 {
                 font-size: 20px;
-                font-style: normal;
-                font-weight: 700;
-                line-height: normal;
-                letter-spacing: 0.15px;
-                margin-top: 10px;
+                font-weight: bold;
+                margin-bottom: 10px;
+                color: white;
             }
 
-            .card .description {
-                color: white;
-                text-align: center;
+            .testing-card p {
+                margin-top: 4%;
                 font-size: 14px;
-                font-style: normal;
-                font-weight: 400;
-                line-height: 23px;
-                letter-spacing: 0.5px;
+                color: white;
             }
+
+
+        @media (max-width: 1024px) {
+            .testing-card {
+                flex: 1 1 calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .testing-card {
+                flex: 1 1 100%;
+            }
+        }
 
             
         @media (max-width: 768px) {
@@ -616,8 +615,7 @@
             font-size: 12px;
             font-style: normal;
             font-weight: 400;
-            line-height: normal;
-            letter-spacing: 3.5px;
+            line-height: normal; 
             text-transform: uppercase;
         }
     </style>
@@ -726,42 +724,32 @@
             <div class="col-1">
                 <img src="img/common/left-frame.png" />
             </div>
-            <div class="col-10">
+            
 
-                <div class="card-container">
-                    <div class="card">
-                        <div class="icon"><img src="img/icons/entpress.svg" alt="Icon"></div>
-                        <h1 class="title">Enterprise Solutions</h1>
-                        <div class="description">We work closely with enterprise-level clients; we create outstanding, high-performing custom web apps & Websites; we understand the specific functionality and requirements of businesses; and we develop solutions that align with your goals and objectives..</div>
 
-                    </div>
-                    <div class="card">
-                        <div class="icon"><img src="img/icons/bxs_store.svg" alt="Icon"></div>
-                        <h1 class="title">E-Commerce</h1>
-                        <div class="description">At Amaze we specialize in building e-commerce portals from scratch enhancing platforms. we create user-friendly interfaces, attractive designs, and seamless navigation to ensure a smooth shopping experience.</div>
-                    </div>
-
+            <div class="col-10 testing-container">
+                <div class="testing-card">
+                    <img src="img/icons/entpress.svg" alt="Icon">
+                    <h6>Enterprise Solutions</h6> 
+                    <p>We work closely with enterprise-level clients; we create outstanding, high-performing custom web apps & Websites; we understand the specific functionality and requirements of businesses; and we develop solutions that align with your goals and objectives.</p>
+                </div> 
+                <div class="testing-card">
+                    <img src="img/icons/bxs_store.svg" alt="Icon">
+                    <h6>E-Commerce</h6> 
+                    <p>At Amaze we specialize in building e-commerce portals from scratch enhancing platforms. we create user-friendly interfaces, attractive designs, and seamless navigation to ensure a smooth shopping experience.</p>
+                </div> 
+                <div class="testing-card">
+                    <img src="img/icons/contmag.svg" alt="Icon">
+                    <h6>Content Management</h6> 
+                    <p>We develop custom CMS solutions that cater to specific content management needs. Our CMS solutions enable businesses to efficiently manage and update website content, including text, images, videos, and other multimedia elements.</p>
                 </div>
-                <div class="card-container">
-
-
-                    <div class="card">
-                        <div class="icon"><img src="img/icons/contmag.svg" alt="Icon"></div>
-                        <h1 class="title">Content Management</h1>
-                        <div class="description">We develop custom CMS solutions that cater to specific content management needs. Our CMS solutions enable businesses to efficiently manage and update website content, including text, images, videos, and other multimedia elements.</div>
-                    </div>
-
-                    <div class="card">
-                        <div class="icon"><img src="img/icons/cosweb.svg" alt="Icon"></div>
-                        <h1 class="title">Custom Web</h1>
-                        <div class="description">At Amaze, we offer custom web application development services, we create solutions from scratch, tailored to meet specific requirements and unique design preferences. We offer more flexibility and control over the design and functionality.</div>
-                    </div>
+                <div class="testing-card">
+                    <img src="img/icons/cosweb.svg" alt="Icon">
+                    <h6>Custom Web</h6> 
+                    <p>At Amaze, we offer custom web application development services, we create solutions from scratch, tailored to meet specific requirements and unique design preferences. We offer more flexibility and control over the design and functionality.</p>
                 </div>
 
-
-
-
-
+                
             </div>
             <div class="col-1" style="margin-top:15%">
                 <img src="img/common/right-frame.png" />
@@ -950,7 +938,7 @@
                 <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+                <span class="footer-txt">Â©  2025 Amaze One. All rights reserved.</span>
             </div>
 
         </div>

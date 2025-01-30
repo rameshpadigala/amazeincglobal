@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Amaze One</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <link href="img/common/favicon.png" rel="icon">
+
+    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            overflow-x: hidden;
+        }
+
+        header {
+            /*padding:1rem;*/
+            background: #fff;
+            /*box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);*/
+            position: fixed !important;
+            top: 0;
+            width: 100%;
+            z-index: 1000 !important;
+            display: flex;
+            justify-content: center;
+        }
+
+        .showinweb {
+            display: none !important;
+        }
+
+        .showinmob {
+            display: block !important;
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 15px;
+        }
+
+        #logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            margin-right: 20px;
+        }
+
+            #logo img {
+                height: 50px;
+                width: auto;
+            }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 20px;
+            flex-grow: 1;
+        }
+
+            .nav-menu li {
+                font-size: 14px;
+                font-weight: bold;
+                text-transform: capitalize;
+                margin: 0 10px;
+            }
+
+                .nav-menu li a {
+                    color: #000;
+                    transition: color 0.3s;
+                }
+
+        .enquire-now {
+            background: #336699;
+            color: white;
+            width: 145px;
+            height: 42px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: auto;
+            margin-bottom: 15px;
+        }
+
+        .dropdown-container {
+            position: relative;
+        }
+
+        .navbar-toggler {
+            cursor: pointer;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+            .dropdown-menu ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .dropdown-menu li {
+                padding: 10px;
+            }
+
+                .dropdown-menu li a {
+                    color: #000;
+                    text-decoration: none;
+                }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .footer-logo {
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+
+            .footer-logo img {
+                width: 150px;
+                height: auto;
+                margin-bottom: 10px;
+            }
+
+            .footer-logo p {
+                font-size: 14px;
+                color: #666;
+            }
+
+        .footer-links {
+            min-width: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+            .footer-links h3 {
+                color: #476D9D;
+                font-size: 20px;
+                font-weight: 700;
+            }
+
+            .footer-links ul {
+                list-style: none;
+                padding: 0;
+            }
+
+            .footer-links li {
+                margin-bottom: 8px;
+            }
+
+                .footer-links li a {
+                    font-size: 14px;
+                    color: #6A7682;
+                    text-decoration: none;
+                }
+
+
+
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            gap: 10px;
+        }
+
+            .footer-bottom .social-icons {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+            }
+
+
+        @media (max-width: 768px) {
+            .footer-bottom {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                text-align: center;
+                color: #476D9D;
+                text-decoration: none;
+            }
+
+            .footer-bottom .social-icons a,
+            .footer-bottom .social-icons .footer-txt,
+            .footer-bottom .social-icons span {
+                display: inline-block;
+                margin-right: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .social-icons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-txt {
+                font-size: 12px;
+                text-align: center;
+                color: #476D9D;
+                text-decoration: none;
+                margin-top: 10px;
+            }
+        }
+
+        @media only screen and (max-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+        }
+
+        @media only screen and (min-width: 600px) {
+            .showinweb {
+                display: none !important;
+            }
+
+            .showinmob {
+                display: block !important;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .showinweb {
+                display: block !important;
+            }
+
+            .showinmob {
+                display: none !important;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                margin-top: 20px;
+            }
+        }
+
+        .stats-section h2 {
+            font-size: 3rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .stats-section {
+            background-color: #a3c038;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+
+        .stats-container {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .stat-box img {
+            margin-bottom: 25px;
+        }
+
+
+
+
+        .frame-background {
+            background-color: #2E3C4E;
+            padding: 2%;
+            height: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .frame-card {
+            background-color: #fff;
+            color: #333;
+            border-radius: 10px;
+            padding: 1%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            max-width: 300px;
+            margin: 10px;
+        }
+
+
+        .frame-icon {
+            width: 100%;
+            height: auto;
+            border-radius: 2px;
+        }
+
+        .frame-section {
+            color: #476D9D;
+            font-weight: 700;
+            font-size: 17px;
+            margin: 4% 0;
+        }
+
+        .frame-description {
+            color: #6A7682;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 24px;
+            letter-spacing: 0.5px;
+        }
+
+
+        @media (max-width: 768px) {
+            .frame-card {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .frame-card {
+                width: 30%;
+            }
+        }
+
+        .framelink {
+            border: none;
+            outline: none;
+            background: none;
+            color: #A1BF36;
+            text-align: left;
+        }
+
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            animation: marquee 10s linear infinite;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        .trusted {
+            color: #3B4859;
+            text-align: center;
+            font-size: 27px !important;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+        }
+
+
+      
+
+        .mobileview {
+            display: none !important;
+        }
+
+
+        @media (max-width: 768px) {
+            .webview {
+                display: none !important;
+            }
+ 
+
+            .mobileview {
+                display: flex !important;
+                justify-content: center;
+            }
+        }
+
+        .submibtn {
+            background-color: #476D9D;
+            border: 3px solid #476D9D;
+            padding: 1%;
+            border-radius: 5px;
+            color: white;
+        }
+
+        .content-description {
+            color: grey;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 27px;
+            letter-spacing: 0.5px;
+        }
+        .frame-head {
+            color: #6A7682;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 3.5px;
+            text-transform: uppercase;
+        }
+        .mobileimage {
+            height: auto;
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+            display: block;
+        }
+        @media only screen and (max-width: 600px) {
+            .mobileimage {
+                height: 100% !important;
+                width: 50%;
+                /* margin-left: 0px !important; */
+                margin-top: 0px !important;
+            }
+        }
+
+
+       
+        .home-head-section {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .head-font {
+            color: #6a7682;
+            font-size: 12px;
+            letter-spacing: 2.5px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .heading-font {
+            color: #2E3C4E;
+            text-align: center;
+            font-size: 34px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 0.25px;
+        }
+
+
+        .testing-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .testing-card { 
+            max-width: 350px;
+            display: flex;
+            width: 25%;
+            padding: 24px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            background: #2E3C4E;
+            border-radius: 2rem;
+            height: 357px;
+            margin-top: 17px;
+        }
+
+
+            .testing-card img {
+                width: 100px;
+                height: 100px;
+                margin-bottom: 10px;
+            }
+
+            .testing-card h6 {
+                font-size: 20px;
+                font-weight: bold;
+                margin-bottom: 10px;
+                color: white;
+                text-align:center;
+            }
+
+            .testing-card p {
+                margin-top: 4%;
+                font-size: 14px;
+                color: white;
+                text-align: center;
+            }
+            .testing-card button {
+                width: 140px;
+                border: none;
+                padding: 7px;
+                color: white;
+                background-color: #A1BF36;
+                border-radius: 8px;
+            }
+
+
+        @media (max-width: 1024px) {
+            .testing-card {
+                flex: 1 1 calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .testing-card {
+                flex: 1 1 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="showinweb mt-2">
+            <div class="header-bar">
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="img/common/logo.png" alt="Logo" />
+                    </a>
+                </div>
+                <nav id="nav-menu-container">
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li class="dropdown"><a href="#">Products</a></li>
+                        <li class="dropdown"><a href="#">Services</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="reach-us.html">Reach Us</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                    </ul>
+                </nav>
+                <button class="enquire-now">Enquire Now</button>
+            </div>
+        </div>
+
+        <div class="showinmob">
+            <div class="header-bar">
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="img/common/logo.png" alt="Logo" />
+                    </a>
+                </div>
+                <div class="dropdown-container">
+                    <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
+                    <div id="dropdownMenu" class="dropdown-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about-us.html">About Us</a></li>
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="reach-us.html">Reach Us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main style="margin-top: 3%;">
+        <div class="row align-items-center">
+            <div class="col-md-1 d-none d-md-block">
+                <img src="img/common/left-frame.png" style="width:90%" />
+            </div>
+
+            <div class="col-md-5 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column" style="margin-bottom:15%">
+                <label class="frame-head">Amplify Your Online Presence</label>
+                <h1><b>Our Digital Marketing <br />Services in USA</b></h1>
+                <p class="content-description">Amaze One digital marketing agency USA, we help you reach the right audience, from local to global; we are upfront for all sizes of business.</p>
+                <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'" style="width:30%">Contact Us Now</button>
+
+
+            </div>
+
+
+            <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center webview">
+                <img src="img/digital-marketing/backframe.png" class="img-fluid" />
+            </div>
+            <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
+                <img src="img/digital-marketing/mobileframe.png" class="img-fluid" />
+            </div>
+
+            <div class="col-12 mt-3 mobileview">
+                <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'" style=" width: 95%;">Contact Us Now</button>
+            </div>
+
+        </div>
+        <div class="row mt-5 mb-4">
+            <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
+                <h2 class="trusted">Trusted by over 100+ startups and business</h2>
+                <marquee behavior="scroll" direction="left">
+                    <img src="img/about-us/aboutus-logo 1.png" />
+                </marquee>
+            </div>
+
+        </div>
+
+
+        <div class="row">
+            <div class="col-12 home-head-section">
+
+                <label class="head-font">Grow your business</label>
+                <h1><b class="heading-font">Amaze Starter Kit</b></h1>
+            </div>
+
+            <div class="col-1">
+                <img src="img/common/left-frame.png" />
+            </div>
+            <div class="col-10 testing-container">
+                <div class="testing-card">
+                    <img src="img/digital-marketing/seo.svg" alt="Web Design and Development">
+                    <h6>SEO</h6>
+                    <p>We optimize organic traffic, SEO best practices, and SEM for businesses, ensuring desired visibility through matching major algorithms & staying updated.</p>
+                    <button>Know More</button>
+                </div>
+                <div class="testing-card">
+                    <img src="img/digital-marketing/smm.svg" alt="Logo and Branding Kit">
+                    <h6>SMM</h6>
+                    <p>SMM agency USA. We take a unique approach to grabbing the audience's attention by running creative ads to propel sales through our various strategies.</p>
+                    <button>Know More</button>
+                </div>
+                <div class="testing-card">
+                    <img src="img/digital-marketing/smo.svg" alt="Digital Marketing">
+                    <h6>SMO</h6>
+                    <p>We assist social media optimization of your brand's media presence by providing the right information to reach the right audience and drive traffic.</p>
+                    <button>Know More</button>
+                </div>
+                <div class="testing-card">
+                    <img src="img/digital-marketing/aso.svg" alt="SMS and Email Marketing">
+                    <h6>ASO</h6>
+                    <p>We create a distinctive mobile application optimization to define app metrics, aiming to boost conversion rates and user retention, to drive higher downloads.</p>
+                    <button>Know More</button>
+                </div>
+                <div class="testing-card">
+                    <img src="img/digital-marketing/e-commseo.svg" alt="Search Engine Optimization">
+                    <h6>E-commerce SEO</h6>
+                    <p>Elevate your E-commerce SEO game and outshine your competitors. With our specialised services, we boost product visibility and drive sales in the thriving E-commerce landscape.</p>
+                    <button>Know More</button>
+                </div>
+
+
+            </div>
+
+            <div class="col-1" style="margin-top:20%">
+                <img src="img/common/right-frame.png" />
+            </div>
+        </div>
+
+        <div class="row frame-background" style="display: flex; justify-content: center;">
+            <div class="col-3 frame-card">
+                <img src="img/index/digimartframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Digitial Marketing</h6>
+
+                    <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>
+            </div>
+
+            <div class="col-3 frame-card">
+                <img src="img/index/searchengineframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Search Engine Optimization</h6>
+                    <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>
+            </div>
+
+            <div class="col-3 frame-card">
+                <img src="img/index/amazekitframe.png" class="frame-icon" />
+                <div>
+                    <h6 class="frame-section">Amaze Starter Kitn</h6>
+                    <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
+                    <a class="framelink" href="">Learn More<img src="img/icons/Icon Right.svg"></a>
+
+
+                </div>
+            </div>
+        </div>
+        <div class="stats-section">
+            <p style="color:white;text-align:center">WE RE ON A MISSION TO</p>
+            <h2>Help Business Grow Faster than Ever</h2>
+            <div class="stats-container mt-5">
+                <div class="stat-box">
+                    <h2>9</h2>
+                    <span><img src="img/about-us/rocket_launch.png"> <label>Years in <br /> Business</label></span>
+                </div>
+                <div class="stat-box">
+                    <h2>200+</h2>
+                    <span> <img src="img/about-us/smile.png"></span><label>Retaining <br /> Customers</label>
+                </div>
+                <div class="stat-box">
+                    <h2>80</h2>
+                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>200</h2>
+                    <span><img src="img/about-us/web.png"></span><label>Web Apps <br /> Developed</label>
+                </div>
+                <div class="stat-box">
+                    <h2>120</h2>
+                    <span><img src="img/about-us/award.png"> <label>Amazing <br /> Amazeians</label></span>
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
+            <div class="col-12 col-md-4 text-center mb-3 mb-md-0" style="background-image: url('img/common/Frame 2383.png');width:30% ">
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+            </div>
+            <div class="col-12 col-md-8 text-center text-md-start" style="margin-left:40px">
+                <p style="color:#fff">CONNECT WITH US</p>
+                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <label class="mt-2" style="color:#fff">
+                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    you need to set the right goals - and the tools you need.
+                </label><br />
+                <button class="submibtn mt-3" style="color:#fff"><img src="img/about-us/Send.png" />Send Enquiry</button>
+
+            </div>
+
+        </div>
+
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/common/logo.png" alt="Amaze One Logo">
+                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Popular Services</h3>
+                <ul>
+                    <li><a href="#">Mobile App Development</a></li>
+                    <li><a href="#">Amaze Starter Kit</a></li>
+                    <li><a href="#">Web App Development</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Popular Products</h3>
+                <ul>
+                    <li><a href="#">digiFMS</a></li>
+                    <li><a href="#">digiCMS</a></li>
+                    <li><a href="#">digiPM</a></li>
+                    <li><a href="#">digiOffice</a></li>
+                    <li><a href="#">digiLMP</a></li>
+                    <li><a href="#">digiHospital</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#"><img style="width:25px" src="/img/icons/ic-facebook.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-insta.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-twitter.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
+                <a href="#" class="footer-txt">Terms of Service</a>
+                <a href="#" class="footer-txt">Privacy Policy</a>
+                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+            </div>
+
+        </div>
+    </footer>
+
+   
+</body>
+</html>
