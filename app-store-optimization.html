@@ -414,6 +414,10 @@
             display: none !important;
         }
 
+        .mobilecontainerview {
+            display: none !important
+        }
+
         @media (max-width: 768px) {
             .webview {
                 display: none !important;
@@ -441,19 +445,20 @@
                 flex-direction: column;
                 width: 100%;
                 padding: 20px 0;
-            } 
+            }
+
             .mobilecontainerview {
                 display: flex !important;
                 justify-content: center;
                 align-items: center;
                 flex-direction: column;
-                
+                width: 100%;
+                padding: 20px 0;
+                align-content: flex-end;
             }
         }
 
-        .mobilecontainerview {
-            display: none !important
-        }
+
 
         .submibtn {
             background-color: #476D9D;
@@ -497,7 +502,7 @@
             display: block;
         }
 
-         
+
 
         .home-head-section {
             text-align: center;
@@ -590,15 +595,25 @@
             color: white;
             font-size: 14px;
             font-weight: bold;
-            padding: 5px 10px;
+            padding: 5px 15px; /* More padding for better spacing */
             border-radius: 20px;
             display: flex;
             align-items: center;
+            justify-content: center; /* Centers the content properly */
             gap: 5px;
+            white-space: nowrap; /* Prevents wrapping */
+            min-width: 180px; /* Ensures enough space */
+        }
+
+        .ribbon .star {
+            display: flex;
+            align-items: center;
         }
 
 
+
         .mobile-card .ribbon {
+            position: absolute;
             position: absolute;
             top: -10px;
             left: 50%;
@@ -607,11 +622,14 @@
             color: white;
             font-size: 14px;
             font-weight: bold;
-            padding: 5px 10px;
+            padding: 5px 15px; /* More padding for better spacing */
             border-radius: 20px;
             display: flex;
             align-items: center;
+            justify-content: center; /* Centers the content properly */
             gap: 5px;
+            white-space: nowrap; /* Prevents wrapping */
+            min-width: 180px; /* Ensures enough space */
         }
 
 
@@ -827,7 +845,7 @@
             background: rgba(0, 0, 0, 0.05);
             border-radius: 5px;
         }
-      
+
         .dropdown h3, .mobiledropdown h3 {
             background-color: #f1f1f1;
             padding: 10px;
@@ -842,19 +860,19 @@
             transition: background-color 0.3s ease;
         }
 
-         
+
             .dropdown h3:hover, .mobiledropdown h3:hover {
                 background-color: #e1e1e1;
             }
 
-           
+
             .dropdown h3 img, .mobiledropdown h3 img {
                 width: 16px;
                 height: 16px;
                 transition: transform 0.3s;
             }
 
-    
+
         .dropdown ul, .mobiledropdown ul {
             list-style: none;
             display: none;
@@ -865,9 +883,8 @@
 
 
             .dropdown ul li, .mobiledropdown ul li {
-                padding: 8px 20px;
                 font-size: 14px;
-                color: black !important; 
+                color: black !important;
             }
 
 
@@ -875,9 +892,6 @@
             display: block;
             text-align: start;
         }
-
-
-    
     </style>
 </head>
 
@@ -934,9 +948,9 @@
         <div class="background-frame">
             <div class="row align-items-center" style="margin:-5%;">
                 <div class="col-md-12 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column">
-                    <label class="frame-head">Get SEO Digital Marketing services from an expert company in USA</label>
-                    <h1 style="color:white"><b>Amaze One SEO Services in USA</b></h1>
-                    <label style=" font-size: 13px; color: white"> With Amaze One’s SEO strategies, organically reach specific audiences and take <br /> your brand to the next level.</label>
+                    <label class="frame-head">Get ASO Digital Marketing services from an expert company in USA</label>
+                    <h1 style="color:white"><b>App Store Optimization Services</b></h1>
+                    <label style=" font-size: 13px; color: white"> Boost your app's visibility with Amaze One.’s expert app store optimization</label>
                     <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'" style="width:15%">Get Started</button>
                 </div>
                 <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center webview"></div>
@@ -951,281 +965,90 @@
 
         <div class="row">
             <div class="col-12" style=" text-align: center; padding-left: 7%; padding-right: 7%;">
-                <p class="content-decsription">
-                    As the best SEO service provider, we will get you ranked organically.Amaze One's SEO service mainly focuses on ranking your brand organically reaching the targeted and relevant audience on search engines, we mainly use strategies of Local SEO, Technical SEO, On-page Optimisation & Off-page Optimisation adding to this, we do a deeper, customised review of keywords and analysis to bring you up organically.As ranking organically is not enough. SEM which is the greatest investment to promote products & services to reach desired visibility of your website from both organic and paid search, we use unique strategies tactics to reach relevant audience on your website.
+                <p class="content-decsription mt-4">
+
+                    Amaze One's ASO focuses on optimising your app for better visibility and rankings on the Google Play Store and App Store. We focus on identifying relevant and high-traffic keywords for your target audience. We help you choose a clear and concise app title and design an eye-catching app icon. We help your app receive reviews and ratings through push notifications and Our main aim is to increase downloads and installs through app store marketing and ASO ads, which is a great investment in your brand's exposure. Alongside, we do app localization through app titles, descriptions, and keywords to target specific regions and languages. Which improves your app's visibility in International markets.
                 </p>
             </div>
 
             <div class="col-12 home-head-section">
 
-                <label class="heading-font">Get ready to showcase yourself uniquely on search engine with Amaze One</label>
-                <h1 class="head-font">BEST SEO BUDGET-FRIENDLY PACKAGES IN THE USA</h1>
-                <h1 class="content-head">SEO Packages</h1>
+                <label class="heading-font">Get ready to showcase yourself uniquely with Amaze One</label>
+                <h1 class="head-font">BEST ASO BUDGET-FRIENDLY PACKAGES IN THE USA</h1>
+                <h1 class="content-head">ASO  Packages</h1>
             </div>
 
         </div>
       
-        <div class="card-container webview">
-            <div class="pricing-card">
-                <h2>Basic</h2>
-
-                <div class="summary">
-                    <div>Targeted Keyword</div>
-                    <div>5</div>
-                </div>
-                <div class="summary">
-                    <div>Pages</div>
-                    <div>10</div>
-                </div>
-                <div class="summary">
-                    <div>Submissions</div>
-                    <div>100</div>
-                </div>
-                <div class="summary">
-                    <div>Backlinks</div>
-                    <div>-</div>
-                </div>
-
-                <div class="dropdown">
-                    <h3>OnPage<img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Website Analysis</li>
-                        <li>Header Tags</li>
-                        <li>URL Structure</li>
-                        <li>XML Sitemap</li>
-                        <li>301,302 Redirection</li>
-                        <li>Internal Linking</li>
-                        <li>Keyword Research</li>
-                        <li>Title, Description Tag</li>
-                        <li>Image Optimization</li>
-                        <li>Canonical</li>
-                        <li>Broken Links</li>
-                        <li>Robots.txt</li>
-                        <li>Navigation Structure</li>
-                        <li>Competitor Analysis</li>
-                        <li>Content Optimization</li>
-                    </ul>
-                </div>
-
-                <div class="dropdown">
-                    <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li><span>Local Business Listings</span> <span>2</span></li>
-                        <li><span>Directory</span> <span>15</span></li>
-                        <li><span>Social Bookmarking</span> <span>20</span></li>
-                        <li><span>Article</span> <span>10</span></li>
-                        <li><span>Quora</span> <span>5</span></li>
-                        <li><span>Classifieds</span> <span>15</span></li>
-                        <li><span>PDF Submission</span> <span>10</span></li>
-                        <li><span>Image Sharing</span> <span>5</span></li>
-                    </ul>
-                </div>
-
-
-                <div class="dropdown">
-                    <h3>Web Performance Analysis <img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Web Design Suggestion</li>
-                        <li>Web Development Suggestion</li>
-                        <li>Content Suggestion</li>
-                        <li>Speed Analysis</li>
-                        <li>Competitor Analysis</li>
-                    </ul>
-                </div>
-
-                <div class="dropdown">
-                    <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Conversion Setup</li>
-                        <li>Google Search Console Setup</li>
-                        <li>Google Analytics Setup</li>
-                    </ul>
-                </div>
-
-                <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/cross 1.svg" /> </h3></div>
-
-                <div class="summary">
-                    <div><h5>Reporting :</h5></div>
-                    <div><h5>Once a month</h5></div>
-                </div>
-                <a href="#" class="inquire-now">Enquire  Now</a>
-            </div>
-
+        <div class="card-container webview mt-4"> 
             <div class="pricing-card" style="background-color: #2E3C4E;">
                 <div class="ribbon">
-                    <span class="star"><img src="img/seo-services/solar_star-bold.svg" /></span> Most Popular
-                </div>
-                <h2 style="color: #A1BF36">Standard</h2>
-
-                <div class="summary">
-                    <div class="Standard">Targeted Keyword</div>
-                    <div class="Standard">10</div>
-                </div>
-                <div class="summary">
-                    <div class="Standard">Pages</div>
-                    <div class="Standard">20</div>
-                </div>
-                <div class="summary">
-                    <div class="Standard">Submissions</div>
-                    <div class="Standard">200</div>
-                </div>
-                <div class="summary">
-                    <div class="Standard">Backlinks</div>
-                    <div class="Standard">5</div>
-                </div>
-
-                <div class="dropdown">
-                    <h3>OnPage <img src="img/seo-services/arrowdown.svg" /></h3>
+                    <span class="star"><img src="img/seo-services/solar_star-bold.svg" /></span> GOOGLE PLAY STORE
+                </div> 
+                <div class="dropdown" style="margin-top: 15px;">
+                    <h3>On MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
-                        <li>Website Analysis</li>
-                        <li>Header Tags</li>
-                        <li>URL Structure</li>
-                        <li>XML Sitemap</li>
-                        <li>301,302 Redirection</li>
-                        <li>Internal Linking</li>
-                        <li>Keyword Research</li>
-                        <li>Title, Description Tag</li>
-                        <li>Image Optimization</li>
-                        <li>Canonical</li>
-                        <li>Broken Links</li>
-                        <li>Robots.txt</li>
-                        <li>Navigation Structure</li>
-                        <li>Competitor Analysis</li>
-                        <li>Content Optimization</li>
+                        <li>Title</li>
+                        <li>Short Description</li>
+                        <li>Long Description</li>
+                        <li>Category</li>
+                        <li>Developer Name</li>
+                        <li>Icon</li>
+                        <li>Screenshots</li>
+                        <li>Video Preview</li>
+                        <li>A/B Testing</li>
+                        
                     </ul>
                 </div>
 
+                
+
                 <div class="dropdown">
-                    <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
+                    <h3>Off MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
-                        <li><span>Local Business Listings</span> <span>5</span></li>
-                        <li><span>Directory</span> <span>25</span></li>
-                        <li><span>Social Bookmarking</span> <span>30</span></li>
-                        <li><span>Article</span> <span>20</span></li>
-                        <li><span>Quora</span> <span>10</span></li>
-                        <li><span>Classifieds</span> <span>25</span></li>
-                        <li><span>PDF Submission</span> <span>15</span></li>
-                        <li><span>Image Sharing</span> <span>10</span></li>
+                        <li>Downloads Speed</li>
+                        <li>Ratings & Reviews</li>
+                        <li>Backlinks</li>
+                        <li>User Engagement</li>
+                        <li>PPC/ Ads</li>
+
                     </ul>
                 </div>
 
-
-                <div class="dropdown">
-                    <h3>Web Performance Analysis <img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Web Design Suggestion</li>
-                        <li>Web Development Suggestion</li>
-                        <li>Content Suggestion</li>
-                        <li>Speed Analysis</li>
-                        <li>Competitor Analysis</li>
-                    </ul>
-                </div>
-
-                <div class="dropdown">
-                    <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Conversion Setup</li>
-                        <li>Google Search Console Setup</li>
-                        <li>Google Analytics Setup</li>
-                        <li>Google ADS</li>
-                        <li> Google My Business Setup</li>
-                    </ul>
-                </div>
-
-                <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/cross 1.svg" /> </h3></div>
-                <div class="summary">
-                    <div class="Standard"><h5>Reporting :</h5></div>
-                    <div class="Standard"><h5>Twice a month</h5></div>
-                </div>
-
+               
 
                 <a href="#" class="inquire-now">Enquire  Now</a>
             </div>
 
             <div class="pricing-card">
-                <h2>Premium</h2>
-
-                <div class="summary">
-                    <div>Targeted Keyword</div>
-                    <div>20</div>
-                </div>
-                <div class="summary">
-                    <div>Pages</div>
-                    <div>50</div>
-                </div>
-                <div class="summary">
-                    <div>Submissions</div>
-                    <div>500</div>
-                </div>
-                <div class="summary">
-                    <div>Backlinks</div>
-                    <div>10</div>
+                <div class="ribbon">
+                    <span class="star"><img src="img/seo-services/solar_star-bold.svg" /></span> APP STORE
                 </div>
 
-                <div class="dropdown">
-                    <h3>OnPage <img src="img/seo-services/arrowdown.svg" /></h3>
+                <div class="dropdown" style="margin-top: 15px;">
+                    <h3>On MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
-                        <li>Website Analysis</li>
-                        <li>Header Tags</li>
-                        <li>URL Structure</li>
-                        <li>XML Sitemap</li>
-                        <li>301,302 Redirection</li>
-                        <li>Internal Linking</li>
-                        <li>Keyword Research</li>
-                        <li>Title, Description Tag</li>
-                        <li>Image Optimization</li>
-                        <li>Canonical</li>
-                        <li>Broken Links</li>
-                        <li>Robots.txt</li>
-                        <li>Navigation Structure</li>
-                        <li>Competitor Analysis</li>
-                        <li>Content Optimization</li>
+                        <li>App Name</li>
+                        <li>Subtitle</li>
+                        <li>Keywords Field</li>
+                        <li>Promotional Text</li>
+                        <li>Description</li>
+                        <li>Category</li>
+                        <li>Screenshots</li>
+
                     </ul>
                 </div>
 
                 <div class="dropdown">
-                    <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
+                    <h3>Off MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
-                        <li><span>Local Business Listings</span> <span>10</span></li>
-                        <li><span>Directory</span> <span>30</span></li>
-                        <li><span>Social Bookmarking</span> <span>40</span></li>
-                        <li><span>Article</span> <span>30</span></li>
-                        <li><span>Quora</span> <span>15</span></li>
-                        <li><span>Classifieds</span> <span>35</span></li>
-                        <li><span>PDF Submission</span> <span>200</span></li>
-                        <li><span>Image Sharing</span> <span>15</span></li>
+                        <li>Downloads Speed</li>
+                        <li>Ratings & Reviews</li>
+                        <li>User Engagement</li>
+                        <li>PPC/ Ads</li>
+
                     </ul>
                 </div>
-
-
-                <div class="dropdown">
-                    <h3>Web Performance Analysis<img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Web Design Suggestion</li>
-                        <li>Web Development Suggestion</li>
-                        <li>Content Suggestion</li>
-                        <li>Speed Analysis</li>
-                        <li>Competitor Analysis</li>
-                    </ul>
-                </div>
-
-                <div class="dropdown">
-                    <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
-                    <ul>
-                        <li>Conversion Setup</li>
-                        <li>Google Search Console Setup</li>
-                        <li>Google Analytics Setup</li>
-                        <li>Google ADS</li>
-                        <li> Google My Business Setup</li>
-                    </ul>
-                </div>
-
-                <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/check 1.svg" /></h3></div>
-                <div class="summary">
-                    <div><h5>Reporting :</h5></div>
-                    <div><h5>Weekly</h5></div>
-                </div>
-
                 <a href="#" class="inquire-now">Enquire Now</a>
             </div>
         </div>
@@ -1238,186 +1061,45 @@
 
 
                 <div class="mobile-container">
-                    <div class="mobile-card">
-                        <h3>Basic</h3>
-                        <div class="mobile-learn-more" onclick="toggleDetails('mobile-basic-details')">
-                            Learn more <span class="mobile-arrow">→</span>
-                        </div>
-                        <div id="mobile-basic-details" class="mobile-details">
-                            <div class="summary">
-                                <div>Targeted Keyword</div>
-                                <div>5</div>
-                            </div>
-                            <div class="summary">
-                                <div>Pages</div>
-                                <div>10</div>
-                            </div>
-                            <div class="summary">
-                                <div>Submissions</div>
-                                <div>100</div>
-                            </div>
-                            <div class="summary">
-                                <div>Backlinks</div>
-                                <div>-</div>
-                            </div>
-
-                            <div class="mobiledropdown">
-                                <h3>OnPage<img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li>Website Analysis</li>
-                                    <li>Header Tags</li>
-                                    <li>URL Structure</li>
-                                    <li>XML Sitemap</li>
-                                    <li>301,302 Redirection</li>
-                                    <li>Internal Linking</li>
-                                    <li>Keyword Research</li>
-                                    <li>Title, Description Tag</li>
-                                    <li>Image Optimization</li>
-                                    <li>Canonical</li>
-                                    <li>Broken Links</li>
-                                    <li>Robots.txt</li>
-                                    <li>Navigation Structure</li>
-                                    <li>Competitor Analysis</li>
-                                    <li>Content Optimization</li>
-                                </ul>
-                            </div>
-
-                            <div class="mobiledropdown">
-                                <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li><span>Local Business Listings</span> <span>2</span></li>
-                                    <li><span>Directory</span> <span>15</span></li>
-                                    <li><span>Social Bookmarking</span> <span>20</span></li>
-                                    <li><span>Article</span> <span>10</span></li>
-                                    <li><span>Quora</span> <span>5</span></li>
-                                    <li><span>Classifieds</span> <span>15</span></li>
-                                    <li><span>PDF Submission</span> <span>10</span></li>
-                                    <li><span>Image Sharing</span> <span>5</span></li>
-                                </ul>
-                            </div>
-
-
-                            <div class="mobiledropdown">
-                                <h3>Web Performance Analysis <img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li>Web Design Suggestion</li>
-                                    <li>Web Development Suggestion</li>
-                                    <li>Content Suggestion</li>
-                                    <li>Speed Analysis</li>
-                                    <li>Competitor Analysis</li>
-                                </ul>
-                            </div>
-
-                            <div class="mobiledropdown">
-                                <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li>Conversion Setup</li>
-                                    <li>Google Search Console Setup</li>
-                                    <li>Google Analytics Setup</li>
-                                </ul>
-                            </div>
-
-                            <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/cross 1.svg" /> </h3></div>
-
-                            <div class="summary">
-                                <div><h5>Reporting :</h5></div>
-                                <div><h5>Once a month</h5></div>
-                            </div>
-                            <a href="#" class="inquire-now">Enquire  Now</a>
-                        </div>
-                    </div>
-
-
                     <div class="mobile-card mobile-popular">
                         <div class="ribbon">
-                            <img src="img/seo-services/solar_star-bold.svg" /> Most Popular
+                            <span class="star"><img src="img/seo-services/solar_star-bold.svg" /></span> GOOGLE PLAY STORE
                         </div>
-                        <h3 style="color: #A1BF36; margin-top: 10px;">Standard</h3>
+
                         <div class="mobile-learn-more" onclick="toggleDetails('mobile-standard-details')">
                             Learn more <span class="mobile-arrow">→</span>
                         </div>
                         <div id="mobile-standard-details" class="mobile-details">
-                            <div class="summary">
-                                <div class="Standard">Targeted Keyword</div>
-                                <div class="Standard">10</div>
-                            </div>
-                            <div class="summary">
-                                <div class="Standard">Pages</div>
-                                <div class="Standard">20</div>
-                            </div>
-                            <div class="summary">
-                                <div class="Standard">Submissions</div>
-                                <div class="Standard">200</div>
-                            </div>
-                            <div class="summary">
-                                <div class="Standard">Backlinks</div>
-                                <div class="Standard">5</div>
-                            </div>
 
-                            <div class="mobiledropdown">
-                                <h3>OnPage <img src="img/seo-services/arrowdown.svg" /></h3>
+                            <div class="mobiledropdown" style="margin-top: 15px;">
+                                <h3>On MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                                 <ul>
-                                    <li>Website Analysis</li>
-                                    <li>Header Tags</li>
-                                    <li>URL Structure</li>
-                                    <li>XML Sitemap</li>
-                                    <li>301,302 Redirection</li>
-                                    <li>Internal Linking</li>
-                                    <li>Keyword Research</li>
-                                    <li>Title, Description Tag</li>
-                                    <li>Image Optimization</li>
-                                    <li>Canonical</li>
-                                    <li>Broken Links</li>
-                                    <li>Robots.txt</li>
-                                    <li>Navigation Structure</li>
-                                    <li>Competitor Analysis</li>
-                                    <li>Content Optimization</li>
-                                </ul>
-                            </div>
+                                    <li>Title</li>
+                                    <li>Short Description</li>
+                                    <li>Long Description</li>
+                                    <li>Category</li>
+                                    <li>Developer Name</li>
+                                    <li>Icon</li>
+                                    <li>Screenshots</li>
+                                    <li>Video Preview</li>
+                                    <li>A/B Testing</li>
 
-                            <div class="mobiledropdown">
-                                <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li><span>Local Business Listings</span> <span>5</span></li>
-                                    <li><span>Directory</span> <span>25</span></li>
-                                    <li><span>Social Bookmarking</span> <span>30</span></li>
-                                    <li><span>Article</span> <span>20</span></li>
-                                    <li><span>Quora</span> <span>10</span></li>
-                                    <li><span>Classifieds</span> <span>25</span></li>
-                                    <li><span>PDF Submission</span> <span>15</span></li>
-                                    <li><span>Image Sharing</span> <span>10</span></li>
                                 </ul>
                             </div>
 
 
-                            <div class="mobiledropdown">
-                                <h3>Web Performance Analysis <img src="img/seo-services/arrowdown.svg" /></h3>
+
+                            <div class="mobiledropdown" style=" margin-bottom: 10%;" >
+                                <h3>Off MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                                 <ul>
-                                    <li>Web Design Suggestion</li>
-                                    <li>Web Development Suggestion</li>
-                                    <li>Content Suggestion</li>
-                                    <li>Speed Analysis</li>
-                                    <li>Competitor Analysis</li>
+                                    <li>Downloads Speed</li>
+                                    <li>Ratings & Reviews</li>
+                                    <li>Backlinks</li>
+                                    <li>User Engagement</li>
+                                    <li>PPC/ Ads</li>
+
                                 </ul>
                             </div>
-
-                            <div class="mobiledropdown">
-                                <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li>Conversion Setup</li>
-                                    <li>Google Search Console Setup</li>
-                                    <li>Google Analytics Setup</li>
-                                    <li>Google ADS</li>
-                                    <li> Google My Business Setup</li>
-                                </ul>
-                            </div>
-
-                            <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/cross 1.svg" /> </h3></div>
-                            <div class="summary">
-                                <div class="Standard"><h5>Reporting :</h5></div>
-                                <div class="Standard"><h5>Twice a month</h5></div>
-                            </div>
-
 
                             <a href="#" class="inquire-now">Enquire  Now</a>
                         </div>
@@ -1425,90 +1107,38 @@
 
 
                     <div class="mobile-card">
-                        <h3>Premium</h3>
+                        <div class="ribbon">
+                            <span class="star"><img src="img/seo-services/solar_star-bold.svg" /></span> APP STORE
+                        </div>
                         <div class="mobile-learn-more" onclick="toggleDetails('mobile-premium-details')">
                             Learn more <span class="mobile-arrow">→</span>
                         </div>
                         <div id="mobile-premium-details" class="mobile-details">
-                            <div class="summary">
-                                <div>Targeted Keyword</div>
-                                <div>20</div>
-                            </div>
-                            <div class="summary">
-                                <div>Pages</div>
-                                <div>50</div>
-                            </div>
-                            <div class="summary">
-                                <div>Submissions</div>
-                                <div>500</div>
-                            </div>
-                            <div class="summary">
-                                <div>Backlinks</div>
-                                <div>10</div>
-                            </div>
 
-                            <div class="mobiledropdown">
-                                <h3>OnPage <img src="img/seo-services/arrowdown.svg" /></h3>
+
+                            <div class="mobiledropdown" style="margin-top: 15px;">
+                                <h3>On MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                                 <ul>
-                                    <li>Website Analysis</li>
-                                    <li>Header Tags</li>
-                                    <li>URL Structure</li>
-                                    <li>XML Sitemap</li>
-                                    <li>301,302 Redirection</li>
-                                    <li>Internal Linking</li>
-                                    <li>Keyword Research</li>
-                                    <li>Title, Description Tag</li>
-                                    <li>Image Optimization</li>
-                                    <li>Canonical</li>
-                                    <li>Broken Links</li>
-                                    <li>Robots.txt</li>
-                                    <li>Navigation Structure</li>
-                                    <li>Competitor Analysis</li>
-                                    <li>Content Optimization</li>
+                                    <li>App Name</li>
+                                    <li>Subtitle</li>
+                                    <li>Keywords Field</li>
+                                    <li>Promotional Text</li>
+                                    <li>Description</li>
+                                    <li>Category</li>
+                                    <li>Screenshots</li>
+
                                 </ul>
                             </div>
 
-                            <div class="mobiledropdown">
-                                <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
+                            <div class="mobiledropdown"  style=" margin-bottom: 10%;">
+                                <h3>Off MetaData <img src="img/seo-services/arrowdown.svg" /></h3>
                                 <ul>
-                                    <li><span>Local Business Listings</span> <span>10</span></li>
-                                    <li><span>Directory</span> <span>30</span></li>
-                                    <li><span>Social Bookmarking</span> <span>40</span></li>
-                                    <li><span>Article</span> <span>30</span></li>
-                                    <li><span>Quora</span> <span>15</span></li>
-                                    <li><span>Classifieds</span> <span>35</span></li>
-                                    <li><span>PDF Submission</span> <span>200</span></li>
-                                    <li><span>Image Sharing</span> <span>15</span></li>
+                                    <li>Downloads Speed</li>
+                                    <li>Ratings & Reviews</li>
+                                    <li>User Engagement</li>
+                                    <li>PPC/ Ads</li>
+
                                 </ul>
-                            </div>
-
-
-                            <div class="mobiledropdown">
-                                <h3>Web Performance Analysis<img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li>Web Design Suggestion</li>
-                                    <li>Web Development Suggestion</li>
-                                    <li>Content Suggestion</li>
-                                    <li>Speed Analysis</li>
-                                    <li>Competitor Analysis</li>
-                                </ul>
-                            </div>
-
-                            <div class="mobiledropdown">
-                                <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
-                                <ul>
-                                    <li>Conversion Setup</li>
-                                    <li>Google Search Console Setup</li>
-                                    <li>Google Analytics Setup</li>
-                                    <li>Google ADS</li>
-                                    <li> Google My Business Setup</li>
-                                </ul>
-                            </div>
-
-                            <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/check 1.svg" /></h3></div>
-                            <div class="summary">
-                                <div><h5>Reporting :</h5></div>
-                                <div><h5>Weekly</h5></div>
                             </div>
 
                             <a href="#" class="inquire-now">Enquire Now</a>

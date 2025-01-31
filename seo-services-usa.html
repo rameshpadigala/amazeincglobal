@@ -413,6 +413,10 @@
         .mobileview {
             display: none !important;
         }
+        .mobilecontainerview {
+            display: none !important
+        }
+
 
         @media (max-width: 768px) {
             .webview {
@@ -441,20 +445,20 @@
                 flex-direction: column;
                 width: 100%;
                 padding: 20px 0;
-            } 
+            }
             .mobilecontainerview {
                 display: flex !important;
                 justify-content: center;
                 align-items: center;
                 flex-direction: column;
-                
+                width: 100%;
+                padding: 20px 0;
+                align-content: flex-end;
             }
+           
         }
 
-        .mobilecontainerview {
-            display: none !important
-        }
-
+      
         .submibtn {
             background-color: #476D9D;
             border: 3px solid #476D9D;
@@ -690,8 +694,7 @@
                 color: #333;
                 margin-bottom: 5px;
                 display: flex;
-                justify-content: space-between;
-                width: 200px;
+                justify-content: space-between; 
             }
 
         .pricing-card .setups, .pricing-card {
@@ -864,8 +867,7 @@
         }
 
 
-            .dropdown ul li, .mobiledropdown ul li {
-                padding: 8px 20px;
+            .dropdown ul li, .mobiledropdown ul li { 
                 font-size: 14px;
                 color: black !important; 
             }
