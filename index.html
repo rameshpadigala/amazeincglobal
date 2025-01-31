@@ -96,7 +96,7 @@
             letter-spacing: 0.5px;
         }
 
-  /*      .dropdown a {
+        /*      .dropdown a {
             position: relative;
             padding-right: 10px;
         }
@@ -773,11 +773,11 @@
             }
         }
 
-         
 
-         
+
+
         ul {
-            list-style: none;
+            /*list-style: none;*/
             margin: 0;
             padding: 0;
         }
@@ -787,13 +787,13 @@
             display: inline-block;
         }
 
-            .dropdown a {
-                text-decoration: none;
-                color: #000;
-                padding: 10px;
-                cursor: pointer;
-                margin-bottom:10px;
-            }
+        .dropdown a {
+            text-decoration: none;
+            color: #000;
+            padding: 10px;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
 
             .dropdown input[type="checkbox"] {
                 display: none;
@@ -814,6 +814,23 @@
             box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
         }
 
+            .dropdown-content label {
+                color: grey;
+            }
+
+            .dropdown-content a {
+                font-weight: 700;
+                font-size: 20px;
+            }
+
+                .dropdown-content a:hover {
+                    font-weight: 700;
+                    font-size: 20   px;
+                    color: #18d26e;
+                }
+        .listmenu a {
+            color: #A1BF36;
+        }
         .dropdown input[type="checkbox"]:checked ~ .dropdown-content {
             display: block;
         }
@@ -849,42 +866,103 @@
 <body>
     <header>
         <div class="showinweb mt-3">
-            <div class="header-bar">
-                <div id="logo">
+            <div >
+                <div>
                     <a href="index.html">
-                        <img src="img/common/logo.png" alt="Logo" style="margin-bottom:10px"/>
+                        <img src="img/common/logo.png" alt="Logo" style="width:15%;margin-left:5%" />
                     </a>
-                </div>
-                <nav id="nav-menu-container">
-                    <ul class="nav-menu">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="saas-products.html">Products</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <!--<li class="dropdown">
-                            <a href="#">Services</a>
-                            <label for="dropdownToggle" class="arrow">▼</label>
-                            <input type="checkbox" id="dropdownToggle">
-                            <div class="dropdown-content">
-                                <div class="row">
-                                    <div class="col-lg-4">
-                                        <h4>Mobile App Development</h4>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">About Us</a>
+                    <a href="services.html">Products</a>
+                    <a href="services.html">Services</a>
+                    <div class="dropdown">
+                        <label for="dropdowntoggle" class="arrow">▼</label>
+                        <input type="checkbox" id="dropdowntoggle">
+                        <div class="dropdown-content">
+                            <div class="row">
+                                <div class="col-lg-1"></div>
+                                <div class="col-lg-3 mt-4">
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/mob app dev.svg" />
+                                        </div>
+                                        <div class="col-lg-11 mb-4">
+                                            <h4><a href="mobile-app-development-usa.html">Mobile App Development </a></h4>
+                                            <label>Transform Your Ideas into Powerful Mobile  <br /> Apps with Our Expert Development Services</label>
+                                        </div>
                                     </div>
-                                    <div class="col-lg-4">
-                                        <h4>Mobile App Development</h4>
-                                    </div>
-                                    <div class="col-lg-4">
-                                         <h4>Mobile App Development</h4>
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/web app.svg" />
+                                        </div>
+                                        <div class="col-lg-11 mb-4">
+                                            <h4> <a href="mobile-app-development-usa.html">Web App Development </a></h4>
+                                            <label>Get Your App Off the Ground with our <br /> Comprehensive Amaze Starter Kit</label>
+                                        </div>
                                     </div>
                                 </div>
+                                <div class="col-lg-3 mt-4">
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/amaze kit.svg" />
+                                        </div>
+                                        <div class="col-lg-11 mb-4">
+                                            <h4> <a href="mobile-app-development-usa.html">Amaze Starter Kit</a></h4>
+                                            <label>Unlock the Full Potential of Web Technology <br /> with Our Cutting-Edge Web App Development</label>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/test.svg" />
+                                        </div>
+                                        <div class="col-lg-11">
+                                            <h4> <a href="mobile-app-development-usa.html">Application Testing</a></h4>
+                                            <label>Ensure Flawless Performance and Exceptional <br /> Quality with Our Application Testing Services</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 mt-4">
+                                    <div class="row">
+                                        <div class="col-lg-2">
+                                            <img src="img/services/digital marketing.svg" />
+                                        </div>
+                                        <div class="col-lg-10">
+                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <ul class="listmenu">
+                                                <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
+                                                <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
+                                                <li><a style="font-size:16px" href="social-media-optimization.html">SMO</a></li>
+                                                <li><a style="font-size:16px" href="app-store-optimization.html">ASO</a></li>
+                                                <li><a style="font-size:16px" href="e-commerce.html">E-Commerce SEO</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mt-4">
+                                    <img src="img/services/services header img.png" />
+                                    <h6>Be Part of the Team!</h6>
+                                    <label>Experience great culture and benefits.</label>
+                                    <h6><a style="color:cornflowerblue" href="careers.html">Apply Now!</a>   </h6>
+                                </div>
                             </div>
-                        </li>-->
-                        <li><a href="careers.html">Careers</a></li>
-                        <li><a href="reach-us.html">Reach Us</a></li>
-                        <li><a href="blogs.html">Blogs</a></li>
-                    </ul>
-                </nav>
-                <button class="enquire-now">Enquire Now</button>
+                        </div>
+                    </div>
+                    <a href="careers.html">Careers</a>
+                    <a href="reach-us.html">Reach Us</a>
+                    <a href="blogs.html">Blogs</a>
+                    <!--<nav id="nav-menu-container">
+    <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="saas-products.html">Products</a></li>-->
+                    <!--<li><a href="services.html">Services</a></li>-->
+                    <!--<li><a href="careers.html">Careers</a></li>
+            <li><a href="reach-us.html">Reach Us</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+        </ul>
+    </nav>-->
+                    <button class="enquire-now">Enquire Now</button>
+                </div>
             </div>
         </div>
 
@@ -898,11 +976,11 @@
                 <div class="dropdown-container">
                     <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
                     <div id="dropdownMenu" class="dropdown-menu">
-                        <ul>
+                        <ul style="list-style: none;">
                             <li><a href="index.html">Home</a></li>
                             <li><a href="about-us.html">About Us</a></li>
-                            <li><a href="#">Products</a></li>
-                            <li><a href="#">Services</a></li>
+                            <li><a href="saas-products.html">Products</a></li>
+                            <li><a href="services.html">Services</a></li>
                             <li><a href="careers.html">Careers</a></li>
                             <li><a href="reach-us.html">Reach Us</a></li>
                             <li><a href="blogs.html">Blogs</a></li>
@@ -1157,90 +1235,90 @@
 
     </main>
 
-    
 
-        <footer>
-            <div class="footer-container">
-                <div class="footer-logo">
-                    <img src="img/common/logo.png" alt="Amaze One Logo">
-                    <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
-                </div>
 
-                <div class="footer-links">
-                    <h3>Company</h3>
-                    <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Careers</a></li>
-                        <li><a href="#">Blogs</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-links">
-                    <h3>Popular Services</h3>
-                    <ul>
-                        <li><a href="#">Mobile App Development</a></li>
-                        <li><a href="#">Amaze Starter Kit</a></li>
-                        <li><a href="#">Web App Development</a></li>
-                        <li><a href="#">Digital Marketing</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-links">
-                    <h3>Popular Products</h3>
-                    <ul>
-                        <li><a href="#">digiFMS</a></li>
-                        <li><a href="#">digiCMS</a></li>
-                        <li><a href="#">digiPM</a></li>
-                        <li><a href="#">digiOffice</a></li>
-                        <li><a href="#">digiLMP</a></li>
-                        <li><a href="#">digiHospital</a></li>
-                    </ul>
-                </div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/common/logo.png" alt="Amaze One Logo">
+                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
             </div>
 
-            <div class="footer-bottom">
-                <div class="social-icons">
-                    <a href="#"><img style="width:25px" src="/img/icons/ic-facebook.svg" /></a>
-                    <a href="#"><img style="width:25px" src="/img/icons/ic-insta.svg" /></a>
-                    <a href="#"><img style="width:25px" src="/img/icons/ic-twitter.svg" /></a>
-                    <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
-                    <a href="#" class="footer-txt">Terms of Service</a>
-                    <a href="#" class="footer-txt">Privacy Policy</a>
-                    <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
-                </div>
-                
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
             </div>
-        </footer>
- 
 
-<script>
-    document.addEventListener("DOMContentLoaded", () => {
-        const wrapper = document.querySelector(".mobile-view-container .cards-wrapper");
-        const nextBtn = document.querySelector(".mobile-view-container .next-btn");
-        const prevBtn = document.querySelector(".mobile-view-container .prev-btn");
+            <div class="footer-links">
+                <h3>Popular Services</h3>
+                <ul>
+                    <li><a href="#">Mobile App Development</a></li>
+                    <li><a href="#">Amaze Starter Kit</a></li>
+                    <li><a href="#">Web App Development</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                </ul>
+            </div>
 
-        if (wrapper && nextBtn && prevBtn) {
-            let currentIndex = 0;
+            <div class="footer-links">
+                <h3>Popular Products</h3>
+                <ul>
+                    <li><a href="#">digiFMS</a></li>
+                    <li><a href="#">digiCMS</a></li>
+                    <li><a href="#">digiPM</a></li>
+                    <li><a href="#">digiOffice</a></li>
+                    <li><a href="#">digiLMP</a></li>
+                    <li><a href="#">digiHospital</a></li>
+                </ul>
+            </div>
+        </div>
 
-            nextBtn.addEventListener("click", () => {
-                const cards = document.querySelectorAll(".mobile-view-container .digicard");
-                if (currentIndex < cards.length - 1) {
-                    currentIndex++;
-                    const offset = -currentIndex * wrapper.clientWidth;
-                    wrapper.style.transform = `translateX(${offset}px)`;
-                }
-            });
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#"><img style="width:25px" src="/img/icons/ic-facebook.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-insta.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-twitter.svg" /></a>
+                <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
+                <a href="#" class="footer-txt">Terms of Service</a>
+                <a href="#" class="footer-txt">Privacy Policy</a>
+                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+            </div>
 
-            prevBtn.addEventListener("click", () => {
-                if (currentIndex > 0) {
-                    currentIndex--;
-                    const offset = -currentIndex * wrapper.clientWidth;
-                    wrapper.style.transform = `translateX(${offset}px)`;
-                }
-            });
-        }
-    });
-</script>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const wrapper = document.querySelector(".mobile-view-container .cards-wrapper");
+            const nextBtn = document.querySelector(".mobile-view-container .next-btn");
+            const prevBtn = document.querySelector(".mobile-view-container .prev-btn");
+
+            if (wrapper && nextBtn && prevBtn) {
+                let currentIndex = 0;
+
+                nextBtn.addEventListener("click", () => {
+                    const cards = document.querySelectorAll(".mobile-view-container .digicard");
+                    if (currentIndex < cards.length - 1) {
+                        currentIndex++;
+                        const offset = -currentIndex * wrapper.clientWidth;
+                        wrapper.style.transform = `translateX(${offset}px)`;
+                    }
+                });
+
+                prevBtn.addEventListener("click", () => {
+                    if (currentIndex > 0) {
+                        currentIndex--;
+                        const offset = -currentIndex * wrapper.clientWidth;
+                        wrapper.style.transform = `translateX(${offset}px)`;
+                    }
+                });
+            }
+        });
+    </script>
 
 </body>
 </html>
