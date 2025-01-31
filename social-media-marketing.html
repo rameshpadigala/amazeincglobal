@@ -32,7 +32,7 @@
             padding: 0;
             box-sizing: border-box;
             background-color: #f8f9fa;
-            overflow-x: hidden;
+            overflow-x: hidden !important;
         }
 
         header {
@@ -414,6 +414,10 @@
             display: none !important;
         }
 
+        .mobilecontainerview {
+            display: none !important;
+        }
+
         @media (max-width: 768px) {
             .webview {
                 display: none !important;
@@ -441,18 +445,19 @@
                 flex-direction: column;
                 width: 100%;
                 padding: 20px 0;
-            } 
+            }
+
             .mobilecontainerview {
                 display: flex !important;
                 justify-content: center;
                 align-items: center;
                 flex-direction: column;
-                
+                width: 100%;
+                padding: 20px 0;
+                align-content: flex-end;
             }
         }
-        .mobilecontainerview{
-            display:none !important
-        }
+
         .submibtn {
             background-color: #476D9D;
             border: 3px solid #476D9D;
@@ -478,7 +483,7 @@
         }
 
         .frame-head {
-            color: white;
+            color: white !important;
             font-size: 12px;
             font-style: normal;
             font-weight: 400;
@@ -495,10 +500,10 @@
             display: block;
         }
 
-         
+
 
         .home-head-section {
-            text-align: center; 
+            text-align: center;
         }
 
         .head-font {
@@ -652,7 +657,7 @@
 
         .dropdown h3 {
             font-size: 16px;
-            color: #444;
+            color: #476D9D !important;
             font-weight: 700;
             cursor: pointer;
             display: flex;
@@ -661,7 +666,7 @@
 
         .mobiledropdown h3 {
             font-size: 16px;
-            color: #444;
+            color: #476D9D !important;
             font-weight: 700;
             cursor: pointer;
             display: flex;
@@ -689,7 +694,6 @@
                 margin-bottom: 5px;
                 display: flex;
                 justify-content: space-between;
-                width: 200px;
             }
 
         .pricing-card .setups, .pricing-card {
@@ -825,7 +829,7 @@
             background: rgba(0, 0, 0, 0.05);
             border-radius: 5px;
         }
-      
+
         .dropdown h3, .mobiledropdown h3 {
             background-color: #f1f1f1;
             padding: 10px;
@@ -840,19 +844,19 @@
             transition: background-color 0.3s ease;
         }
 
-         
+
             .dropdown h3:hover, .mobiledropdown h3:hover {
                 background-color: #e1e1e1;
             }
 
-           
+
             .dropdown h3 img, .mobiledropdown h3 img {
                 width: 16px;
                 height: 16px;
                 transition: transform 0.3s;
             }
 
-    
+
         .dropdown ul, .mobiledropdown ul {
             list-style: none;
             display: none;
@@ -863,9 +867,8 @@
 
 
             .dropdown ul li, .mobiledropdown ul li {
-                padding: 8px 20px;
                 font-size: 14px;
-                color: black !important; 
+                color: black !important;
             }
 
 
@@ -873,9 +876,6 @@
             display: block;
             text-align: start;
         }
-
-
-    
     </style>
 </head>
 
@@ -1060,22 +1060,18 @@
                     <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Facebook Business Manager Set Up</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>Pixel Installation</li>
+                        <li>Remarketing</li>
                         <li>Custom Audience Creation</li>
                         <li>Facebook Analytics Report CreationAd</li>
-                        <li> Campaign Monitoring </li>
-                        <li>-</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>Ad Campaign Monitoring </li>
+                        <li>Catalog Creation</li>
+                        <li>Customization Of Ad Placements</li>
+                        <li>Carousel Ads</li>
                         <li>Traffic Monitoring</li>
-                        <li>Monthly Report</li>
+                        <li>Bi-monthly Report Optimization</li>
                     </ul>
-                </div>
-
-
-
-
+                </div> 
                 <div class="dropdown">
                     <h3>Instagram Marketing <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
@@ -1083,6 +1079,7 @@
                         <li>Audience Research</li>
                         <li>Instagram Ads Creative Creation & Design</li>
                         <li>Instagram Ads Monitoring And Management</li>
+                        <li>Boosting</li>
                     </ul>
                 </div>
 
@@ -1092,16 +1089,17 @@
                         <li>
                             YouTube Ad Account Set Up
                         </li>
-                        <li> Skippable In-Stream Ads</li>
-                        <li>-</li>
+                        <li>Skippable In-Stream Ads</li>
+                        <li>Non-Skippable</li>
                         <li>Bumper Ads</li>
-                        <li>-</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>Discovery Ads</li>
+                        <li>Youtube Video Sequence Ads</li>
+                        <li>Detailed Audience Creation</li>
                         <li>Custom Audience Creation</li>
-                        <li>-</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>A/B Testing</li>
+                        <li>Remarketing Video Ads</li>
+                        <li>Video Ads With Promotion Of Your</li>
+                        <li>Services / Products</li>
                     </ul>
                 </div>
 
@@ -1134,16 +1132,16 @@
                     <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Facebook Business Manager Set Up</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>Pixel Installation</li>
+                        <li>Remarketing</li>
                         <li>Custom Audience Creation</li>
                         <li>Facebook Analytics Report CreationAd</li>
-                        <li> Campaign Monitoring </li>
-                        <li>-</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>Ad Campaign Monitoring </li>
+                        <li>Catalog Creation</li>
+                        <li>Customization Of Ad Placements</li>
+                        <li>Carousel Ads</li>
                         <li>Traffic Monitoring</li>
-                        <li>Monthly Report</li>
+                        <li>Weekly Report </li>
                     </ul>
                 </div>
 
@@ -1157,6 +1155,7 @@
                         <li>Audience Research</li>
                         <li>Instagram Ads Creative Creation & Design</li>
                         <li>Instagram Ads Monitoring And Management</li>
+                        <li>Boosting</li>
                     </ul>
                 </div>
 
@@ -1166,16 +1165,17 @@
                         <li>
                             YouTube Ad Account Set Up
                         </li>
-                        <li> Skippable In-Stream Ads</li>
-                        <li>-</li>
+                        <li>Skippable In-Stream Ads</li>
+                        <li>Non-Skippable In-Stream Ads</li>
                         <li>Bumper Ads</li>
-                        <li>-</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>Discovery Ads</li>
+                        <li>Youtube Video Sequence Ads</li>
+                        <li>Detailed Audience Creation</li>
                         <li>Custom Audience Creation</li>
-                        <li>-</li>
-                        <li>-</li>
-                        <li>-</li>
+                        <li>A/B Testing</li>
+                        <li>Remarketing Video Ads</li>
+                        <li>Video Ads With Promotion Of Your</li>
+                        <li>Services / Products</li>
                     </ul>
                 </div>
 
@@ -1286,20 +1286,14 @@
                         </div>
                         <div id="mobile-standard-details" class="mobile-details">
                             <div class="summary">
-                                <div class="Standard">Targeted Keyword</div>
-                                <div class="Standard">10</div>
+                                <div class="Standard">
+                                    Ad Budget research &
+                                    Budget Setup
+                                </div>
                             </div>
                             <div class="summary">
-                                <div class="Standard">Pages</div>
-                                <div class="Standard">20</div>
-                            </div>
-                            <div class="summary">
-                                <div class="Standard">Submissions</div>
-                                <div class="Standard">200</div>
-                            </div>
-                            <div class="summary">
-                                <div class="Standard">Backlinks</div>
-                                <div class="Standard">5</div>
+                                <div class="Standard">Creation Of Campaign – 1</div>
+
                             </div>
 
 
@@ -1307,16 +1301,16 @@
                                 <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                                 <ul>
                                     <li>Facebook Business Manager Set Up</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>Pixel Installation</li>
+                                    <li>Remarketing</li>
                                     <li>Custom Audience Creation</li>
                                     <li>Facebook Analytics Report CreationAd</li>
-                                    <li> Campaign Monitoring </li>
-                                    <li>-</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>Ad Campaign Monitoring </li>
+                                    <li>Catalog Creation</li>
+                                    <li>Customization Of Ad Placements</li>
+                                    <li>Carousel Ads</li>
                                     <li>Traffic Monitoring</li>
-                                    <li>Monthly Report</li>
+                                    <li>Bi-monthly Report Optimization</li>
                                 </ul>
 
                             </div>
@@ -1331,6 +1325,7 @@
                                     <li>Audience Research</li>
                                     <li>Instagram Ads Creative Creation & Design</li>
                                     <li>Instagram Ads Monitoring And Management</li>
+                                    <li>Boosting</li>
                                 </ul>
 
                             </div>
@@ -1341,16 +1336,17 @@
                                     <li>
                                         YouTube Ad Account Set Up
                                     </li>
-                                    <li> Skippable In-Stream Ads</li>
-                                    <li>-</li>
+                                    <li>Skippable In-Stream Ads</li>
+                                    <li>Non-Skippable</li>
                                     <li>Bumper Ads</li>
-                                    <li>-</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>Discovery Ads</li>
+                                    <li>Youtube Video Sequence Ads</li>
+                                    <li>Detailed Audience Creation</li>
                                     <li>Custom Audience Creation</li>
-                                    <li>-</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>A/B Testing</li>
+                                    <li>Remarketing Video Ads</li>
+                                    <li>Video Ads With Promotion Of Your</li>
+                                    <li>Services / Products</li>
                                 </ul>
                             </div>
 
@@ -1389,16 +1385,16 @@
                                 <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                                 <ul>
                                     <li>Facebook Business Manager Set Up</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>Pixel Installation</li>
+                                    <li>Remarketing</li>
                                     <li>Custom Audience Creation</li>
                                     <li>Facebook Analytics Report CreationAd</li>
-                                    <li> Campaign Monitoring </li>
-                                    <li>-</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>Ad Campaign Monitoring </li>
+                                    <li>Catalog Creation</li>
+                                    <li>Customization Of Ad Placements</li>
+                                    <li>Carousel Ads</li>
                                     <li>Traffic Monitoring</li>
-                                    <li>Monthly Report</li>
+                                    <li>Weekly Report </li>
                                 </ul>
 
                             </div>
@@ -1413,6 +1409,7 @@
                                     <li>Audience Research</li>
                                     <li>Instagram Ads Creative Creation & Design</li>
                                     <li>Instagram Ads Monitoring And Management</li>
+                                    <li>Boosting</li>
                                 </ul>
 
                             </div>
@@ -1423,16 +1420,17 @@
                                     <li>
                                         YouTube Ad Account Set Up
                                     </li>
-                                    <li> Skippable In-Stream Ads</li>
-                                    <li>-</li>
+                                    <li>Skippable In-Stream Ads</li>
+                                    <li>Non-Skippable In-Stream Ads</li>
                                     <li>Bumper Ads</li>
-                                    <li>-</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>Discovery Ads</li>
+                                    <li>Youtube Video Sequence Ads</li>
+                                    <li>Detailed Audience Creation</li>
                                     <li>Custom Audience Creation</li>
-                                    <li>-</li>
-                                    <li>-</li>
-                                    <li>-</li>
+                                    <li>A/B Testing</li>
+                                    <li>Remarketing Video Ads</li>
+                                    <li>Video Ads With Promotion Of Your</li>
+                                    <li>Services / Products</li>
                                 </ul>
                             </div>
 
