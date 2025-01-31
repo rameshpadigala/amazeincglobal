@@ -877,6 +877,64 @@
         .stat-box img {
             margin-bottom: 25px;
         }
+        /* Default desktop view - show the dropdown normally */
+        #dropdownMenu {
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            #dropdownMenu {
+                display: none;
+                position: absolute;
+                background-color: #fff;
+                border: 1px solid #ddd;
+                width: 100%;
+                top: 40px;
+                margin-top: 15px;
+            }
+
+             
+                #dropdownMenu ul {
+                    padding: 0;
+                    margin: 0;
+                }
+
+                #dropdownMenu li {
+                    padding: 10px;
+                    text-align: center;
+                }
+
+                #dropdownMenu a {
+                    display: block;
+                    color: #333;
+                    text-decoration: none;
+                    padding: 10px;
+                }
+
+                    #dropdownMenu a:hover {
+                        background-color: #f4f4f4;
+                    }
+            #dropdownToggle {
+                font-size: 30px;
+                background: none;
+                border: none;
+                cursor: pointer;
+                padding: 10px;
+                color: #333;
+            }
+        }
+        #Products-menu {
+            display: none;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Show the menu when hovering over the parent list item */
+        li:hover #Products-menu {
+            display: block;
+        }
+
     </style>
 </head>
 
@@ -1092,22 +1150,37 @@
                 </div>
                 <div class="dropdown-container">
                     <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
-                    <div id="dropdownMenu" class="dropdown-menu">
-                        <ul style="list-style: none;">
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about-us.html">About Us</a></li>
-                            <li><a href="saas-products.html">Products</a></li>
-                            <li><a href="services.html">Services</a></li>
-                            <li><a href="careers.html">Careers</a></li>
-                            <li><a href="reach-us.html">Reach Us</a></li>
-                            <li><a href="blogs.html">Blogs</a></li>
-                        </ul>
-                    </div>
+
                 </div>
+            </div>
+            <div id="dropdownMenu" class="dropdown-menu">
+                <ul style="list-style: none;">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li>
+                        <a href="saas-products.html">
+                            Products
+                            <img src="img/seo-services/arrowdown.svg" />
+                        </a>
+                        <ul id="Products-menu">
+                            <li><a href="digioffice.html">digiOffice</a></li>
+                            <li><a href="digifms.html">digiFMS</a></li>
+                            <li><a href="digioffice.html">digiOffice</a></li>
+                            <li><a href="digioffice.html">digiOffice</a></li>
+                            <li><a href="digioffice.html">digiOffice</a></li>
+                            <li><a href="digioffice.html">digiOffice</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="reach-us.html">Reach Us</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
             </div>
         </div>
     </header>
-    <!--<script>
+ 
+    <script>
         document.addEventListener('DOMContentLoaded', function () {
             const dropdownToggle = document.getElementById('dropdownToggle');
             const dropdownMenu = document.getElementById('dropdownMenu');
@@ -1126,7 +1199,7 @@
                 });
             }
         });
-    </script>-->
+    </script>
 
     <main>
         <div class="row">
@@ -1443,7 +1516,7 @@
 
             productDropdown.addEventListener("change", function () {
                 if (this.checked) {
-                    serviceDropdown.checked = false; 
+                    serviceDropdown.checked = false;
                 }
             });
 
