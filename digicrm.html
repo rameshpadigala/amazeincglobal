@@ -27,18 +27,13 @@
             .showinmob {
                 display: block !important;
             }
-        }
-
-        @media only screen and (min-width: 600px) {
-            .showinweb {
-                display: none !important;
-            }
-
-            .showinmob {
-                display: block !important;
+            .subbox {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center
             }
         }
-
         @media (min-width: 769px) {
             .showinweb {
                 display: block !important;
@@ -115,7 +110,6 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digicrm background.png');
-            height: 50rem;
             margin-top: -8%;
         }
 
@@ -179,33 +173,34 @@
             font-size: 18px;
             color: grey
         }
-        .input-group {
-            max-width: 30%;
+        .form-container {
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
         }
 
-            .input-group img {
-                position: absolute;
-                left: 10px;
-                top: 50%;
-                transform: translateY(-50%);
-                width: 20px;
-                height: 20px;
-            }
+        .input-group-text {
+            background-color: #e9ecef;
+            border: none;
+        }
 
-            .input-group input {
-                width: 100%;
-                padding: 10px 10px 10px 40px;
-                border: 1px solid #ccc;
-                font-size: 16px;
-            }
+        .form-control {
+            border: 1px solid #ced4da;
+            border-radius: 7px;
+        }
 
-            .input-group textarea {
-                width: 100%;
-                padding: 10px;
-                border: 1px solid #ccc;
-                border-radius: 5px;
-                font-size: 16px;
-            }
+        .btn-custom {
+            background-color: #4173ae;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 7px;
+            padding: 10px;
+        }
+
+        .input-group img {
+            width: 20px;
+            height: 20px;
+        }
         /*footer*/
         .footer-container {
             display: flex;
@@ -427,44 +422,51 @@
                     <label style="letter-spacing:2px">INVEST TIME & MONEY AT THE RIGHT PLACE</label>
                     <h1 class="mt-1"><b>What is digiCRM?</b></h1>
                     <label class="mt-4">
-                        digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics. 
+                        digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.
                         DigiHospital also helps patients to book for medicines from near by Pharmacy, book for Lab Test from near by Diagnostics Centre.
                     </label>
                 </div>
             </div>
-            <form>
-                <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-11">
-                        <div class="row">
-                            <div class="col-lg-12 mt-4">
-                                <div class="input-group">
+            <div class="container">
+                <div class="form-container">
+                    <form>
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
-                                    <input class="forminput" style="border-radius:7px" type="text" placeholder="Your Name" required>
-                                </div>
+                                </span>
+                                <input type="text" class="form-control" placeholder="Your Name" required>
                             </div>
-                            <div class="col-lg-12 mt-4" style="width:49%;display:flex">
-                                <div class="input-group">
-                                    <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
-                                    <input class="forminput" style="border-radius:7px" type="tel" placeholder="Enter Phone" required>
-                                </div>
-                                <div class="input-group ms-3">
-                                    <img src="img/digiproducts_services/email.svg" alt="Email Icon">
-                                    <input class="forminput" style="border-radius:7px" type="email" placeholder="Enter Email" required>
-                                </div>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <textarea class="forminput" style="border-radius:7px" rows="4" placeholder="Type something..."></textarea>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <button class="submibtn" style="width:30%"><img src="img/about-us/Send.png" />Send Enquiry</button>
-                            </div>
-
                         </div>
-                    </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                    </span>
+                                    <input type="tel" class="form-control" placeholder="Enter Phone" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                    </span>
+                                    <input type="email" class="form-control" placeholder="Enter Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <textarea class="form-control" rows="4" placeholder="Type something..." required></textarea>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <button type="submit" class="btn-custom w-100">
+                                <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
+                            </button>
+                        </div>
+                    </form>
                 </div>
-            </form>
-        </div>
+            </div>        </div>
         <div style="text-align:center">
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ startups and business</b></h2>
             <marquee behavior="scroll" direction="left">
@@ -476,19 +478,19 @@
         </div>
         <div class="container boxdiv mt-4 me-5">
             <div class="row">
-                <div class="col-lg-6">
+                <div class="col-lg-6 subbox">
                     <img src="img/digiproducts_services/digicrm icon1.svg" />
                     <h3>digiCRM Mobile App</h3>
                     <label>
-                        Using the mobile app you can manage contacts, leads, deals, accounts, appointments and tasks. 
+                        Using the mobile app you can manage contacts, leads, deals, accounts, appointments and tasks.
                         You can write quick reference sticky notes, call your contacts, view your work schedule and generate reports.
                     </label>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-lg-6 subbox">
                     <img src="img/digiproducts_services/digicrm icon 2.svg" />
                     <h3>digiCRM Web App for Companies</h3>
                     <label>
-                        Use the web application to create contacts, convert them to leads, move leads to deals, convert deals to accounts, 
+                        Use the web application to create contacts, convert them to leads, move leads to deals, convert deals to accounts,
                         manage all communications with clients and generate reports.
                     </label>
                 </div>
@@ -720,19 +722,21 @@
                 </div>
             </div>
         </div>
-        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
-            <div class="row">
-                <div class="col-5" style="background-image: url('img/common/Frame 2383.png');width:30% ">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%; padding: 20px 0;">
+            <div class="row w-100">
+                <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
+                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-                <div class="col-7 mb-5" style="margin:30px 0px 0px 50px">
+                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
                         Book a personalized demo to see how Amaze One provides the visibility <br />
                         you need to set the right goals - and the tools you need.
                     </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"><img src="img/about-us/Send.png" />Send Enquiry</button>
+                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px">
+                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                    </button>
                 </div>
             </div>
         </div>

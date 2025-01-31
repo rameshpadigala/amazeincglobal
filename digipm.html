@@ -27,15 +27,11 @@
             .showinmob {
                 display: block !important;
             }
-        }
-
-        @media only screen and (min-width: 600px) {
-            .showinweb {
-                display: none !important;
-            }
-
-            .showinmob {
-                display: block !important;
+            .subbox {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align:center
             }
         }
 
@@ -115,7 +111,6 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digipm 2.png');
-            height:50rem;
             margin-top:-8%;
         }
         .topdiv label{
@@ -155,40 +150,41 @@
         .thirdmiddiv label{
             color:#fff;
         }
-        .input-group {
-            max-width: 30%;
+        .form-container {
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
         }
 
-            .input-group img {
-                position: absolute;
-                left: 10px;
-                top: 50%;
-                transform: translateY(-50%);
-                width: 20px;
-                height: 20px;
-            }
+        .input-group-text {
+            background-color: #e9ecef;
+            border: none;
+        }
 
-            .input-group input {
-                width: 100%;
-                padding: 10px 10px 10px 40px;
-                border: 1px solid #ccc;
-                font-size: 16px;
-            }
+        .form-control {
+            border: 1px solid #ced4da;
+            border-radius: 7px;
+        }
 
-            .input-group textarea {
-                width: 100%;
-                padding: 10px;
-                border: 1px solid #ccc;
-                border-radius: 5px;
-                font-size: 16px;
-            }
+        .btn-custom {
+            background-color: #4173ae;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 7px;
+            padding: 10px;
+        }
+
+        .input-group img {
+            width: 20px;
+            height: 20px;
+        }
         .boxdiv h3 {
             font-size: 18px;
             font-weight: 800;
             margin-top: 5px;
         }
         .boxdiv img {
-            width: 8%;
+            width: 13%;
         }
 
         .boxdiv label {
@@ -417,39 +413,50 @@
                     <label class="mt-4">Digital Property Management Software for Real Estate <br /> companies to digitally market their properties.</label>
                 </div>
             </div>
-            <form>
-                <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-11">
-                        <div class="row">
-                            <div class="col-lg-12 mt-4">
-                                <div class="input-group">
+            <div class="container">
+                <div class="form-container">
+                    <form>
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
-                                    <input class="forminput" style="border-radius:7px" type="text" placeholder="Your Name" required>
-                                </div>
+                                </span>
+                                <input type="text" class="form-control" placeholder="Your Name" required>
                             </div>
-                            <div class="col-lg-12 mt-4" style="width:49%;display:flex">
-                                <div class="input-group">
-                                    <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
-                                    <input class="forminput" style="border-radius:7px" type="tel" placeholder="Enter Phone" required>
-                                </div>
-                                <div class="input-group ms-3">
-                                    <img src="img/digiproducts_services/email.svg" alt="Email Icon">
-                                    <input class="forminput" style="border-radius:7px" type="email" placeholder="Enter Email" required>
-                                </div>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <textarea class="forminput" style="border-radius:7px" rows="4" placeholder="Type something..."></textarea>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <button class="submibtn" style="width:30%"><img src="img/about-us/Send.png" />Send Enquiry</button>
-                            </div>
-
                         </div>
-                    </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                    </span>
+                                    <input type="tel" class="form-control" placeholder="Enter Phone" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                    </span>
+                                    <input type="email" class="form-control" placeholder="Enter Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <textarea class="form-control" rows="4" placeholder="Type something..." required></textarea>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <button type="submit" class="btn-custom w-100">
+                                <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
+                            </button>
+                        </div>
+                    </form>
                 </div>
-            </form>
+            </div>
+
+
         </div>
+
         <div style="text-align:center">
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ startups and business</b></h2>
             <marquee behavior="scroll" direction="left">
@@ -462,8 +469,8 @@
         </div>
         <div class="container boxdiv mt-4">
             <div class="row">
-                <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm mob.svg" />
+                <div class="col-lg-4 col-md-6 col-12 mb-4 subbox">
+                    <img src="img/digiproducts_services/digipm mob.svg" class="img-fluid" />
                     <h3>digiPM Mobile App</h3>
                     <label>
                         Custom branded app on Android and iOS. Using the app, the customer can browse property specific details,
@@ -471,16 +478,16 @@
                         He can also digitally store agreements, make payments and view project progress of purchase properties.
                     </label>
                 </div>
-                <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm web app.svg" />
+                <div class="col-lg-4 col-md-6 col-12 mb-4 subbox">
+                    <img src="img/digiproducts_services/digipm web app.svg" class="img-fluid" />
                     <h3>digiPM Web App</h3>
                     <label>
                         Use the web application to create properties, upload content, track leads and enquiries,
                         track payments, digital agreements and upload project status
                     </label>
                 </div>
-                <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digipm management.svg" />
+                <div class="col-lg-4 col-md-6 col-12 mb-4 subbox">
+                    <img src="img/digiproducts_services/digipm management.svg" class="img-fluid" />
                     <h3>digiPM Management App</h3>
                     <label>
                         Management can use this application to view project sales, sales productivity, Realtime occupancy,
@@ -491,9 +498,9 @@
         </div>
         <div style="background-color:azure">
             <div class="container">
-                <div class="row  mt-3">
-                    <div class="col-lg-7 mt-3">
-                        <label style="color:grey;letter-spacing:2px"> HOW IS DIGIPM DIFFERENT FROM ANY OTHER SYSTEM?</label>
+                <div class="row mt-3">
+                    <div class="col-12 col-lg-7 mt-3">
+                        <label style="color:grey;letter-spacing:2px">HOW IS DIGIPM DIFFERENT FROM ANY OTHER SYSTEM?</label>
                         <h1 style="font-weight:700">digiPM: Property Management Software Solution</h1>
                         <ul style="color:grey;letter-spacing:1px;font-size:18px">
                             <li>We are a cloud-based platform. You don’t need to invest in any hardware or software to use digiPM</li>
@@ -506,124 +513,125 @@
                             <li>Integrations and customizations with existing systems are done on a need basis</li>
                         </ul>
                     </div>
-                    <div class="col-lg-5">
+                    <div class="col-12 col-lg-5">
                         <img src="img/digiproducts_services/digipm 3.png" style="width:100%" />
                     </div>
                 </div>
             </div>
         </div>
 
+
         <div class="secondmiddiv">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-4">
-                        <img src="img/digiproducts_services/digipm 4.png" style="margin-left: 20%;margin-top:30%;width:75%" />
+                    <div class="col-12 col-lg-4 text-center">
+                        <img src="img/digiproducts_services/digipm 4.png" class="img-fluid mt-3" style="max-width: 75%; margin-top:30%" />
                     </div>
-                    <div class="col-lg-8 mt-4">
+                    <div class="col-12 col-lg-8 mt-4">
                         <label style="color:grey;letter-spacing:2px;font-size:10px">FOR PROPERTY MANAGEMENT COMPANY</label>
                         <h1 class="mt-2"><b>digiPM Modules</b></h1>
                         <h4 class="mt-2"><b>Customer App</b></h4>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Login Module</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>User Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Project Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Tenant Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>PO Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Staff Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Asset Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Inventory Management</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Vendor Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Project Request Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Event Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Announcement</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Visitor Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
-                                        <label>Maintenance  Management</label>
+                                    <div class="col-11 col-lg-11">
+                                        <label>Maintenance Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
-                                        <label>Complaints  Management</label>
+                                    <div class="col-11 col-lg-11">
+                                        <label>Complaints Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1 col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11 col-lg-11">
                                         <label>Dashboard, Reports & Analytics</label>
                                     </div>
                                 </div>
@@ -633,6 +641,7 @@
                 </div>
             </div>
         </div>
+
 
         <div class="thirdmiddiv" style="background-color: #2E3C4E;color:#fff">
             <div class="container ">
@@ -760,22 +769,26 @@
                 </div>
             </div>
         </div>
-        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
-            <div class="row">
-                <div class="col-5" style="background-image: url('img/common/Frame 2383.png');width:30% ">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%; padding: 20px 0;">
+            <div class="row w-100">
+                <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
+                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-                <div class="col-7" style="margin:30px 0px 0px 50px">
+                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
                         Book a personalized demo to see how Amaze One provides the visibility <br />
                         you need to set the right goals - and the tools you need.
                     </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"><img src="img/about-us/Send.png" />Send Enquiry</button>
+                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px">
+                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                    </button>
                 </div>
             </div>
         </div>
+
+
     </main>
     <footer>
         <div class="footer-container">

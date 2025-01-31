@@ -27,15 +27,29 @@
             .showinmob {
                 display: block !important;
             }
-        }
-
-        @media only screen and (min-width: 600px) {
-            .showinweb {
-                display: none !important;
+            .subbox {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center
             }
 
-            .showinmob {
-                display: block !important;
+            .col-lg-4 {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+
+            .col-lg-7 {
+                text-align: center;
+            }
+
+            .col-1 img {
+                width: 20px;
+                margin-right: 5px;
+            }
+
+            .row.mt-3 .col-11 {
+                text-align: left;
             }
         }
 
@@ -47,7 +61,9 @@
             .showinmob {
                 display: none !important;
             }
+
         }
+        
 
         .enquire-now {
             background: #336699;
@@ -115,7 +131,6 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digischool background.png');
-            height: 50rem;
             margin-top: -8%;
         }
 
@@ -181,33 +196,34 @@
         .divone label {
             color: #fff;
         }
-        .input-group {
-            max-width: 30%;
+        .form-container {
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
         }
 
-            .input-group img {
-                position: absolute;
-                left: 10px;
-                top: 50%;
-                transform: translateY(-50%);
-                width: 20px;
-                height: 20px;
-            }
+        .input-group-text {
+            background-color: #e9ecef;
+            border: none;
+        }
 
-            .input-group input {
-                width: 100%;
-                padding: 10px 10px 10px 40px;
-                border: 1px solid #ccc;
-                font-size: 16px;
-            }
+        .form-control {
+            border: 1px solid #ced4da;
+            border-radius: 7px;
+        }
 
-            .input-group textarea {
-                width: 100%;
-                padding: 10px;
-                border: 1px solid #ccc;
-                border-radius: 5px;
-                font-size: 16px;
-            }
+        .btn-custom {
+            background-color: #4173ae;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 7px;
+            padding: 10px;
+        }
+
+        .input-group img {
+            width: 20px;
+            height: 20px;
+        }
         /*footer*/
         .footer-container {
             display: flex;
@@ -433,38 +449,46 @@
                     </label>
                 </div>
             </div>
-            <form>
-                <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-11">
-                        <div class="row">
-                            <div class="col-lg-12 mt-4">
-                                <div class="input-group">
+            <div class="container">
+                <div class="form-container">
+                    <form>
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
-                                    <input class="forminput" style="border-radius:7px" type="text" placeholder="Your Name" required>
-                                </div>
+                                </span>
+                                <input type="text" class="form-control" placeholder="Your Name" required>
                             </div>
-                            <div class="col-lg-12 mt-4" style="width:49%;display:flex">
-                                <div class="input-group">
-                                    <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
-                                    <input class="forminput" style="border-radius:7px" type="tel" placeholder="Enter Phone" required>
-                                </div>
-                                <div class="input-group ms-3">
-                                    <img src="img/digiproducts_services/email.svg" alt="Email Icon">
-                                    <input class="forminput" style="border-radius:7px" type="email" placeholder="Enter Email" required>
-                                </div>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <textarea class="forminput" style="border-radius:7px" rows="4" placeholder="Type something..."></textarea>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <button class="submibtn" style="width:30%"><img src="img/about-us/Send.png" />Send Enquiry</button>
-                            </div>
-
                         </div>
-                    </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                    </span>
+                                    <input type="tel" class="form-control" placeholder="Enter Phone" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                    </span>
+                                    <input type="email" class="form-control" placeholder="Enter Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <textarea class="form-control" rows="4" placeholder="Type something..." required></textarea>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <button type="submit" class="btn-custom w-100">
+                                <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
+                            </button>
+                        </div>
+                    </form>
                 </div>
-            </form>
+            </div>
         </div>
         <div style="text-align:center">
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ startups and business</b></h2>
@@ -478,7 +502,7 @@
         </div>
         <div class="container boxdiv mt-4 me-5">
             <div class="row">
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digiclinic icon1.svg" />
                     <h3>School Management</h3>
                     <label>
@@ -486,14 +510,14 @@
                         Events and Communication with Parents
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digiclinic icon2.svg" />
                     <h3>Students</h3>
                     <label>
                         Get a mobile app for tracking all school activities, homework, online classes, online test class progress, digital library etc.
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digiclinic icon3.svg" />
                     <h3>Parents</h3>
                     <label>
@@ -501,7 +525,7 @@
                         announcements, fees, events etc.
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digioffice icon2.svg" />
                     <h3>Teachers</h3>
                     <label>
@@ -509,8 +533,8 @@
                         homework and activities.
                     </label>
                 </div>
-                <div class="col-lg-4">
-                    <img src="img/digiproducts_services/digioffice icon4.svg"  />
+                <div class="col-lg-4 subbox">
+                    <img src="img/digiproducts_services/digioffice icon4.svg" />
                     <h3>School Vendors</h3>
                     <label>
                         Get a mobile app where they receive purchase orders, upload invoices and track payments
@@ -551,50 +575,50 @@
                     <h1><b>digiSchool Modules</b></h1>
                 </div>
                 <div class="row" style="margin-bottom:10px">
-                    <div class="col-lg-4">
-                        <img src="img/digiproducts_services/digischool 2.png" style="margin-left: 20%;margin-top:10%;width:75%" />
+                    <div class="col-lg-4 col-12 text-center">
+                        <img src="img/digiproducts_services/digischool 2.png" style="width:75%; margin-top:10%" />
                     </div>
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-7 mt-4">
+                    <div class="col-lg-1 d-none d-lg-block"></div>
+                    <div class="col-lg-7 col-12 mt-4">
                         <h4 class="mt-2"><b>Student</b></h4>
                         <label>Managing student-related information and providing tools and features specifically designed for students.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Enquiries and Application form</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Admissions</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Student and Parent details</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Exam results</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Performance analysis</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Attendance, assignments & Lesson</label>
                                     </div>
                                 </div>
@@ -606,451 +630,451 @@
         </div>
 
         <div class="thirdmiddiv" style="background-color: #2E3C4E;color:#fff">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-7">
+                    <div class="col-lg-1 d-none d-lg-block"></div>
+                    <div class="col-lg-7 col-12">
                         <h3 class="mt-3"><b>Fee</b></h3>
                         <label>Provides tools and features to handle fee collection, tracking, and financial management efficiently.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Concessions/Discounts</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Fee Alerts for dues/payments</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Fee Receipts / Chalan</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Multi-Level Reporting-Student-wise, Campus-wise, Class-wise</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Reminder to Parents</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Enquiries and Application form</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Transportation fees</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Online payment gateway integration</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4" style="margin:60px 0px 40px 0px">
-                        <img src="img/digiproducts_services/digischool 3.png" />
+                    <div class="col-lg-4 col-12 mt-4 mt-lg-0" style="text-align: center;">
+                        <img src="img/digiproducts_services/digischool 3.png" style="max-width: 100%;" />
                     </div>
                 </div>
             </div>
         </div>
-
         <div class="finaldiv" style="background-color: #F4F7FA">
-            <div class="container ">
+            <div class="container">
                 <div class="row" style="margin-bottom:10px">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool.png" />
+                    <div class="col-lg-1 d-none d-lg-block"></div>
+                    <div class="col-lg-4 col-12" style="margin:60px 0px 10px 0px; text-align: center;">
+                        <img src="img/digiproducts_services/digischool.png" style="max-width: 100%;" />
                     </div>
-                    <div class="col-lg-7">
+                    <div class="col-lg-7 col-12">
                         <h3 class="mt-3"><b>Staff</b></h3>
                         <label>Provides tools and features specifically designed for administrators, teachers, and other staff members.</label>
                         <div class="row mt-3 mb-5">
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Vacancies openings and Recruitment</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Staff profile</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Staff attendance & Leaves</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Salary management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Staff Time Table</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Lesson planning</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Substitute Lecturers</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Appraisal Management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Class progress</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Test setup and Correction</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Online classes</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Activity and submission</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
+
         <div class="lastdiv">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-7">
+                    <div class="col-lg-1 d-none d-lg-block"></div>
+                    <div class="col-lg-7 col-12">
                         <h3 class="mt-3"><b>Management</b></h3>
                         <label>Serves as a central hub for administrators and decision-makers to monitor, analyze, and make informed decisions based on real-time data.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Performance of Staff</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Performance of Students</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Fee Collection, Due analysis</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Control over Concessions</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Admissions performance analysis</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>MIS reports</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 5.png" />
+                    <div class="col-lg-4 col-12 mt-4 mt-lg-0" style="text-align: center;">
+                        <img src="img/digiproducts_services/digischool 5.png" style="max-width: 100%;" />
                     </div>
                 </div>
             </div>
         </div>
+
         <div class="divone" style="background-color: #2E3C4E">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 6.png" />
+                    <div class="col-lg-1 d-none d-lg-block"></div>
+                    <div class="col-lg-4 col-12" style="margin:60px 0px 10px 0px; text-align: center;">
+                        <img src="img/digiproducts_services/digischool 6.png" style="max-width: 100%;" />
                     </div>
-                    <div class="col-lg-7" style="color:#fff">
+                    <div class="col-lg-7 col-12" style="color:#fff">
                         <h3 class="mt-3"><b>Exams</b></h3>
                         <label>Provides tools and features to efficiently handle exam-related tasks and streamline the assessment process.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Exam Time Table</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Marks, Scores Graphical Analysis</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Competitive Exams</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
         <div class="finaldiv" style="background-color: #F4F7FA">
-            <div class="container ">
+            <div class="container">
                 <div class="row" style="margin-bottom:10px">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-7">
+                    <div class="col-12 col-lg-1"></div>
+                    <div class="col-12 col-lg-7">
                         <h3 class="mt-3"><b>digi Library</b></h3>
-                        <label>managing and providing access to digital resources within educational institutions.</label>
+                        <label>Managing and providing access to digital resources within educational institutions.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Books, Magazines</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Accessions register</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Library Issue/Return transactions</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 7.png" />
+                    <div class="col-12 col-lg-4" style="margin:60px 0px 10px 0px">
+                        <img src="img/digiproducts_services/digischool 7.png" class="img-fluid" />
                     </div>
                 </div>
             </div>
         </div>
+
         <div class="lastdiv">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 8.png" />
+                    <div class="col-12 col-lg-1"></div>
+                    <div class="col-12 col-lg-4" style="margin:60px 0px 10px 0px">
+                        <img src="img/digiproducts_services/digischool 8.png" class="img-fluid" />
                     </div>
-                    <div class="col-lg-7">
+                    <div class="col-12 col-lg-7">
                         <h3 class="mt-2"><b>Academics</b></h3>
                         <label>Managing student-related information and providing tools and features specifically designed for students.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Designed for any Exam Pattern</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Times Table</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Syllabus planning & learning resources</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
-                                <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                            <div class="col-12 col-lg-6" style="color:#fff">
+                                <div class="row">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Home work / Online diary</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>SMS/Email notification</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
+
         <div class="thirdmiddiv" style="background-color: #2E3C4E;color:#fff">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-7">
-                        <h3 class="mt-4"><b>Accomodation</b></h3>
+                    <div class="col-12 col-lg-1"></div>
+                    <div class="col-12 col-lg-7">
+                        <h3 class="mt-4"><b>Accommodation</b></h3>
                         <label>Provides tools and features to track and monitor student’s accommodation.</label>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Rooms and Bed allotment</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Monitor Visitors/Parents entry</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
-                                <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                            <div class="col-12 col-lg-6" style="color:#fff">
+                                <div class="row">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Hostel Student Attendance</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Health Record</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4" style="margin:60px 0px 20px 0px">
-                        <img src="img/digiproducts_services/digischool 9.png" />
+                    <div class="col-12 col-lg-4" style="margin:60px 0px 20px 0px">
+                        <img src="img/digiproducts_services/digischool 9.png" class="img-fluid" />
                     </div>
                 </div>
             </div>
         </div>
 
         <div class="finaldiv" style="background-color: #F4F7FA">
-            <div class="container ">
+            <div class="container">
                 <div class="row" style="margin-bottom:10px">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-4" style="margin:10px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 10.png" />
+                    <div class="col-12 col-lg-1"></div>
+                    <div class="col-12 col-lg-4" style="margin:10px 0px 10px 0px">
+                        <img src="img/digiproducts_services/digischool 10.png" class="img-fluid" />
                     </div>
-                    <div class="col-lg-7">
+                    <div class="col-12 col-lg-7">
                         <h3 class="mt-4"><b>Front Office</b></h3>
                         <label>Designed to streamline customer-facing activities and enhance communication and interaction.</label>
                         <div class="row mt-3 mb-5">
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Enquiries & Visitors management</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Complaints & Grievances</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
+
         <div class="lastdiv">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
                     <div class="col-lg-1"></div>
                     <div class="col-lg-7">
@@ -1059,32 +1083,32 @@
                         <div class="row mt-3">
                             <div class="col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Vehicle records</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Vehicles service, Insurance and crew</label>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg-6">
                                 <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Students Route and Stops</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Vehicle maintenance and fuel charges</label>
                                     </div>
                                 </div>
@@ -1092,17 +1116,18 @@
                         </div>
                     </div>
                     <div class="col-lg-4" style="margin:10px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 11.png" />
+                        <img src="img/digiproducts_services/digischool 11.png" class="img-fluid" />
                     </div>
                 </div>
             </div>
         </div>
+
         <div class="thirdmiddiv" style="background-color: #2E3C4E">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
                     <div class="col-lg-1"></div>
                     <div class="col-lg-4" style="margin:10px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 12.png" />
+                        <img src="img/digiproducts_services/digischool 12.png" class="img-fluid" />
                     </div>
                     <div class="col-lg-7" style="color:#fff">
                         <h3 class="mt-4"><b>Inventory</b></h3>
@@ -1110,32 +1135,32 @@
                         <div class="row mt-3">
                             <div class="col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Vendor Detail</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Maintaining stock register</label>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg-6">
                                 <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Purchase order, receipts, purchase return</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Books sale</label>
                                     </div>
                                 </div>
@@ -1145,8 +1170,9 @@
                 </div>
             </div>
         </div>
+
         <div class="lastdiv">
-            <div class="container ">
+            <div class="container">
                 <div class="row">
                     <div class="col-lg-1"></div>
                     <div class="col-lg-7">
@@ -1155,33 +1181,33 @@
                         <div class="row mt-3">
                             <div class="col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Menu Details</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Cafeteria Item Request</label>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg-6">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Consumed Item Report</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
-                                        <label>Mess Inventory Consumption Report (Daily, Weekly and Monthly</label>
+                                    <div class="col-11">
+                                        <label>Mess Inventory Consumption Report (Daily, Weekly and Monthly)</label>
                                     </div>
                                 </div>
                             </div>
@@ -1189,25 +1215,27 @@
                     </div>
 
                     <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digischool 13.png" />
+                        <img src="img/digiproducts_services/digischool 13.png" class="img-fluid" />
                     </div>
                 </div>
-
             </div>
         </div>
-        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
-            <div class="row">
-                <div class="col-5" style="background-image: url('img/common/Frame 2383.png');width:30% ">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%; padding: 20px 0;">
+            <div class="row w-100">
+                <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
+                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-                <div class="col-7 mb-5" style="margin:30px 0px 0px 50px">
+                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
                         Book a personalized demo to see how Amaze One provides the visibility <br />
                         you need to set the right goals - and the tools you need.
                     </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"><img src="img/about-us/Send.png" />Send Enquiry</button>
+                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px">
+                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                    </button>
                 </div>
             </div>
         </div>

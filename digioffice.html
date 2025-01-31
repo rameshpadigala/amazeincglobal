@@ -27,15 +27,28 @@
             .showinmob {
                 display: block !important;
             }
-        }
-
-        @media only screen and (min-width: 600px) {
-            .showinweb {
-                display: none !important;
+            .subbox {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center
+            }
+            .col-lg-4 {
+                text-align: center;
+                margin-bottom: 20px;
             }
 
-            .showinmob {
-                display: block !important;
+            .col-lg-7 {
+                text-align: center;
+            }
+
+            .col-1 img {
+                width: 20px;
+                margin-right: 5px;
+            }
+
+            .row.mt-3 .col-11 {
+                text-align: left;
             }
         }
 
@@ -115,7 +128,6 @@
         .container-fluid {
             background-size: cover;
             background-image:url('img/digiproducts_services/digioffice background.png');
-            height: 50rem;
             margin-top: -8%;
         }
 
@@ -171,33 +183,34 @@
         .middiv label {
             color: #fff;
         }
-        .input-group {
-            max-width: 30%;
+        .form-container {
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
         }
 
-            .input-group img {
-                position: absolute;
-                left: 10px;
-                top: 50%;
-                transform: translateY(-50%);
-                width: 20px;
-                height: 20px;
-            }
+        .input-group-text {
+            background-color: #e9ecef;
+            border: none;
+        }
 
-            .input-group input {
-                width: 100%;
-                padding: 10px 10px 10px 40px;
-                border: 1px solid #ccc;
-                font-size: 16px;
-            }
+        .form-control {
+            border: 1px solid #ced4da;
+            border-radius: 7px;
+        }
 
-            .input-group textarea {
-                width: 100%;
-                padding: 10px;
-                border: 1px solid #ccc;
-                border-radius: 5px;
-                font-size: 16px;
-            }
+        .btn-custom {
+            background-color: #4173ae;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 7px;
+            padding: 10px;
+        }
+
+        .input-group img {
+            width: 20px;
+            height: 20px;
+        }
         /*footer*/
         .footer-container {
             display: flex;
@@ -421,38 +434,46 @@
                     <label class="mt-4">digiOffice is a the best HRMS tool for HR information system helping <br /> companies to manage HR related information and process.</label>
                 </div>
             </div>
-            <form>
-                <div class="row">
-                    <div class="col-lg-1"></div>
-                    <div class="col-lg-11">
-                        <div class="row">
-                            <div class="col-lg-12 mt-4">
-                                <div class="input-group">
+            <div class="container">
+                <div class="form-container">
+                    <form>
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
-                                    <input class="forminput" style="border-radius:7px" type="text" placeholder="Your Name" required>
-                                </div>
+                                </span>
+                                <input type="text" class="form-control" placeholder="Your Name" required>
                             </div>
-                            <div class="col-lg-12 mt-4" style="width:49%;display:flex">
-                                <div class="input-group">
-                                    <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
-                                    <input class="forminput" style="border-radius:7px" type="tel" placeholder="Enter Phone" required>
-                                </div>
-                                <div class="input-group ms-3">
-                                    <img src="img/digiproducts_services/email.svg" alt="Email Icon">
-                                    <input class="forminput" style="border-radius:7px" type="email" placeholder="Enter Email" required>
-                                </div>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <textarea class="forminput" style="border-radius:7px" rows="4" placeholder="Type something..."></textarea>
-                            </div>
-                            <div class="col-lg-12 mt-4">
-                                <button class="submibtn" style="width:30%"><img src="img/about-us/Send.png" />Send Enquiry</button>
-                            </div>
-
                         </div>
-                    </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                    </span>
+                                    <input type="tel" class="form-control" placeholder="Enter Phone" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                    </span>
+                                    <input type="email" class="form-control" placeholder="Enter Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <textarea class="form-control" rows="4" placeholder="Type something..." required></textarea>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <button type="submit" class="btn-custom w-100">
+                                <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
+                            </button>
+                        </div>
+                    </form>
                 </div>
-            </form>
+            </div>
         </div>
         <div>
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ startups and business</b></h2>
@@ -489,7 +510,7 @@
         </div>
         <div class="container boxdiv mt-4">
             <div class="row">
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/dgioffice icon1.svg" />
                     <h3>digiOffice Core HR</h3>
                     <label>
@@ -498,7 +519,7 @@
                         like personal details, vacation, sick leave, track progress, managing approvals, attendance tracking, and more.
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digioffice icon2.svg" />
                     <h3>digiOffice Payroll</h3>
                     <label>
@@ -507,7 +528,7 @@
                         overtime management, and HR service delivery.
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digioffice icon3.svg" />
                     <h3>digiOffice Learning and Development</h3>
                     <label>
@@ -515,7 +536,7 @@
                         in measurable improvements in performance and development across the organization.
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digioffice icon4.svg" />
                     <h3>digiOffice Performance Management</h3>
                     <label>
@@ -524,7 +545,7 @@
                         an association with the help of the best performance management system.
                     </label>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-4 subbox">
                     <img src="img/digiproducts_services/digioffie icon5.svg" />
                     <h3>digiOffice Recruitment</h3>
                     <label>
@@ -564,162 +585,162 @@
         <div class="secondmiddiv">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-4">
-                        <img src="img/digiproducts_services/digioffice 3.png" style="margin-top:30%;width:100%" />
+                    <div class="col-lg-4 col-md-6">
+                        <img src="img/digiproducts_services/digioffice 3.png" style="margin-top:30%; width:100%" />
                     </div>
-                    <div class="col-lg-8 mt-4">
-                        <label style="color:grey;letter-spacing:2px;font-size:10px">SOFTWARE SOLUTION FOR HRMS COMPANIES</label>
+                    <div class="col-lg-8 col-md-6 mt-4">
+                        <label style="color:grey; letter-spacing:2px; font-size:10px">SOFTWARE SOLUTION FOR HRMS COMPANIES</label>
                         <h1 class="mt-2"><b>digiOffice Modules</b></h1>
                         <h4 class="mt-2"><b>Core HR</b></h4>
                         <div class="row mt-3">
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-md-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Company Management​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Staff Creation and Management​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Work Policy Management​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Holidays Management​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Announcements</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Vaccination Management​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Attendance</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Leaves</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Claims</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Timesheet</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Locator Requests​​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Visitor Requests​​​</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-md-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Conference Room Bookings​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Chat</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Exit Formalities / Off Boarding​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Loans</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>On Boarding Process​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Promotions</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Overtime</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Single Sign On​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Biometric Integration​​​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Transfer​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Secondment​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Reports​​</label>
                                     </div>
                                 </div>
@@ -730,131 +751,132 @@
             </div>
         </div>
 
-        <div class="thirdsecdiv" style="background-color: #2E3C4E;color:#fff">
-            <div class="container ">
+        <div class="thirdsecdiv" style="background-color: #2E3C4E; color:#fff">
+            <div class="container">
                 <div class="row">
                     <div class="col-lg-1"></div>
-                    <div class="col-lg-7">
+                    <div class="col-lg-7 col-md-12">
                         <h3 class="mt-5"><b>Payroll</b></h3>
                         <div class="row mt-5">
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-md-12">
                                 <div class="row">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Company Setup</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Work Timing Setup​t</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>OT Rules Setup​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Leave Policy Setup​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Company Benefits Setup​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Department Setup​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Paygroup Setup​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Staff Setup with Compensation Details​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Payroll Cycle Setup​​</label>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-lg-6 col-md-12">
                                 <div class="row" style="color:#fff">
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Bank Setup​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Run Payroll​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Payslip Generation​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Bank Integration/Bank Advice​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Employee Certificate Generation​​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Configuration & Setup​​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Preliminary Payroll Run​​</label>
                                     </div>
-                                    <div class="col-lg-1">
+                                    <div class="col-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
-                                    <div class="col-lg-11">
+                                    <div class="col-11">
                                         <label>Reports​​</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4" style="margin:60px 0px 10px 0px">
-                        <img src="img/digiproducts_services/digioffice 4.png" />
+                    <div class="col-lg-4 col-md-12" style="margin:60px 0px 10px 0px">
+                        <img src="img/digiproducts_services/digioffice 4.png" style="width: 100%;" />
                     </div>
                 </div>
             </div>
         </div>
+
 
         <div class="divmiddle" style="background-color:azure">
             <div class="container ">
@@ -984,7 +1006,6 @@
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
@@ -1167,19 +1188,7 @@
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
                                     <div class="col-lg-11">
-                                        <label>Staff Mapping and Training​​</label>
-                                    </div>
-                                    <div class="col-lg-1">
-                                        <img src="img/digiproducts_services/correct.svg" />
-                                    </div>
-                                    <div class="col-lg-11">
-                                        <label>Training Calendar Setup​​</label>
-                                    </div>
-                                    <div class="col-lg-1">
-                                        <img src="img/digiproducts_services/correct.svg" />
-                                    </div>
-                                    <div class="col-lg-11">
-                                        <label>Self Learning​​​</label>
+                                        <label>Assign Courses and Assessments​</label>
                                     </div>
                                 </div>
                             </div>
@@ -1195,66 +1204,44 @@
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
                                     <div class="col-lg-11">
-                                        <label>Certifications</label>
+                                        <label>Skills Gaps Identification​</label>
                                     </div>
                                     <div class="col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
                                     <div class="col-lg-11">
-                                        <label>Trainer Setup​</label>
+                                        <label>Certification and Completion​</label>
                                     </div>
                                     <div class="col-lg-1">
                                         <img src="img/digiproducts_services/correct.svg" />
                                     </div>
                                     <div class="col-lg-11">
-                                        <label>Manager Nominating to Trainings​</label>
-                                    </div>
-                                    <div class="col-lg-1">
-                                        <img src="img/digiproducts_services/correct.svg" />
-                                    </div>
-                                    <div class="col-lg-11">
-                                        <label>PIP Trainings​​</label>
-                                    </div>
-                                    <div class="col-lg-1">
-                                        <img src="img/digiproducts_services/correct.svg" />
-                                    </div>
-                                    <div class="col-lg-11">
-                                        <label>Classroom Trainings​​</label>
-                                    </div>
-                                    <div class="col-lg-1">
-                                        <img src="img/digiproducts_services/correct.svg" />
-                                    </div>
-                                    <div class="col-lg-11">
-                                        <label>External Trainings​​​​​</label>
-                                    </div>
-                                    <div class="col-lg-1">
-                                        <img src="img/digiproducts_services/correct.svg" />
-                                    </div>
-                                    <div class="col-lg-11">
-                                        <label>Reports​​</label>
+                                        <label>Reports and Analytics​</label>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
 
-        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
-            <div class="row">
-                <div class="col-5" style="background-image: url('img/common/Frame 2383.png');width:30% ">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%; padding: 20px 0;">
+            <div class="row w-100">
+                <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
+                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-                <div class="col-7 mb-5" style="margin:30px 0px 0px 50px">
+                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
                         Book a personalized demo to see how Amaze One provides the visibility <br />
                         you need to set the right goals - and the tools you need.
                     </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"><img src="img/about-us/Send.png" />Send Enquiry</button>
+                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px">
+                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                    </button>
                 </div>
             </div>
         </div>
