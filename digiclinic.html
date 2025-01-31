@@ -366,27 +366,206 @@
 </head>
 <body>
     <header>
-        <div class="showinweb mt-3">
-            <div class="header-bar">
-                <div id="logo">
+        <div class="showinweb mt-1">
+            <div class="row headerdiv">
+                <div class="col-lg-3">
                     <a href="index.html">
-                        <img src="img/common/logo.png" alt="Logo" style="margin-bottom:10px" />
+                        <img src="img/common/logo.png" alt="Logo" style="width: 65%; margin-left: 10%;" />
                     </a>
                 </div>
-                <nav id="nav-menu-container">
-                    <ul class="nav-menu">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="saas-products.html">Products</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="careers.html">Careers</a></li>
-                        <li><a href="reach-us.html">Reach Us</a></li>
-                        <li><a href="blogs.html">Blogs</a></li>
-                    </ul>
-                </nav>
-                <button class="enquire-now">Enquire Now</button>
+                <div class="col-lg-7 mt-3" style="display:flex;justify-content:space-evenly">
+                    <a href="index.html">Home</a>
+                    <a href="about-us.html">About Us</a>
+                    <div class="dropdown">
+                        <a href="saas-products.html">Products</a>
+                        <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
+                        <input type="checkbox" id="dropdowntoggle">
+                        <div class="dropdown-content mt-3">
+                            <div class="row">
+                                <div class="col-lg-1"></div>
+                                <div class="col-lg-8 mt-4">
+                                    <div class="row indiv">
+                                        <div class="col-lg-4">
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiOffice.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h5><a href="digioffice.html">digiOffice</a></h5>
+                                                    <label>Office Management Software</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiPM.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digioffice.html">digiPM</a></h4>
+                                                    <label>Property Management Software</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiClinic.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digioffice.html">digiClinic</a></h4>
+                                                    <label>Clinic Management Software</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-4">
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiFMS.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digifms.html">digiFMS</a></h4>
+                                                    <label>Facility Management Software</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiSchool.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digischool.html">digiSchool</a></h4>
+                                                    <label>School Management Software</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiLMP.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digilmp.html">digiLMP</a></h4>
+                                                    <label>Learning Management Platform</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-4">
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiCMS.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digicms.html">digiCMS</a></h4>
+                                                    <label>Construction Management Software</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiHospital.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digihospital.html">digiHospital</a></h4>
+                                                    <label>Hospital Management Software</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/products/ic-digiCRM.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digicrm.html">digiCRM</a></h4>
+                                                    <label>Lead Management Software</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mt-4">
+                                    <img src="img/services/services header img.png" />
+                                    <h6>Be Part of the Team!</h6>
+                                    <label>Experience great culture and benefits.</label>
+                                    <h6><a style="color:cornflowerblue" href="careers.html">Apply Now!</a>   </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown">
+                        <a href="services.html">Services</a>
+                        <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
+                        <input type="checkbox" id="dropdowntoggleService">
+                        <div class="dropdown-content mt-3" style=" min-width: 97rem; right: -40rem; ">
+                            <div class="row">
+                                <div class="col-lg-1"></div>
+                                <div class="col-lg-3 mt-4">
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/mob app dev.svg" />
+                                        </div>
+                                        <div class="col-lg-11 mb-4">
+                                            <h4><a href="mobile-app-development-usa.html">Mobile App Development </a></h4>
+                                            <label>Transform Your Ideas into Powerful Mobile  <br /> Apps with Our Expert Development Services</label>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/web app.svg" />
+                                        </div>
+                                        <div class="col-lg-11 mb-4">
+                                            <h4> <a href="mobile-app-development-usa.html">Web App Development </a></h4>
+                                            <label>Get Your App Off the Ground with our <br /> Comprehensive Amaze Starter Kit</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mt-4">
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/amaze kit.svg" />
+                                        </div>
+                                        <div class="col-lg-11 mb-4">
+                                            <h4> <a href="mobile-app-development-usa.html">Amaze Starter Kit</a></h4>
+                                            <label>Unlock the Full Potential of Web Technology <br /> with Our Cutting-Edge Web App Development</label>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-1">
+                                            <img src="img/services/test.svg" />
+                                        </div>
+                                        <div class="col-lg-11">
+                                            <h4> <a href="mobile-app-development-usa.html">Application Testing</a></h4>
+                                            <label>Ensure Flawless Performance and Exceptional <br /> Quality with Our Application Testing Services</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 mt-4">
+                                    <div class="row">
+                                        <div class="col-lg-2">
+                                            <img src="img/services/digital marketing.svg" />
+                                        </div>
+                                        <div class="col-lg-10">
+                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <ul class="listmenu">
+                                                <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
+                                                <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
+                                                <li><a style="font-size:16px" href="social-media-optimization.html">SMO</a></li>
+                                                <li><a style="font-size:16px" href="app-store-optimization.html">ASO</a></li>
+                                                <li><a style="font-size:16px" href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mt-4">
+                                    <img src="img/services/services header img.png" />
+                                    <h6>Be Part of the Team!</h6>
+                                    <label>Experience great culture and benefits.</label>
+                                    <h6><a style="color:cornflowerblue" href="careers.html">Apply Now!</a>   </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="careers.html">Careers</a>
+                    <a href="reach-us.html">Reach us</a>
+                    <a href="blogs.html">Blogs</a>
+                </div>
+                <div class="col-lg-1 mt-2">
+                    <button class="enquire-now">Enquire Now</button>
+                </div>
             </div>
         </div>
+
 
         <div class="showinmob">
             <div class="header-bar">
@@ -398,11 +577,11 @@
                 <div class="dropdown-container">
                     <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
                     <div id="dropdownMenu" class="dropdown-menu">
-                        <ul>
+                        <ul style="list-style: none;">
                             <li><a href="index.html">Home</a></li>
                             <li><a href="about-us.html">About Us</a></li>
-                            <li><a href="#">Products</a></li>
-                            <li><a href="#">Services</a></li>
+                            <li><a href="saas-products.html">Products</a></li>
+                            <li><a href="services.html">Services</a></li>
                             <li><a href="careers.html">Careers</a></li>
                             <li><a href="reach-us.html">Reach Us</a></li>
                             <li><a href="blogs.html">Blogs</a></li>
@@ -463,7 +642,7 @@
                 <img src="img/about-us/aboutus-logo 1.png" />
             </marquee>
             <label style="font-size:18px;letter-spacing:1px">
-                Using our digiClinic Software you can also book homecare appointments for Nurse, Physiotherapist, Midwives etc. 
+                Using our digiClinic Software you can also book homecare appointments for Nurse, Physiotherapist, Midwives etc.
                 digiClinic best clinic management software
             </label>
         </div>
@@ -473,7 +652,7 @@
                     <img src="img/digiproducts_services/digiclinic icon1.svg" />
                     <h3>Clinic Management Software</h3>
                     <label>
-                        Free software for Clinics to create and manage Doctors, Home-care Nurses, Physiotherapists, Patient Appointments, 
+                        Free software for Clinics to create and manage Doctors, Home-care Nurses, Physiotherapists, Patient Appointments,
                         Revenue Management, Asset Management, Inventory Management, Vendor Management and dashboard with Analytic / Reports.
                     </label>
                 </div>
@@ -489,7 +668,7 @@
                     <img src="img/digiproducts_services/digiclinic icon3.svg" />
                     <h3>Clinic Owner Web Application</h3>
                     <label>
-                        Application for clinic owners to track their Revenue, Profitability, Occupancy, Inventory, Vendor payments and Asset service history. 
+                        Application for clinic owners to track their Revenue, Profitability, Occupancy, Inventory, Vendor payments and Asset service history.
                         You can manage multiple clinics using one software.
                     </label>
                 </div>
@@ -624,7 +803,7 @@
 
         <div class="thirdmiddiv" style="background-color: #2E3C4E;color:#fff">
             <div class="container ">
-                <div class="row" >
+                <div class="row">
                     <div class="col-lg-1"></div>
                     <div class="col-lg-7">
                         <h3 class="mt-5"><b>Doctor Module</b></h3>
@@ -727,7 +906,7 @@
                                         <label>Reports, Dashboard and Analytics</label>
                                     </div>
                                 </div>
-                            </div>                           
+                            </div>
                         </div>
                     </div>
 
@@ -872,8 +1051,25 @@
                 <a href="#" class="footer-txt">Privacy Policy</a>
                 <span class="footer-txt">� 2025 Amaze One. All rights reserved.</span>
             </div>
-
         </div>
     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const productDropdown = document.getElementById("dropdowntoggle");
+            const serviceDropdown = document.getElementById("dropdowntoggleService");
+
+            productDropdown.addEventListener("change", function () {
+                if (this.checked) {
+                    serviceDropdown.checked = false;
+                }
+            });
+
+            serviceDropdown.addEventListener("change", function () {
+                if (this.checked) {
+                    productDropdown.checked = false;
+                }
+            });
+        });
+    </script>
 </body>
 </html>

@@ -606,9 +606,9 @@
                     </div>
                     <div class="dropdown">
                         <a href="services.html">Services</a>
-                        <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
-                        <input type="checkbox" id="dropdowntoggle">
-                        <div class="dropdown-content mt-3">
+                        <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
+                        <input type="checkbox" id="dropdowntoggleService">
+                        <div class="dropdown-content mt-3" style=" min-width: 97rem; right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-3 mt-4">
@@ -976,6 +976,24 @@
             document.getElementById("address").innerHTML = addresses[country].address;
             document.getElementById("phone").innerHTML = addresses[country].phone;
         }
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const productDropdown = document.getElementById("dropdowntoggle");
+            const serviceDropdown = document.getElementById("dropdowntoggleService");
+
+            productDropdown.addEventListener("change", function () {
+                if (this.checked) {
+                    serviceDropdown.checked = false;
+                }
+            });
+
+            serviceDropdown.addEventListener("change", function () {
+                if (this.checked) {
+                    productDropdown.checked = false;
+                }
+            });
+        });
     </script>
 </body>
 </html>
