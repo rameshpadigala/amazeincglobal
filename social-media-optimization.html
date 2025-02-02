@@ -1505,9 +1505,9 @@
 
                 <!-- <div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/cross 1.svg" /> </h3></div>-->
                 <!--<div class="summary">
-                    <div><h5>Reporting :</h5></div>
-                    <div><h5>Once a month</h5></div>
-                </div>-->
+                <div><h5>Reporting :</h5></div>
+                <div><h5>Once a month</h5></div>
+            </div>-->
                 <a href="#" class="inquire-now">Enquire  Now</a>
             </div>
 
@@ -1627,10 +1627,10 @@
                 </div>
 
                 <!--<div class="setups"><h3>Video recording of Setup Navigation:<img src="img/seo-services/cross 1.svg" /> </h3></div>
-                <div class="summary">
-                    <div class="Standard"><h5>Reporting :</h5></div>
-                    <div class="Standard"><h5>Twice a month</h5></div>
-                </div>-->
+            <div class="summary">
+                <div class="Standard"><h5>Reporting :</h5></div>
+                <div class="Standard"><h5>Twice a month</h5></div>
+            </div>-->
 
 
                 <a href="#" class="inquire-now">Enquire  Now</a>
@@ -2202,21 +2202,23 @@
                 </div>
             </div>
         </div>
-        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%;">
-            <div class="col-12 col-md-4 text-center mb-3 mb-md-0" style="background-image: url('img/common/Frame 2383.png');width:30% ">
-                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" />
+        <div class="row align-items-center" style="background-color: #2c3e50;width:80%;margin-left:10%; padding: 20px 0;">
+            <div class="row w-100">
+                <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
+                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
+                </div>
+                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
+                    <p style="color:#fff">CONNECT WITH US</p>
+                    <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                    <label class="mt-2" style="color:#fff">
+                        Book a personalized demo to see how Amaze One provides the visibility <br />
+                        you need to set the right goals - and the tools you need.
+                    </label><br />
+                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px">
+                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                    </button>
+                </div>
             </div>
-            <div class="col-12 col-md-8 text-center text-md-start" style="margin-left:40px">
-                <p style="color:#fff">CONNECT WITH US</p>
-                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
-                <label class="mt-2" style="color:#fff">
-                    Book a personalized demo to see how Amaze One provides the visibility <br />
-                    you need to set the right goals - and the tools you need.
-                </label><br />
-                <button class="submibtn mt-3" style="color:#fff"><img src="img/about-us/Send.png" />Send Enquiry</button>
-
-            </div>
-
         </div>
 
     </main>
@@ -2273,31 +2275,31 @@
         </div>
     </footer>
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const dropdownToggle = document.getElementById('dropdownToggle');
-            const dropdownMenu = document.getElementById('dropdownMenu');
+    document.addEventListener('DOMContentLoaded', function () {
+        const dropdownToggle = document.getElementById('dropdownToggle');
+        const dropdownMenu = document.getElementById('dropdownMenu');
 
-            if (dropdownToggle && dropdownMenu) {
-                dropdownToggle.addEventListener('click', function () {
-                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-                });
-                document.addEventListener('click', function (event) {
-                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
-                        dropdownMenu.style.display = 'none';
-                    }
-                });
-            }
-        });
-        function toggleDropdown(menuId) {
-            var menu = document.getElementById(menuId);
-            if (menu.style.display === "none" || menu.style.display === "") {
-                menu.style.display = "block";
-            } else {
-                menu.style.display = "none";
-            }
+        if (dropdownToggle && dropdownMenu) {
+            dropdownToggle.addEventListener('click', function () { 
+                dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+            }); 
+            document.addEventListener('click', function (event) {
+                if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
+                    dropdownMenu.style.display = 'none';
+                }
+            });
         }
+    });
+    function toggleDropdown(menuId) {
+        var menu = document.getElementById(menuId); 
+        if (menu.style.display === "none" || menu.style.display === "") {
+            menu.style.display = "block";
+        } else {
+            menu.style.display = "none";
+        }
+    }
 
-    </script>
+</script>
 
 </body>
 </html>
