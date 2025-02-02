@@ -678,6 +678,202 @@
             }
         }
 
+
+        #dropdownMenu {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            width: 100%;
+            height: 100vh;
+            top: 50px;
+            left: 0;
+            max-height: 80vh;
+            overflow-y: auto;
+            overflow-x: hidden !important;
+            z-index: 1000;
+        }
+
+            #dropdownMenu ul {
+                padding: 0;
+                margin: 0;
+                list-style: none;
+            }
+
+            #dropdownMenu li {
+                padding: 10px;
+            }
+
+            #dropdownMenu a {
+                display: block;
+                color: #333;
+                text-decoration: none;
+                padding: 10px;
+            }
+
+                #dropdownMenu a:hover {
+                    background-color: #f4f4f4;
+                }
+
+        @media (max-width: 768px) {
+            #dropdownMenu {
+                display: none;
+                position: fixed;
+                width: 100%;
+                left: 0;
+                top: 50px;
+                max-height: 80vh;
+                overflow-y: auto;
+            }
+
+            .dropdown-submenu {
+                display: none;
+                width: 100%;
+            }
+
+            .active .dropdown-submenu {
+                display: block;
+            }
+
+            .dropdown-item {
+                cursor: pointer;
+            }
+        }
+
+        #Products-menu, #Services-menu {
+            width: 100%;
+            padding: 0;
+            list-style: none;
+            background-color: #f8f8f8;
+        }
+
+            #Products-menu li, #Services-menu li {
+                padding: 10px;
+                text-align: left;
+            }
+
+            #Products-menu a, #Services-menu a {
+                display: block;
+                padding: 10px;
+                color: #333;
+                text-decoration: none;
+            }
+
+                #Products-menu a:hover, #Services-menu a:hover {
+                    background-color: #e0e0e0;
+                }
+
+        .dropdown-item:active,
+        .dropdown-item:focus {
+            background-color: #d3d3d3;
+            outline: none;
+        }
+
+
+
+        ul {
+            /*list-style: none;*/
+            margin: 0;
+            padding: 0;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+            .dropdown a {
+                text-decoration: none;
+                color: #000;
+                padding: 10px;
+                cursor: pointer;
+                margin-bottom: 10px;
+            }
+
+            .dropdown input[type="checkbox"] {
+                display: none;
+            }
+
+        .arrow {
+            cursor: pointer;
+        }
+
+        .clicked {
+            transform: rotate(180deg);
+        }
+
+        #arrow-toggle:checked + .arrow {
+            transform: rotate(180deg);
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: -50rem;
+            background-color: #f9f9f9;
+            min-width: 100rem;
+            min-height: 17rem;
+        }
+
+            .dropdown-content label {
+                color: grey;
+            }
+
+            .dropdown-content a {
+                font-weight: 700;
+                font-size: 20px;
+            }
+
+                .dropdown-content a:hover {
+                    font-weight: 700;
+                    font-size: 20px;
+                    color: #18d26e;
+                }
+
+        .listmenu a {
+            color: #A1BF36;
+        }
+
+        .dropdown input[type="checkbox"]:checked ~ .dropdown-content {
+            display: block;
+        }
+
+        .indiv img {
+            width: 40px;
+        }
+
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
+            }
+
+
+        header {
+            background: #fff;
+            position: fixed !important;
+            top: 0;
+            width: 100%;
+            z-index: 1000 !important;
+            display: flex;
+            justify-content: center;
+        }
+
+        .headerdiv a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #000;
+            letter-spacing: 1px;
+        }
     </style>
 </head>
 
@@ -804,7 +1000,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" min-width: 97rem; right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-3 mt-4">
@@ -885,6 +1081,7 @@
 
 
         <div class="showinmob">
+
             <div class="header-bar">
                 <div id="logo">
                     <a href="index.html">
@@ -893,19 +1090,68 @@
                 </div>
                 <div class="dropdown-container">
                     <img src="img/icons/Icons.svg" class="navbar-toggler" id="dropdownToggle" />
-                    <div id="dropdownMenu" class="dropdown-menu">
-                        <ul style="list-style: none;">
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about-us.html">About Us</a></li>
-                            <li><a href="saas-products.html">Products</a></li>
-                            <li><a href="services.html">Services</a></li>
-                            <li><a href="careers.html">Careers</a></li>
-                            <li><a href="reach-us.html">Reach Us</a></li>
-                            <li><a href="blogs.html">Blogs</a></li>
-                        </ul>
-                    </div>
+
                 </div>
             </div>
+            <div id="dropdownMenu" class="dropdown-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li class="dropdown-item">
+                        <a href="#" class="dropdown-toggle" onclick="toggleDropdown('Products-menu')">
+                            Products
+                        </a>
+                        <!--<div class="row d-flex align-items-center">
+                            <div class="col-6">
+                                <a href="saas-products.html">
+                                    Products
+                                </a>
+                            </div>
+                            <div class="col-6" onclick="toggleDropdown('Products-menu')">
+                                <label class="arrow">▼</label>
+
+                            </div>
+
+                        </div>-->
+
+                        <ul id="Products-menu" class="dropdown-submenu" style="display:none;">
+                            <li><a href="digioffice.html">digiOffice</a></li>
+                            <li><a href="digifms.html">digiFMS</a></li>
+                            <li><a href="digicms.html">digiCMS</a></li>
+                            <li><a href="digipm.html">digiPM</a></li>
+                            <li><a href="digischool.html">digiSchool</a></li>
+                            <li><a href="digihospital.html">digiHospital</a></li>
+                            <li><a href="digiclinic.html">digiClinic</a></li>
+                            <li><a href="digilmp.html">digiLMP</a></li>
+                            <li><a href="digicrm.html">digiCRM</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-item">
+                        <a href="#" class="dropdown-toggle" onclick="toggleDropdown('Services-menu')">
+                            Services
+                        </a>
+
+                        <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
+                            <li><a href="mobile-app-development-usa.html">Mobile APP Development</a></li>
+                            <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
+                            <li><a href="web-app-development-usa.html">Web APP Development</a></li>
+                            <li><a href="application-testing.html">Application Testing</a></li>
+                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <!--<li><a href="seo-services-usa.html">SEO</a></li>
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                        </ul>
+                    </li>
+
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="reach-us.html">Reach Us</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
+            </div>
+
         </div>
     </header>
 
@@ -1116,22 +1362,30 @@
         </div>
     </footer>
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const productDropdown = document.getElementById("dropdowntoggle");
-            const serviceDropdown = document.getElementById("dropdowntoggleService");
+        document.addEventListener('DOMContentLoaded', function () {
+            const dropdownToggle = document.getElementById('dropdownToggle');
+            const dropdownMenu = document.getElementById('dropdownMenu');
 
-            productDropdown.addEventListener("change", function () {
-                if (this.checked) {
-                    serviceDropdown.checked = false;
-                }
-            });
-
-            serviceDropdown.addEventListener("change", function () {
-                if (this.checked) {
-                    productDropdown.checked = false;
-                }
-            });
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener('click', function () {
+                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+                });
+                document.addEventListener('click', function (event) {
+                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
+                        dropdownMenu.style.display = 'none';
+                    }
+                });
+            }
         });
+        function toggleDropdown(menuId) {
+            var menu = document.getElementById(menuId);
+            if (menu.style.display === "none" || menu.style.display === "") {
+                menu.style.display = "block";
+            } else {
+                menu.style.display = "none";
+            }
+        }
+
     </script>
 
 </body>
