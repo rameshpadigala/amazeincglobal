@@ -1200,22 +1200,30 @@
     </footer>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const productDropdown = document.getElementById("dropdowntoggle");
-            const serviceDropdown = document.getElementById("dropdowntoggleService");
+        document.addEventListener('DOMContentLoaded', function () {
+            const dropdownToggle = document.getElementById('dropdownToggle');
+            const dropdownMenu = document.getElementById('dropdownMenu');
 
-            productDropdown.addEventListener("change", function () {
-                if (this.checked) {
-                    serviceDropdown.checked = false;
-                }
-            });
-
-            serviceDropdown.addEventListener("change", function () {
-                if (this.checked) {
-                    productDropdown.checked = false;
-                }
-            });
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener('click', function () {
+                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+                });
+                document.addEventListener('click', function (event) {
+                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
+                        dropdownMenu.style.display = 'none';
+                    }
+                });
+            }
         });
+        function toggleDropdown(menuId) {
+            var menu = document.getElementById(menuId);
+            if (menu.style.display === "none" || menu.style.display === "") {
+                menu.style.display = "block";
+            } else {
+                menu.style.display = "none";
+            }
+        }
+
     </script>
 
 </body>
