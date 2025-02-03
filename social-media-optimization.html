@@ -26,6 +26,18 @@
 
     <style>
 
+        @media only screen and (max-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
+
+        @media only screen and (min-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -603,7 +615,7 @@
 
         .mobile-card .ribbon {
             position: absolute;
-            top: -10px;
+            top: -20%;
             left: 50%;
             transform: translateX(-50%);
             background-color: #A1BF36;
@@ -785,7 +797,7 @@
 
             .mobile-popular .mobile-badge {
                 position: absolute;
-                top: -15px;
+                top: -20px;
                 left: 50%;
                 transform: translateX(-50%);
                 background: #a4c639;
@@ -1760,7 +1772,7 @@
 
 
                 <div class="mobile-container">
-                    <div class="mobile-card">
+                    <div class="mobile-card" style="margin-bottom: 10%;">
                         <h3>Basic</h3>
                         <div class="mobile-learn-more" onclick="toggleDetails('mobile-basic-details')">
                             Learn more <span class="mobile-arrow">→</span>

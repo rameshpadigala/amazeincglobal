@@ -25,7 +25,17 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
     <style>
+        @media only screen and (max-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
 
+        @media only screen and (min-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -595,14 +605,14 @@
             color: white;
             font-size: 14px;
             font-weight: bold;
-            padding: 5px 15px; /* More padding for better spacing */
+            padding: 5px 15px;
             border-radius: 20px;
             display: flex;
             align-items: center;
-            justify-content: center; /* Centers the content properly */
+            justify-content: center;
             gap: 5px;
-            white-space: nowrap; /* Prevents wrapping */
-            min-width: 180px; /* Ensures enough space */
+            white-space: nowrap;
+            min-width: 180px;
         }
 
         .ribbon .star {
@@ -622,14 +632,14 @@
             color: white;
             font-size: 14px;
             font-weight: bold;
-            padding: 5px 15px; /* More padding for better spacing */
+            padding: 5px 15px;
             border-radius: 20px;
             display: flex;
             align-items: center;
-            justify-content: center; /* Centers the content properly */
+            justify-content: center;
             gap: 5px;
-            white-space: nowrap; /* Prevents wrapping */
-            min-width: 180px; /* Ensures enough space */
+            white-space: nowrap;
+            min-width: 180px; 
         }
 
 
