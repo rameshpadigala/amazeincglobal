@@ -35,6 +35,7 @@
             background: #fff;
             color: #666666;
             font-family: "Raleway", sans-serif;
+            overflow-x: hidden;
         }
 
         .inputs {
@@ -225,11 +226,7 @@
             outline: none;
         }
 
-        .responsive-img {
-            width: 100%;
-            height: auto;
-            max-width: 100%;
-        }
+      
 
         header {
             background: #fff;
@@ -424,7 +421,13 @@
                 align-items: center;
             }
 
-
+        .footer-txt {
+            font-size: 12px;
+            text-align: center;
+            color: #476D9D;
+            text-decoration: none;
+            margin-top: 10px;
+        }
         @media (max-width: 768px) {
             .footer-bottom {
                 flex-direction: column;
@@ -454,7 +457,7 @@
 
         @media (max-width: 480px) {
             .social-icons {
-                flex-direction: column;
+                flex-direction: row;
                 align-items: center;
             }
 
@@ -513,6 +516,43 @@
                 margin-top: 20px;
             }
         }
+
+
+        .responsive-img {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+
+        .content-container {
+            position: relative;
+            text-align: center;
+            color: white;
+            padding: 100px 20px; /* Adjust padding to move content lower */
+            background: url('img/common/reach us map.png') no-repeat center center;
+            background-size: cover;
+        }
+
+            .content-container::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.5); /* Dark overlay for better readability */
+            }
+
+        .content-overlay {
+            position: relative; /* Ensures text is above the overlay */
+            z-index: 1;
+        }
+
+            .content-overlay h2,
+            .content-overlay label {
+                display: block;
+            }
+
     </style>
 </head>
 
@@ -930,12 +970,24 @@
 
             </div>
         </div>
-        <div class="container-fluid">
-            <img class="boximg" src="img/common/reach us map.png" style="width:100%" />
-            <div class="overimg">
+        <!--<div class="container-fluid">
+        <img class="boximg" src="img/common/m2-02.png" style="width:100%" />
+        <div class="overimg">
+            <label>Contact us</label>
+            <h2 class="mt-4"><b>Help Business Grow Faster than Ever</b></h2>
+            <label class="mt-4"> We have offices and teams around the world.</label>
+        </div>
+    </div>-->
+
+
+        <div class="row">
+            <div class="col-12" style="background-color: #2E3C4E; text-align: center; color: white;margin-bottom:-1px">
                 <label>Contact us</label>
                 <h2 class="mt-4"><b>Help Business Grow Faster than Ever</b></h2>
                 <label class="mt-4"> We have offices and teams around the world.</label>
+            </div>
+            <div class="col-12 p-0">
+                <img src="img/common/reachusmap.png" class="responsive-img" alt="Image" />
             </div>
         </div>
         <div class="stats-section">

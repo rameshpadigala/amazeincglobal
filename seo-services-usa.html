@@ -252,10 +252,16 @@
                 margin-right: 10px;
             }
         }
-
+        .footer-txt {
+            font-size: 12px;
+            text-align: center;
+            color: #476D9D;
+            text-decoration: none;
+            margin-top: 10px;
+        }
         @media (max-width: 480px) {
             .social-icons {
-                flex-direction: column;
+                flex-direction: row;
                 align-items: center;
             }
 
@@ -668,7 +674,7 @@
             padding: 10px;
         }
 
-        .dropdown h3 {
+        .pricecarddropdown h3 {
             font-size: 16px;
             color: #444;
             font-weight: 700;
@@ -695,18 +701,18 @@
             justify-content: space-between;
         }
 
-        .dropdown ul {
+        .pricecarddropdown ul {
             list-style: none;
             margin-top: 10px;
             display: none;
         }
 
-            .dropdown ul li {
+            .pricecarddropdown ul li {
                 font-size: 14px;
                 color: #333;
                 margin-bottom: 5px;
                 display: flex;
-                justify-content: space-between; 
+                justify-content: space-between;
             }
 
         .pricing-card .setups, .pricing-card {
@@ -746,17 +752,17 @@
 
 
 
-        .dropdown h3:after {
+        .pricecarddropdown h3:after {
             float: right;
             transform: rotate(0deg);
             transition: transform 0.3s;
         }
 
-        .dropdown.open h3:after {
+        .pricecarddropdown.open h3:after {
             transform: rotate(180deg);
         }
 
-        .dropdown.open ul {
+        .pricecarddropdown.open ul {
             display: block;
         }
 
@@ -766,11 +772,11 @@
             transition: transform 0.3s;
         }
 
-        .dropdown.open h3:after {
+        .pricecarddropdown.open h3:after {
             transform: rotate(180deg);
         }
 
-        .dropdown.open ul {
+        .pricecarddropdown.open ul {
             display: block;
         }
 
@@ -842,8 +848,8 @@
             background: rgba(0, 0, 0, 0.05);
             border-radius: 5px;
         }
-      
-        .dropdown h3, .mobiledropdown h3 {
+
+        .pricecarddropdown h3, .mobiledropdown h3 {
             background-color: #f1f1f1;
             padding: 10px;
             border-radius: 5px;
@@ -857,20 +863,20 @@
             transition: background-color 0.3s ease;
         }
 
-         
-            .dropdown h3:hover, .mobiledropdown h3:hover {
+
+            .pricecarddropdown h3:hover, .mobiledropdown h3:hover {
                 background-color: #e1e1e1;
             }
 
-           
-            .dropdown h3 img, .mobiledropdown h3 img {
+
+            .pricecarddropdown h3 img, .mobiledropdown h3 img {
                 width: 16px;
                 height: 16px;
                 transition: transform 0.3s;
             }
 
-    
-        .dropdown ul, .mobiledropdown ul {
+
+        .pricecarddropdown ul, .mobiledropdown ul {
             list-style: none;
             display: none;
             background-color: #ffffff;
@@ -879,13 +885,13 @@
         }
 
 
-            .dropdown ul li, .mobiledropdown ul li { 
+            .pricecarddropdown ul li, .mobiledropdown ul li {
                 font-size: 14px;
-                color: black !important; 
+                color: black !important;
             }
 
 
-        .dropdown.open ul, .mobiledropdown.open ul {
+        .pricecarddropdown.open ul, .mobiledropdown.open ul {
             display: block;
             text-align: start;
         }
@@ -894,6 +900,174 @@
             flex-direction: column;
             align-items: center;
         }
+        #dropdownMenu {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            width: 100%;
+            height: 100vh;
+            top: 50px;
+            left: 0;
+            max-height: 80vh;
+            overflow-y: auto;
+            overflow-x: hidden !important;
+            z-index: 1000;
+        }
+
+            #dropdownMenu ul {
+                padding: 0;
+                margin: 0;
+                list-style: none;
+            }
+
+            #dropdownMenu li {
+                padding: 10px;
+            }
+
+            #dropdownMenu a {
+                display: block;
+                color: #333;
+                text-decoration: none;
+                padding: 10px;
+            }
+
+                #dropdownMenu a:hover {
+                    background-color: #f4f4f4;
+                }
+
+        @media (max-width: 768px) {
+            #dropdownMenu {
+                display: none;
+                position: fixed;
+                width: 100%;
+                left: 0;
+                top: 50px;
+                max-height: 80vh;
+                overflow-y: auto;
+            }
+
+            .dropdown-submenu {
+                display: none;
+                width: 100%;
+            }
+
+            .active .dropdown-submenu {
+                display: block;
+            }
+
+            .dropdown-item {
+                cursor: pointer;
+            }
+        }
+
+
+
+        ul {
+            /*list-style: none;*/
+            margin: 0;
+            padding: 0;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+            .dropdown a {
+                text-decoration: none;
+                color: #000;
+                padding: 10px;
+                cursor: pointer;
+                margin-bottom: 10px;
+            }
+
+            .dropdown input[type="checkbox"] {
+                display: none;
+            }
+
+        .arrow {
+            cursor: pointer;
+        }
+
+        .clicked {
+            transform: rotate(180deg);
+        }
+
+        #arrow-toggle:checked + .arrow {
+            transform: rotate(180deg);
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: -50rem;
+            background-color: #f9f9f9;
+            min-width: 100rem;
+            min-height: 17rem;
+        }
+
+            .dropdown-content label {
+                color: grey;
+            }
+
+            .dropdown-content a {
+                font-weight: 700;
+                font-size: 20px;
+            }
+
+                .dropdown-content a:hover {
+                    font-weight: 700;
+                    font-size: 20px;
+                    color: #18d26e;
+                }
+
+        .listmenu a {
+            color: #A1BF36;
+        }
+
+        .dropdown input[type="checkbox"]:checked ~ .dropdown-content {
+            display: block;
+        }
+
+        .indiv img {
+            width: 40px;
+        }
+
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
+            }
+
+
+        header {
+            background: #fff;
+            position: fixed !important;
+            top: 0;
+            width: 100%;
+            z-index: 1000 !important;
+            display: flex;
+            justify-content: center;
+        }
+
+        .headerdiv a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #000;
+            letter-spacing: 1px;
+        }
+
+
         #dropdownMenu {
             display: none;
             position: absolute;
@@ -985,112 +1159,6 @@
         }
 
 
-
-
-
-        ul {
-            /*list-style: none;*/
-            margin: 0;
-            padding: 0;
-        }
-
-        .dropdown {
-            position: relative;
-            display: inline-block;
-        }
-
-            .dropdown a {
-                text-decoration: none;
-                color: #000;
-                padding: 10px;
-                cursor: pointer;
-                margin-bottom: 10px;
-            }
-
-            .dropdown input[type="checkbox"] {
-                display: none;
-            }
-
-        .arrow {
-            cursor: pointer;
-        }
-
-        .clicked {
-            transform: rotate(180deg);
-        }
-
-        #arrow-toggle:checked + .arrow {
-            transform: rotate(180deg);
-        }
-
-        .dropdown-content {
-            display: none;
-            position: absolute;
-            right: -50rem;
-            background-color: #fff;
-            min-width: 100rem;
-            min-height: 17rem;
-        }
-
-            .dropdown-content label {
-                color: grey;
-            }
-
-            .dropdown-content a {
-                font-weight: 700;
-                font-size: 20px;
-            }
-
-                .dropdown-content a:hover {
-                    font-weight: 700;
-                    font-size: 20px;
-                    color: #18d26e;
-                }
-
-        .listmenu a {
-            color: #A1BF36;
-        }
-
-        .dropdown input[type="checkbox"]:checked ~ .dropdown-content {
-            display: block;
-        }
-
-        .indiv img {
-            width: 40px;
-        }
-
-        .indiv label {
-            margin-left: 5px;
-            position: relative;
-            top: -10px;
-            font-size: 14px;
-        }
-
-        .indiv a {
-            font-size: 16px;
-        }
-
-            .indiv a:hover {
-                font-size: 16px;
-            }
-
-
-        header {
-            background: #fff;
-            position: fixed !important;
-            top: 0;
-            width: 100%;
-            z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
-        }
-
-        .headerdiv a {
-            text-decoration: none;
-            font-weight: 600;
-            color: #000;
-            letter-spacing: 1px;
-        }
     </style>
 </head>
 
@@ -1350,9 +1418,9 @@
                         </a>
 
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
-                            <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                            <li><a href="mobile-app-development-usa.html">Mobile APP Development</a></li>
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
-                            <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                            <li><a href="web-app-development-usa.html">Web APP Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
@@ -1428,7 +1496,7 @@
                     <div>-</div>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>OnPage<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Website Analysis</li>
@@ -1449,7 +1517,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li><span>Local Business Listings</span> <span>2</span></li>
@@ -1464,7 +1532,7 @@
                 </div>
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Web Performance Analysis <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Web Design Suggestion</li>
@@ -1475,7 +1543,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Conversion Setup</li>
@@ -1516,7 +1584,7 @@
                     <div class="Standard">5</div>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>OnPage <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Website Analysis</li>
@@ -1537,7 +1605,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li><span>Local Business Listings</span> <span>5</span></li>
@@ -1552,7 +1620,7 @@
                 </div>
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Web Performance Analysis <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Web Design Suggestion</li>
@@ -1563,7 +1631,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Conversion Setup</li>
@@ -1604,7 +1672,7 @@
                     <div>10</div>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>OnPage <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Website Analysis</li>
@@ -1625,7 +1693,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>OffPage <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li><span>Local Business Listings</span> <span>10</span></li>
@@ -1640,7 +1708,7 @@
                 </div>
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Web Performance Analysis<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Web Design Suggestion</li>
@@ -1651,7 +1719,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Setups <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Conversion Setup</li>
@@ -1962,10 +2030,10 @@
         </div>
         <script>
             // Handle dropdowns opening/closing
-            document.querySelectorAll('.dropdown h3, .mobiledropdown h3').forEach(header => {
+            document.querySelectorAll('.pricecarddropdown h3, .mobiledropdown h3').forEach(header => {
                 header.addEventListener('click', function (event) {
-                    const dropdown = event.target.closest('.dropdown, .mobiledropdown');
-                    dropdown.classList.toggle('open');
+                    const pricecarddropdown = event.target.closest('.pricecarddropdown, .mobiledropdown');
+                    pricecarddropdown.classList.toggle('open');
                 });
             });
 

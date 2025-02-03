@@ -119,7 +119,7 @@
             margin-bottom: 15px;
         }
 
-        .dropdown-container {
+        .pricecarddropdown-container {
             position: relative;
         }
 
@@ -218,13 +218,26 @@
             text-align: center;
             gap: 10px;
         }
+        .footer-txt {
+            font-size: 12px;
+            text-align: center;
+            color: #476D9D;
+            text-decoration: none;
+            margin-top: 10px;
+        }
 
             .footer-bottom .social-icons {
                 display: flex;
                 gap: 20px;
                 align-items: center;
             }
-
+        .footer-txt {
+            font-size: 12px;
+            text-align: center;
+            color: #476D9D;
+            text-decoration: none;
+            margin-top: 10px;
+        }
 
         @media (max-width: 768px) {
             .footer-bottom {
@@ -255,7 +268,7 @@
 
         @media (max-width: 480px) {
             .social-icons {
-                flex-direction: column;
+                flex-direction: row;
                 align-items: center;
             }
 
@@ -667,7 +680,7 @@
             padding: 10px;
         }
 
-        .dropdown h3 {
+        .pricecarddropdown h3 {
             font-size: 16px;
             color: #476D9D !important;
             font-weight: 700;
@@ -694,13 +707,13 @@
             justify-content: space-between;
         }
 
-        .dropdown ul {
+        .pricecarddropdown ul {
             list-style: none;
             margin-top: 10px;
             display: none;
         }
 
-            .dropdown ul li {
+            .pricecarddropdown ul li {
                 font-size: 14px;
                 color: #333;
                 margin-bottom: 5px;
@@ -745,17 +758,17 @@
 
 
 
-        .dropdown h3:after {
+        .pricecarddropdown h3:after {
             float: right;
             transform: rotate(0deg);
             transition: transform 0.3s;
         }
 
-        .dropdown.open h3:after {
+        .pricecarddropdown.open h3:after {
             transform: rotate(180deg);
         }
 
-        .dropdown.open ul {
+        .pricecarddropdown.open ul {
             display: block;
         }
 
@@ -765,11 +778,11 @@
             transition: transform 0.3s;
         }
 
-        .dropdown.open h3:after {
+        .pricecarddropdown.open h3:after {
             transform: rotate(180deg);
         }
 
-        .dropdown.open ul {
+        .pricecarddropdown.open ul {
             display: block;
         }
 
@@ -842,7 +855,7 @@
             border-radius: 5px;
         }
 
-        .dropdown h3, .mobiledropdown h3 {
+        .pricecarddropdown h3, .mobiledropdown h3 {
             background-color: #f1f1f1;
             padding: 10px;
             border-radius: 5px;
@@ -857,19 +870,19 @@
         }
 
 
-            .dropdown h3:hover, .mobiledropdown h3:hover {
+            .pricecarddropdown h3:hover, .mobiledropdown h3:hover {
                 background-color: #e1e1e1;
             }
 
 
-            .dropdown h3 img, .mobiledropdown h3 img {
+            .pricecarddropdown h3 img, .mobiledropdown h3 img {
                 width: 16px;
                 height: 16px;
                 transition: transform 0.3s;
             }
 
 
-        .dropdown ul, .mobiledropdown ul {
+        .pricecarddropdown ul, .mobiledropdown ul {
             list-style: none;
             display: none;
             background-color: #ffffff;
@@ -878,13 +891,13 @@
         }
 
 
-            .dropdown ul li, .mobiledropdown ul li {
+            .pricecarddropdown ul li, .mobiledropdown ul li {
                 font-size: 14px;
                 color: black !important;
             }
 
 
-        .dropdown.open ul, .mobiledropdown.open ul {
+        .pricecarddropdown.open ul, .mobiledropdown.open ul {
             display: block;
             text-align: start;
         }
@@ -1349,9 +1362,9 @@
                         </a>
 
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
-                            <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                            <li><a href="mobile-app-development-usa.html">Mobile APP Development</a></li>
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
-                            <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                            <li><a href="web-app-development-usa.html">Web APP Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
@@ -1423,7 +1436,7 @@
                 </div>
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Facebook Business Manager Set Up</li>
@@ -1443,7 +1456,7 @@
 
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Instagram Marketing <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Ad Account Set Up</li>
@@ -1453,7 +1466,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>YouTube Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>
@@ -1499,7 +1512,7 @@
                 </div>
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Facebook Business Manager Set Up</li>
@@ -1515,7 +1528,7 @@
                         <li>Bi-monthly Report Optimization</li>
                     </ul>
                 </div>
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Instagram Marketing <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Ad Account Set Up</li>
@@ -1526,7 +1539,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>YouTube Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>
@@ -1571,7 +1584,7 @@
                 </div>
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Facebook Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Facebook Business Manager Set Up</li>
@@ -1591,7 +1604,7 @@
 
 
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>Instagram Marketing <img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>Ad Account Set Up</li>
@@ -1602,7 +1615,7 @@
                     </ul>
                 </div>
 
-                <div class="dropdown">
+                <div class="pricecarddropdown">
                     <h3>YouTube Marketing<img src="img/seo-services/arrowdown.svg" /></h3>
                     <ul>
                         <li>
@@ -1892,7 +1905,7 @@
             <div class="col-1"></div>
         </div>
         <script>
-            // Handle dropdowns opening/closing
+
             document.querySelectorAll('.dropdown h3, .mobiledropdown h3').forEach(header => {
                 header.addEventListener('click', function (event) {
                     const dropdown = event.target.closest('.dropdown, .mobiledropdown');
@@ -1900,7 +1913,7 @@
                 });
             });
 
-            // Toggle mobile details view
+
             function toggleDetails(id) {
                 var details = document.getElementById(id);
                 details.style.display = details.style.display === "block" ? "none" : "block";
