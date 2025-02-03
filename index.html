@@ -1215,7 +1215,7 @@
                     <li><a href="about-us.html">About Us</a></li>
                     <li class="dropdown-item">
                         <a href="#" class="dropdown-toggle" onclick="toggleDropdown('Products-menu')">
-                            Products  
+                            Products
                         </a>
                         <!--<div class="row d-flex align-items-center">
                             <div class="col-6">
@@ -1246,7 +1246,7 @@
                     <li class="dropdown-item">
                         <a href="#" class="dropdown-toggle" onclick="toggleDropdown('Services-menu')">
                             Services
-                        </a> 
+                        </a>
 
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
                             <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
@@ -1270,16 +1270,16 @@
 
         </div>
     </header>
- 
+
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const dropdownToggle = document.getElementById('dropdownToggle');
             const dropdownMenu = document.getElementById('dropdownMenu');
 
             if (dropdownToggle && dropdownMenu) {
-                dropdownToggle.addEventListener('click', function () { 
+                dropdownToggle.addEventListener('click', function () {
                     dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-                }); 
+                });
                 document.addEventListener('click', function (event) {
                     if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
                         dropdownMenu.style.display = 'none';
@@ -1288,7 +1288,7 @@
             }
         });
         function toggleDropdown(menuId) {
-            var menu = document.getElementById(menuId); 
+            var menu = document.getElementById(menuId);
             if (menu.style.display === "none" || menu.style.display === "") {
                 menu.style.display = "block";
             } else {
@@ -1307,8 +1307,7 @@
                 <h1><b class="heading-font">Best Digital Marketing & Software<br /> Company in the USA</b></h1>
                 <div>
                     <p class="home-para">
-                        Exploring new technologies, we empower our clients and businesses <br />of all sizes and deliver innovative solutions.
-                        We create tech products <br />and services that are seamless to our clients' visions.
+                        Unleash growth and success with Amaze One Expert, a trusted digital marketing and software company in the USA.
                     </p>
                 </div>
                 <div class="cta-buttons">
@@ -1326,7 +1325,7 @@
                 <img src="img/index/hoempageframe.png" class="responsive-img" alt="Image" />
             </div>
         </div>
-        
+
         <div class="framebg row">
             <div class="col-12">
                 <b class="frmagebg-txt">
@@ -1537,31 +1536,31 @@
             <div class="footer-links">
                 <h3>Company</h3>
                 <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Blogs</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Services</h3>
                 <ul>
-                    <li><a href="#">Mobile App Development</a></li>
-                    <li><a href="#">Amaze Starter Kit</a></li>
-                    <li><a href="#">Web App Development</a></li>
-                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                    <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
+                    <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Products</h3>
                 <ul>
-                    <li><a href="#">digiFMS</a></li>
-                    <li><a href="#">digiCMS</a></li>
-                    <li><a href="#">digiPM</a></li>
-                    <li><a href="#">digiOffice</a></li>
-                    <li><a href="#">digiLMP</a></li>
-                    <li><a href="#">digiHospital</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digipm.html">digiPM</a></li>
+                    <li><a href="digioffice.html">digiOffice</a></li>
+                    <li><a href="digilmp.html">digiLMP</a></li>
+                    <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
         </div>
@@ -1574,12 +1573,22 @@
                 <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
             </div>
 
         </div>
     </footer>
+    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
 
+    <div id="preloader"></div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const d = new Date();
+            let year = d.getFullYear();
+            document.getElementById("year").textContent = year;
+        });
+    </script>
+    <script src="js/main.js"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
