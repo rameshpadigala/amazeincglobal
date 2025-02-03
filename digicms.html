@@ -1091,7 +1091,7 @@
                                 <div class="d-flex align-items-center mb-2">
                                     <img src="img/digiproducts_services/correct.svg" class="me-2" />
                                     <label>Project Documents</label>
-                                </div>                                
+                                </div>
                             </div>
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
@@ -1129,7 +1129,7 @@
             </div>
         </div>
 
-       <div class="thirdsecdiv py-5" style="background-color: #2E3C4E; color: #fff;">
+        <div class="thirdsecdiv py-5" style="background-color: #2E3C4E; color: #fff;">
             <div class="container">
                 <div class="row align-items-center">
                     <div class="col-lg-7 col-md-6">
@@ -1267,31 +1267,31 @@
             <div class="footer-links">
                 <h3>Company</h3>
                 <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Blogs</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Services</h3>
                 <ul>
-                    <li><a href="#">Mobile App Development</a></li>
-                    <li><a href="#">Amaze Starter Kit</a></li>
-                    <li><a href="#">Web App Development</a></li>
-                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                    <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
+                    <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Products</h3>
                 <ul>
-                    <li><a href="#">digiFMS</a></li>
-                    <li><a href="#">digiCMS</a></li>
-                    <li><a href="#">digiPM</a></li>
-                    <li><a href="#">digiOffice</a></li>
-                    <li><a href="#">digiLMP</a></li>
-                    <li><a href="#">digiHospital</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digipm.html">digiPM</a></li>
+                    <li><a href="digioffice.html">digiOffice</a></li>
+                    <li><a href="digilmp.html">digiLMP</a></li>
+                    <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
         </div>
@@ -1304,10 +1304,24 @@
                 <a href="#"><img style="width:25px" src="/img/icons/ic-linkedin.svg" /></a>
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
             </div>
 
         </div>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const d = new Date();
+            let year = d.getFullYear();
+            document.getElementById("year").textContent = year;
+        });
+    </script>
+
+    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+    <div id="preloader"></div>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
