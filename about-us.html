@@ -18,111 +18,18 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <style>
-        .cta-buttons {
-            display: flex;
-            justify-content: space-evenly;
-            flex-wrap: wrap;
-        }
-
-        .services-btn, .products-btn {
-            background: #336699;
-            color: #fff;
-            border: none;
-            border-radius: 5px;
-            font-size: 14px;
-            width: auto;
-            padding: 10px 20px;
-            margin: 5px;
-            text-align: center;
-        }
-
-        .products-btn {
-            background: #a1bf36;
-        }
-
-
-        @media (max-width: 600px) {
-            .services-btn, .products-btn {
-                font-size: 12px;
-                padding: 8px 16px;
+        @media only screen and (max-width: 400px) {
+            main {
+                overflow-x: hidden !important;
             }
         }
 
-        .home-head-section {
-            text-align: center;
-            margin-top: 105px;
-            /*padding: 100px;*/
+        @media only screen and (min-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
         }
 
-        .head-font {
-            color: grey;
-            letter-spacing: 3.5px;
-            font-size: 12px;
-            display: flex;
-            justify-content: center;
-            text-align: center;
-        }
-        .submibtn {
-            background-color: #4173ae;
-            border: 3px solid #4173ae;
-            padding: 5px;
-            border-radius: 5px;
-            color: white;
-        }
-
-        .heading-font {
-            display: flex;
-            justify-content: center;
-            text-align: center;
-            color: black;
-            font-size: 35px;
-            font-weight: 700;
-        }
-
-        .home-para {
-            color: grey;
-            display: flex;
-            justify-content: center;
-            text-align: center;
-            font-size: 18px;
-            letter-spacing: 0.5px;
-        }
-
-        #logo {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100%;
-            margin-right: 20px;
-        }
-
-        .nav-menu {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-left: 20px;
-            flex-grow: 1;
-        }
-
-        .header-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            /*height: 100px;*/
-            padding: 0 15px;
-        }
-
-        .enquire-now {
-            background: #336699;
-            color: white;
-            width: 145px;
-            height: 42px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-left: auto;
-            margin-bottom: 15px;
-        }
         header {
             background: #fff;
             position: fixed !important;
@@ -131,6 +38,15 @@
             z-index: 1000 !important;
             display: flex;
             justify-content: center;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+            overflow-x: hidden;
         }
 
         .headerdiv a {
@@ -379,6 +295,16 @@
             .showinweb {
                 display: none !important;
             }
+            .contact-us .submibtn {
+                width: 60% !important;
+            }
+            .contact-us h1 {
+                text-align: center;
+            }
+            .contact-us p {
+                text-align: center;
+            }
+
 
             .showinmob {
                 display: block !important;
@@ -389,7 +315,16 @@
             .showinweb {
                 display: none !important;
             }
+            .contact-us .submibtn {
+                width: 60% !important;
+            }
+            .contact-us h1 {
+                text-align: center;
+            }
 
+            .contact-us p {
+                text-align: center;
+            }
             .showinmob {
                 display: block !important;
             }
@@ -399,7 +334,7 @@
             .showinweb {
                 display: block !important;
             }
-
+            
             .showinmob {
                 display: none !important;
             }
@@ -586,6 +521,98 @@
                 margin-top: 20px;
             }
         }
+        #dropdownMenu {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            width: 100%;
+            height: 100vh;
+            top: 50px;
+            left: 0;
+            max-height: 80vh;
+            overflow-y: auto;
+            overflow-x: hidden !important;
+            z-index: 1000;
+        }
+
+            #dropdownMenu ul {
+                padding: 0;
+                margin: 0;
+                list-style: none;
+            }
+
+            #dropdownMenu li {
+                padding: 10px;
+            }
+
+            #dropdownMenu a {
+                display: block;
+                color: #333;
+                text-decoration: none;
+                padding: 10px;
+            }
+
+                #dropdownMenu a:hover {
+                    background-color: #f4f4f4;
+                }
+
+        @media (max-width: 768px) {
+            #dropdownMenu {
+                display: none;
+                position: fixed;
+                width: 100%;
+                left: 0;
+                top: 50px;
+                max-height: 80vh;
+                overflow-y: auto;
+            }
+
+            .dropdown-submenu {
+                display: none;
+                width: 100%;
+            }
+
+            .active .dropdown-submenu {
+                display: block;
+            }
+
+            .dropdown-item {
+                cursor: pointer;
+            }
+        }
+
+        #Products-menu, #Services-menu {
+            width: 100%;
+            padding: 0;
+            list-style: none;
+            background-color: #f8f8f8;
+        }
+
+            #Products-menu li, #Services-menu li {
+                padding: 10px;
+                text-align: left;
+            }
+
+            #Products-menu a, #Services-menu a {
+                display: block;
+                padding: 10px;
+                color: #333;
+                text-decoration: none;
+            }
+
+                #Products-menu a:hover, #Services-menu a:hover {
+                    background-color: #e0e0e0;
+                }
+
+        .dropdown-item:active,
+        .dropdown-item:focus {
+            background-color: #d3d3d3;
+            outline: none;
+        }
+
+
+       
     </style>
 </head>
 
@@ -867,32 +894,6 @@
         </div>
     </header>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const dropdownToggle = document.getElementById('dropdownToggle');
-            const dropdownMenu = document.getElementById('dropdownMenu');
-
-            if (dropdownToggle && dropdownMenu) {
-                dropdownToggle.addEventListener('click', function () {
-                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-                });
-                document.addEventListener('click', function (event) {
-                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
-                        dropdownMenu.style.display = 'none';
-                    }
-                });
-            }
-        });
-        function toggleDropdown(menuId) {
-            var menu = document.getElementById(menuId);
-            if (menu.style.display === "none" || menu.style.display === "") {
-                menu.style.display = "block";
-            } else {
-                menu.style.display = "none";
-            }
-        }
-
-    </script>
 
     <main style="margin-top:100px;">
         <div class="container-fluid">
@@ -1052,7 +1053,7 @@
                 <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
                     <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
+                <div class="col-12 col-lg-7 text-center text-lg-left contact-us" style="margin-top:30px; padding-left: 10px;">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
@@ -1160,22 +1161,30 @@
         }
     </script>
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const productDropdown = document.getElementById("dropdowntoggle");
-            const serviceDropdown = document.getElementById("dropdowntoggleService");
+        document.addEventListener('DOMContentLoaded', function () {
+            const dropdownToggle = document.getElementById('dropdownToggle');
+            const dropdownMenu = document.getElementById('dropdownMenu');
 
-            productDropdown.addEventListener("change", function () {
-                if (this.checked) {
-                    serviceDropdown.checked = false;
-                }
-            });
-
-            serviceDropdown.addEventListener("change", function () {
-                if (this.checked) {
-                    productDropdown.checked = false;
-                }
-            });
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener('click', function () {
+                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+                });
+                document.addEventListener('click', function (event) {
+                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
+                        dropdownMenu.style.display = 'none';
+                    }
+                });
+            }
         });
+        function toggleDropdown(menuId) {
+            var menu = document.getElementById(menuId);
+            if (menu.style.display === "none" || menu.style.display === "") {
+                menu.style.display = "block";
+            } else {
+                menu.style.display = "none";
+            }
+        }
+
     </script>
 </body>
 </html>
