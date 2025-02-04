@@ -592,7 +592,7 @@
                                                     <img src="img/products/ic-digiPM.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                   <h4><a href="digipm.html">digiPM</a></h4>
+                                                    <h4><a href="digipm.html">digiPM</a></h4>
                                                     <label>Property Management Software</label>
                                                 </div>
                                             </div>
@@ -971,13 +971,13 @@
             </div>
         </div>
         <!--<div class="container-fluid">
-        <img class="boximg" src="img/common/m2-02.png" style="width:100%" />
-        <div class="overimg">
-            <label>Contact us</label>
-            <h2 class="mt-4"><b>Help Business Grow Faster than Ever</b></h2>
-            <label class="mt-4"> We have offices and teams around the world.</label>
-        </div>
-    </div>-->
+            <img class="boximg" src="img/common/m2-02.png" style="width:100%" />
+            <div class="overimg">
+                <label>Contact us</label>
+                <h2 class="mt-4"><b>Help Business Grow Faster than Ever</b></h2>
+                <label class="mt-4"> We have offices and teams around the world.</label>
+            </div>
+        </div>-->
 
 
         <div class="row">
@@ -1082,7 +1082,7 @@
                 <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© 2025 Amaze One. All rights reserved.</span>
+                <span class="footer-txt">©  <span id="year"></span>   Amaze One. All rights reserved.</span>
             </div>
 
         </div>
@@ -1090,6 +1090,13 @@
     <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
 
     <div id="preloader"></div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const d = new Date();
+            let year = d.getFullYear();
+            document.getElementById("year").textContent = year;
+        });
+    </script>
 
     <script src="js/main.js"></script>
 
