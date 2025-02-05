@@ -237,12 +237,13 @@
             letter-spacing: 0.75px;
             background: none;
             border: none;
+            margin-bottom: 20%;
         }
 
         .crdimage {
             height: 50px;
             width: 50px;
-            margin: 10px auto;
+            margin: 25% 0px 0px 40%;
             display: block;
             padding: 10px;
             border-radius: 50%;
@@ -911,7 +912,7 @@
             outline: none;
         }
 
-       
+
 
         @media only screen and (max-width: 400px) {
             main {
@@ -1005,6 +1006,12 @@
             display: flex;
             flex-direction: column;
             justify-content: center;
+        }
+
+        .marquee-card {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
         }
 
         @keyframes marquee {
@@ -1232,17 +1239,17 @@
                             Products
                         </a>
                         <!--<div class="row d-flex align-items-center">
-                        <div class="col-6">
-                            <a href="saas-products.html">
-                                Products
-                            </a>
-                        </div>
-                        <div class="col-6" onclick="toggleDropdown('Products-menu')">
-                            <label class="arrow">▼</label>
+                            <div class="col-6">
+                                <a href="saas-products.html">
+                                    Products
+                                </a>
+                            </div>
+                            <div class="col-6" onclick="toggleDropdown('Products-menu')">
+                                <label class="arrow">▼</label>
 
-                        </div>
+                            </div>
 
-                    </div>-->
+                        </div>-->
 
                         <ul id="Products-menu" class="dropdown-submenu" style="display:none;">
                             <li><a href="digioffice.html">digiOffice</a></li>
@@ -1269,10 +1276,10 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-                        <li><a href="social-media-optimization.html">SMO</a></li>
-                        <li><a href="social-media-marketing.html">SMM</a></li>
-                        <li><a href="app-store-optimization.html">ASO</a></li>
-                        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -1321,20 +1328,20 @@
                 <img src="img/index/hoempageframe.png" class="responsive-img" alt="Image" />
             </div>
             <div class="col-6">
-                
+
                 <marquee behavior="scroll" direction="up" scrollamount="4">
-                    <div class="marquee-card"  onclick="window.location.href='digifms.html'">
-                        <img src="img/icons/digiFMS.svg" class="crdimage" />
+                    <div class="marquee-card" onclick="window.location.href='digifms.html'">
+                        <img src="img/icons/digiFMS.svg" />
                     </div>
-                    <div class="marquee-card"  onclick="window.location.href='digiCRM.html'">
-                        <img src="img/icons/digiCRM.svg" class="crdimage" />
+                    <div class="marquee-card" onclick="window.location.href='digiCRM.html'">
+                        <img src="img/icons/digiCRM.svg" />
                     </div>
-                    <div class="marquee-card"  onclick="window.location.href='digiOffice.html'">
-                        <img src="img/icons/digiOffice.svg" class="crdimage" />
+                    <div class="marquee-card" onclick="window.location.href='digiOffice.html'">
+                        <img src="img/icons/digiOffice.svg" />
                     </div>
-                    <div class="marquee-card"  onclick="window.location.href='digiSchool.html'">
-                        <img src="img/icons/digiSchool.svg" class="crdimage" />
-                    </div> 
+                    <div class="marquee-card" onclick="window.location.href='digiSchool.html'">
+                        <img src="img/icons/digiSchool.svg" />
+                    </div>
                 </marquee>
             </div>
         </div>
@@ -1348,7 +1355,7 @@
                 <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
             </div>
         </div>
-        <div class="webview-container"> 
+        <div class="webview-container">
             <div class="carousel-container" style=" margin-top: -6%;">
                 <img class="scroll-left" src="img/icons/prvtn.svg" style="width: 50px; z-index: 1;" onclick="moveCarousel(-1)">
 
@@ -1394,7 +1401,7 @@
                             </button>
                         </div>
                         <div class="webdigicard">
-                            <img src="img/products/ic-digiHospital.svg" class="crdimage"/>
+                            <img src="img/products/ic-digiHospital.svg" class="crdimage" />
                             <label class="cardlabel">digiHospital</label>
                             <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
 
@@ -1432,7 +1439,7 @@
                                 Learn More
                                 <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                             </button>
-                        </div> 
+                        </div>
                         <div class="webdigicard">
                             <img src="img/products/ic-digiPM.svg" class="crdimage" />
                             <label class="cardlabel">digiPM</label>
@@ -1451,21 +1458,44 @@
             </div>
         </div>
         <script>
-            let index = 0;
-            const visibleCards = 2;
-            const totalCards = document.querySelectorAll(".webdigicard").length;
-            const track = document.querySelector(".carousel-track");
+            document.addEventListener("DOMContentLoaded", function () {
+    let index = 0;
+    const visibleCards = 2;
+    const cards = document.querySelectorAll(".webdigicard");
+    const totalCards = 4;
+    const track = document.querySelector(".carousel-track");
+    const nextBtn = document.querySelector(".scroll-right");
+    const prevBtn = document.querySelector(".scroll-left");
 
-            function moveCarousel(direction) {
-                if (direction === 1 && index < totalCards - visibleCards) {
-                    index++;
-                } else if (direction === -1 && index > 0) {
-                    index--;
-                }
-                track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
-            }
+    function updateArrows() {
+        prevBtn.style.opacity = index === 0 ? "0.5" : "1";
+        prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
+        let maxIndex = totalCards - visibleCards;
+        nextBtn.style.opacity = index >= maxIndex ? "0.5" : "1";
+        nextBtn.style.pointerEvents = index >= maxIndex ? "none" : "auto";
+    }
+
+    function moveCarousel(direction) {
+        const maxIndex = totalCards - visibleCards;
+
+        if (direction === 1 && index < maxIndex) {
+            index++;
+        } else if (direction === -1 && index > 0) {
+            index--;
+        }
+
+        track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
+        updateArrows();
+    }
+    nextBtn.addEventListener("click", () => moveCarousel(1));
+    prevBtn.addEventListener("click", () => moveCarousel(-1));
+    updateArrows();
+});
+
 
         </script>
+
+
 
         <div class="mobile-view-container">
             <div class="container cardsrow">
