@@ -25,7 +25,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
     <style>
-        
+
 
         .submibtn {
             background-color: #4173ae;
@@ -35,7 +35,7 @@
             color: white;
         }
 
-        
+
 
         #logo {
             display: flex;
@@ -180,7 +180,8 @@
             margin-top: 20px;
             display: flex;
             justify-content: center;
-        } 
+        }
+
         .webdigicard {
             flex: 0 0 25%;
             padding: 20px;
@@ -198,14 +199,14 @@
             justify-content: center;
         }
 
-            .digicard label {
-                display: block;
-                font-size: 14px;
-                margin: 5px 0;
-                line-height: 1.4;
-                word-wrap: break-word;
-                color: #333;
-            }
+        .digicard label {
+            display: block;
+            font-size: 14px;
+            margin: 5px 0;
+            line-height: 1.4;
+            word-wrap: break-word;
+            color: #333;
+        }
 
         @media (max-width: 576px) {
             .digicard {
@@ -241,7 +242,7 @@
         .crdimage {
             height: 50px;
             width: 20%;
-            margin: 10px auto; 
+            margin: 10px auto;
             display: block;
         }
 
@@ -907,11 +908,7 @@
             outline: none;
         }
 
-        .responsive-img {
-            width: 100%;
-            height: auto;
-            max-width: 100%;
-        }
+       
 
         @media only screen and (max-width: 400px) {
             main {
@@ -929,7 +926,7 @@
             width: 80%;
             margin: auto;
             overflow: hidden;
-            position: relative; 
+            position: relative;
             padding: 10px;
         }
 
@@ -938,6 +935,7 @@
             transition: transform 0.5s ease-in-out;
             gap: 10px;
         }
+
         .carousel-container {
             display: flex;
             align-items: center;
@@ -958,10 +956,10 @@
             transition: transform 0.5s ease-in-out;
         }
 
-         
 
-        .scroll-left, .scroll-right { 
-            cursor: pointer;    
+
+        .scroll-left, .scroll-right {
+            cursor: pointer;
             position: absolute;
             top: 50%;
             transform: translateY(-50%);
@@ -976,7 +974,44 @@
             right: 0;
         }
 
+        .responsive-img {
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            object-fit: cover;
+        }
 
+        .marquee-container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+
+        marquee {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
     </style>
 </head>
 
@@ -999,7 +1034,7 @@
                         <div class="dropdown-content mt-3">
                             <div class="row">
                                 <div class="col-lg-1"></div>
-                                <div class="col-lg-8 mt-4">
+                                <div class="col-lg-11 mt-4">
                                     <div class="row indiv">
                                         <div class="col-lg-4">
                                             <div class="row">
@@ -1016,7 +1051,7 @@
                                                     <img src="img/products/ic-digiPM.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                   <h4><a href="digipm.html">digiPM</a></h4>
+                                                    <h4><a href="digipm.html">digiPM</a></h4>
                                                     <label>Property Management Software</label>
                                                 </div>
                                             </div>
@@ -1090,12 +1125,6 @@
                                         </div>
                                     </div>
                                 </div>
-                                <div class="col-lg-3 mt-4">
-                                    <img src="img/services/services header img.png" />
-                                    <h6>Be Part of the Team!</h6>
-                                    <label>Experience great culture and benefits.</label>
-                                    <h6><a style="color:cornflowerblue" href="careers.html">Apply Now!</a>   </h6>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -1106,7 +1135,7 @@
                         <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
-                                <div class="col-lg-3 mt-4">
+                                <div class="col-lg-4 mt-4">
                                     <div class="row">
                                         <div class="col-lg-1">
                                             <img src="img/services/mob app dev.svg" />
@@ -1126,7 +1155,7 @@
                                         </div>
                                     </div>
                                 </div>
-                                <div class="col-lg-3 mt-4">
+                                <div class="col-lg-4 mt-4">
                                     <div class="row">
                                         <div class="col-lg-1">
                                             <img src="img/services/amaze kit.svg" />
@@ -1146,7 +1175,7 @@
                                         </div>
                                     </div>
                                 </div>
-                                <div class="col-lg-2 mt-4">
+                                <div class="col-lg-3 mt-4">
                                     <div class="row">
                                         <div class="col-lg-2">
                                             <img src="img/services/digital marketing.svg" />
@@ -1162,12 +1191,6 @@
                                             </ul>
                                         </div>
                                     </div>
-                                </div>
-                                <div class="col-lg-3 mt-4">
-                                    <img src="img/services/services header img.png" />
-                                    <h6>Be Part of the Team!</h6>
-                                    <label>Experience great culture and benefits.</label>
-                                    <h6><a style="color:cornflowerblue" href="careers.html">Apply Now!</a>   </h6>
                                 </div>
                             </div>
                         </div>
@@ -1205,17 +1228,17 @@
                             Products
                         </a>
                         <!--<div class="row d-flex align-items-center">
-                            <div class="col-6">
-                                <a href="saas-products.html">
-                                    Products
-                                </a>
-                            </div>
-                            <div class="col-6" onclick="toggleDropdown('Products-menu')">
-                                <label class="arrow">▼</label>
+                        <div class="col-6">
+                            <a href="saas-products.html">
+                                Products
+                            </a>
+                        </div>
+                        <div class="col-6" onclick="toggleDropdown('Products-menu')">
+                            <label class="arrow">▼</label>
 
-                            </div>
+                        </div>
 
-                        </div>-->
+                    </div>-->
 
                         <ul id="Products-menu" class="dropdown-submenu" style="display:none;">
                             <li><a href="digioffice.html">digiOffice</a></li>
@@ -1242,10 +1265,10 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-                            <li><a href="social-media-optimization.html">SMO</a></li>
-                            <li><a href="social-media-marketing.html">SMM</a></li>
-                            <li><a href="app-store-optimization.html">ASO</a></li>
-                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                        <li><a href="social-media-optimization.html">SMO</a></li>
+                        <li><a href="social-media-marketing.html">SMM</a></li>
+                        <li><a href="app-store-optimization.html">ASO</a></li>
+                        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -1294,7 +1317,21 @@
                 <img src="img/index/hoempageframe.png" class="responsive-img" alt="Image" />
             </div>
             <div class="col-6">
-
+                
+                <marquee behavior="scroll" direction="up" scrollamount="4">
+                    <div class="marquee-card"  onclick="window.location.href='digifms.html'">
+                        <img src="img/icons/digiFMS.svg" class="crdimage" />
+                    </div>
+                    <div class="marquee-card"  onclick="window.location.href='digiCRM.html'">
+                        <img src="img/icons/digiCRM.svg" class="crdimage" />
+                    </div>
+                    <div class="marquee-card"  onclick="window.location.href='digiOffice.html'">
+                        <img src="img/icons/digiOffice.svg" class="crdimage" />
+                    </div>
+                    <div class="marquee-card"  onclick="window.location.href='digiSchool.html'">
+                        <img src="img/icons/digiSchool.svg" class="crdimage" />
+                    </div> 
+                </marquee>
             </div>
         </div>
 
