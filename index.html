@@ -180,9 +180,11 @@
             margin-top: 20px;
             display: flex;
             justify-content: center;
-        }
-
-        .digicard {
+        } 
+        .webdigicard {
+            flex: 0 0 25%;
+            padding: 20px;
+            margin: 0 10px;
             max-width: 260px;
             height: 290px;
             text-align: center;
@@ -239,12 +241,13 @@
         .crdimage {
             height: 50px;
             width: 20%;
-            margin-left: 95px;
-            margin-top: 10px;
+            margin: 10px auto; 
+            display: block;
         }
 
+
         .cardlabel {
-            color: var(--amaze-one-brand-colors-primary-1, #476D9D);
+            color: #476D9D;
             text-align: center;
             font-size: 20px;
             font-style: normal;
@@ -921,6 +924,59 @@
                 overflow-x: hidden !important;
             }
         }
+
+        .carousel-container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            position: relative; 
+            padding: 10px;
+        }
+
+        .carousel-wrapper {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            gap: 10px;
+        }
+        .carousel-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            max-width: 80%;
+            margin: auto;
+        }
+
+        .carousel {
+            overflow: hidden;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+         
+
+        .scroll-left, .scroll-right { 
+            cursor: pointer;    
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 100;
+        }
+
+        .scroll-left {
+            left: 0;
+        }
+
+        .scroll-right {
+            right: 0;
+        }
+
+
     </style>
 </head>
 
@@ -1230,7 +1286,7 @@
     </script>
 
     <main style="margin-top:50px">
-       
+
 
 
         <div class="row">
@@ -1251,65 +1307,105 @@
                 <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
             </div>
         </div>
-        <div class="webview-container">
-            <div class="container cardsrow">
-                <div class="row" style="gap: 20px; margin: -100px; ">
-                    <img class="scroll-left" src="img/icons/prvtn.svg" style="width: 50px; z-index: 1;">
-                    <div class="digicard">
-                        <img src="img/icons/digiFMS.svg" class="crdimage" />
-                        <label class="cardlabel">digiFMS</label>
-                        <label>A software solution for Property Management Companies to manage residential and commercial properties.</label>
-                        <a href="digifms.html">
+        <div class="webview-container"> 
+            <div class="carousel-container" style=" margin-top: -6%;">
+                <img class="scroll-left" src="img/icons/prvtn.svg" style="width: 50px; z-index: 1;" onclick="moveCarousel(-1)">
+
+                <div class="carousel">
+                    <div class="carousel-track">
+                        <div class="webdigicard">
+                            <img src="img/icons/digiFMS.svg" class="crdimage" />
+                            <label class="cardlabel">digiFMS</label>
+                            <label>A software solution for Property Management Companies to manage residential and commercial properties.</label>
+                            <button class="digicardbutton" onclick="window.location.href='digifms.html'">
+                                Learn More
+                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                            </button>
+                        </div>
+                        <div class="webdigicard">
+                            <img src="img/icons/digiOffice.svg" class="crdimage" />
+                            <label class="cardlabel">digiOffice</label>
+                            <label>Be it working from home or working at the office, digiOffice helps employers to track productivity of their employees.</label>
+
+                            <button class="digicardbutton" onclick="window.location.href='digioffice.html'">
+                                Learn More
+                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                            </button>
+                        </div>
+                        <div class="webdigicard">
+                            <img src="img/icons/digiSchool.svg" class="crdimage" />
+                            <label class="cardlabel">digiSchool</label>
+                            <label>digiSchool is a school ERP platform helping school management to manage Multiple branches of the school.</label>
+
                             <button class="digicardbutton">
                                 Learn More
                                 <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                             </button>
-                        </a>
+                        </div>
+                        <div class="webdigicard">
+                            <img src="img/icons/digiCRM.svg" class="crdimage" />
+                            <label class="cardlabel">digiCRM</label>
+                            <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
 
-                    </div>
-                    <div class="digicard">
-                        <img src="img/icons/digiOffice.svg" class="crdimage" />
-                        <label class="cardlabel">digiOffice</label>
-
-                        <label>Be it working from home or working at the office, digiOffice helps employers to track productivity of their employees.</label>
-
-                        <a href="digioffice.html">
-                            <button class="digicardbutton">
+                            <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
                                 Learn More
                                 <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                             </button>
-                        </a>
-                    </div>
-                    <div class="digicard">
-                        <img src="img/icons/digiSchool.svg" class="crdimage" />
-                        <label class="cardlabel">digiSchool</label>
+                        </div>
+                        <div class="webdigicard">
+                            <img src="img/icons/digiCRM.svg" class="crdimage" />
+                            <label class="cardlabel">digiHospital</label>
+                            <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
 
-                        <label>digiSchool is a school ERP platform helping school management to manage Multiple branches of the school.</label>
-                        <a href="digischool.html">
-                            <button class="digicardbutton">
+                            <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
                                 Learn More
                                 <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                             </button>
-                        </a>
+                        </div>
+                        <div class="webdigicard">
+                            <img src="img/icons/digiCRM.svg" class="crdimage" />
+                            <label class="cardlabel">digiLMS</label>
+                            <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
 
-                    </div>
-                    <div class="digicard">
-                        <img src="img/icons/digiCRM.svg" class="crdimage" />
-                        <label class="cardlabel">digiCRM</label>
-
-                        <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
-                        <a href="digicrm.html">
-                            <button class="digicardbutton">
+                            <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
                                 Learn More
                                 <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                             </button>
-                        </a>
+                        </div>
+                        <div class="webdigicard">
+                            <img src="img/icons/digiCRM.svg" class="crdimage" />
+                            <label class="cardlabel">digiClinic</label>
+                            <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
+
+                            <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
+                                Learn More
+                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                            </button>
+                        </div>
 
                     </div>
-                    <img class="scroll-right" src="img/icons/nextbtn.svg" style="width: 50px; z-index: 1;">
                 </div>
+                <img class="scroll-right" src="img/icons/nextbtn.svg" style="width: 50px; z-index: 1;" onclick="moveCarousel(1)">
+
             </div>
         </div>
+        <script>
+            let index = 0;
+            const visibleCards = 2;
+            const totalCards = document.querySelectorAll(".webdigicard").length;
+            const track = document.querySelector(".carousel-track");
+
+            function moveCarousel(direction) {
+                if (direction === 1 && index < totalCards - visibleCards) {
+                    index++;
+                } else if (direction === -1 && index > 0) {
+                    index--;
+                }
+                track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
+            }
+
+        </script>
+
         <div class="mobile-view-container">
             <div class="container cardsrow">
                 <div class="cards-wrapper">
@@ -1317,45 +1413,44 @@
                         <img src="img/icons/digiFMS.svg" class="crdimage" />
                         <label class="cardlabel">digiFMS</label>
                         <label>A software solution for Property Management Companies to manage residential and commercial properties.</label>
-                        <a href="digifms.html">
-                            <button class="digicardbutton">
-                                Learn More
-                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                            </button>
-                        </a>
+                        <button class="digicardbutton" onclick="window.location.href='digifms.html'">
+                            Learn More
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                        </button>
+
                     </div>
                     <div class="digicard">
                         <img src="img/icons/digiOffice.svg" class="crdimage" />
                         <label class="cardlabel">digiOffice</label>
                         <label>Be it working from home or working at the office, digiOffice helps employers to track productivity of their employees.</label>
-                        <a href="digioffice.html">
-                            <button class="digicardbutton">
-                                Learn More
-                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                            </button>
-                        </a>
+
+                        <button class="digicardbutton" onclick="window.location.href='digioffice.html'">
+                            Learn More
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                        </button>
+
                     </div>
                     <div class="digicard">
                         <img src="img/icons/digiSchool.svg" class="crdimage" />
                         <label class="cardlabel">digiSchool</label>
                         <label>digiSchool is a school ERP platform helping school management to manage Multiple branches of the school.</label>
-                        <a href="digischool.html">
-                            <button class="digicardbutton">
-                                Learn More
-                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                            </button>
-                        </a>
+
+                        <button class="digicardbutton">
+                            Learn More
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                        </button>
+
                     </div>
                     <div class="digicard">
                         <img src="img/icons/digiCRM.svg" class="crdimage" />
                         <label class="cardlabel">digiCRM</label>
                         <label>Cloud-based solution allowing a company and its branches to manage leads, accounts, deals, appointments, tasks, etc.</label>
-                        <a href="digicrm.html">
-                            <button class="digicardbutton">
-                                Learn More
-                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                            </button>
-                        </a>
+
+                        <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
+                            Learn More
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                        </button>
+
                     </div>
                 </div>
                 <div class="nav-buttons">
@@ -1364,7 +1459,7 @@
                 </div>
             </div>
         </div>
-        <div class="main-wrapper" style=" margin-top: 10%">
+        <div class="main-wrapper">
             <div class="text-section">
                 <label style="color: #6a7682; font-size: 12px; ">Elevate Your Business</label>
                 <h2 style="font-size: 34px;"><b>Unleashing Innovation and <br /> Efficiency</b></h2>
@@ -1398,7 +1493,7 @@
                         <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                     </button>
                 </a>
-              
+
             </div>
             <div class="image-section">
                 <img src="img/index/frame2.png" alt="Business services">
