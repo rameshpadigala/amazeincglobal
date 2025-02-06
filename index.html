@@ -372,11 +372,17 @@
             display: block;
         }
 
+        
+
 
         @media (max-width: 768px) {
             .webview-container {
                 display: none;
             }
+            .onlyweb {
+                display: none;
+            }
+
         }
 
         body {
@@ -979,16 +985,18 @@
             right: 0;
         }
 
-        
+
         .grid-card {
-          /*  width: 100%;
+            /*  width: 100%;
             max-width: 100%;*/
-            height: auto;
+            height: 100%;
             overflow: hidden;
             border-radius: 20px;
             background-color: white;
             padding: 10px;
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 10px;
+            margin-left: -1%;
         }
         .responsive-img {
             width: 100%;
@@ -1372,18 +1380,18 @@
 
     <main style="margin-top:70px">
 
-        <div class="row showinweb">
+        <div class="row onlyweb">
             <div class="col-9">
                 <img src="img/index/homepageframe.png" class="responsive-img" />
             </div>
-            <div class="col-3 grid-card" style=" display: flex; justify-content: flex-end;">
+            <div class="col-3 grid-card">
                  
-                    <div class="row" style="margin:3%">
+                    <div class="row" style=" padding: 8%;">
                         <div class="col-12 info-card">
                             <img src="img/index/Maskgroup.png" alt="icon">
                             <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
                         </div> 
-                        <div class="col-6">
+                        <div class="col-6 mt-4">
                             <marquee direction="up" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
                                 <div class="infoone-card" onclick="window.location.href='mobile-app-development.html'">
                                     <img src="img/index/Maskgroup.png" alt="icon">
@@ -1395,7 +1403,7 @@
                                 </div>
                             </marquee>
                         </div>
-                        <div class="col-6">
+                        <div class="col-6 mt-4">
                             <marquee direction="down" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
                                 <div class="infoone-card" onclick="window.location.href='digipm.html'">
                                     <img src="img/index/Maskgroup.png" alt="icon">
