@@ -1028,7 +1028,10 @@
             border-radius: 17px;
             text-align: center;
             margin-top: 10px;
+            height: auto;
+            min-height: 120px;
         }
+
 
             .infoone-card img {
                 width: 60px;
@@ -1073,6 +1076,8 @@
             align-items: center;
             gap: 15px;
             margin-bottom: 20px;
+            height: auto;
+            min-height: 120px;
         }
 
         .card-item {
@@ -1385,22 +1390,28 @@
                         <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
                     </div>
                     <div class="grid-container">
-                        <div class="infoone-card"  onclick="window.location.href='mobile-app-development.html'">
-                            <img src="img/index/Maskgroup.png" alt="icon">
-                            <p>Building Innovative Mobile Apps</p>
-                        </div>
-                        <div class="infoone-card"  onclick="window.location.href='digischool.html'">
-                            <img src="img/index/Maskgroup.png" alt="icon">
-                            <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
-                        </div>
-                        <div class="infoone-card"  onclick="window.location.href='digipm.html'">
-                            <img src="img/index/Maskgroup.png" alt="icon">
-                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
-                        </div>
-                        <div class="infoone-card highlight"  onclick="window.location.href='digipm.html'">
-                            <img src="img/index/Maskgroup.png" alt="icon">
-                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
-                        </div>
+                        <marquee direction="up" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                            <div class="infoone-card" onclick="window.location.href='mobile-app-development.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p>Building Innovative Mobile Apps</p>
+                            </div>
+                            <div class="infoone-card" onclick="window.location.href='digischool.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
+                            </div>
+                        </marquee>
+
+                        <marquee direction="down" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                            <div class="infoone-card" onclick="window.location.href='digipm.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                            </div>
+                            <div class="infoone-card highlight" onclick="window.location.href='digipm.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                            </div>
+                        </marquee>
+
                     </div>
                 </div>
             </div>
@@ -1414,22 +1425,27 @@
                     <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
                 </div>
                 <div class="card-grid-container">
-                    <div class="card-item" onclick="window.location.href='mobile-app-development.html'">
-                        <img src="img/index/Maskgroup.png" alt="icon">
-                        <p>Building Innovative Mobile Apps</p>
-                    </div>
-                    <div class="card-item" onclick="window.location.href='digischool.html'">
-                        <img src="img/index/Maskgroup.png" alt="icon">
-                        <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
-                    </div>
-                    <div class="card-item" onclick="window.location.href='digipm.html'">
-                        <img src="img/index/Maskgroup.png" alt="icon">
-                        <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
-                    </div>
-                    <div class="card-item highlight-item" onclick="window.location.href='digipm.html'">
-                        <img src="img/index/Maskgroup.png" alt="icon">
-                        <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
-                    </div>
+                    <marquee direction="up" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                        <div class="card-item" onclick="window.location.href='mobile-app-development.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p>Building Innovative Mobile Apps</p>
+                        </div>
+                        <div class="card-item" onclick="window.location.href='digischool.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
+                        </div>
+                    </marquee>
+
+                    <marquee direction="down" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                        <div class="card-item" onclick="window.location.href='digipm.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                        </div>
+                        <div class="card-item highlight-item" onclick="window.location.href='digipm.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                        </div>
+                    </marquee>
                 </div>
             </div>
         </div>
