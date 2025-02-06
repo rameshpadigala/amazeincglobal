@@ -985,44 +985,131 @@
             max-width: 100%;
             object-fit: cover;
         }
-
-        .marquee-container {
+        .img-container {
+            position: relative;
             width: 100%;
             display: flex;
-            flex-direction: column;
             justify-content: center;
-            height: 100%;
         }
 
-        .marquee {
-            width: 100%;
+
+        .overlay-wrapper {
+            position: absolute;
+            top: 50%;
+            right: 3%;
+            transform: translateY(-50%);
+            width: 90%;
+            max-width: 320px;
+            height: auto; /* Removed fixed height */
             overflow: hidden;
-            white-space: nowrap;
-            box-sizing: border-box;
+            border-radius: 20px;
+            background-color: white;
+            padding: 10px;
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+        } 
+       
+        .info-card {
+            background-color: #A1BF36;
+            border-radius: 15px;
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 15px;
         }
 
-        marquee {
-            height: 100%;
+        .infoone-card {
+            background-color: #4173AE;
+            padding: 12%;
             display: flex;
+            align-items: center;
             flex-direction: column;
-            justify-content: center;
+            border-radius: 17px;
+            text-align: center;
+            margin-top: 10px;
+            height: auto;
+            /*min-height: 120px;*/
         }
 
-        .marquee-card {
+
+            .infoone-card img {
+                width: 60px;
+                height: auto;
+            }
+
+            .infoone-card p {
+              color:white;
+            }
+
+            .info-card p {
+                color: white;
+            }
+
+       
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+        } 
+        .highlight {
+            background-color: #A1BF36;
+        }
+  
+
+        .image-container {
+            width: 100%;
             display: flex;
             justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .main-info-card {
+            background-color: #A1BF36;
+            border-radius: 15px;
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            height: auto;
+            /*min-height: 120px;*/
+        }
+
+        .card-item {
+            background-color: #4173AE;
+            padding: 12%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            border-radius: 17px;
+            text-align: center;
             margin-top: 10px;
         }
 
-        @keyframes marquee {
-            from {
-                transform: translateX(100%);
+            .card-item img {
+                width: 60px;
+                height: auto;
             }
 
-            to {
-                transform: translateX(-100%);
-            }
+        .card-grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+            width: 100%;
         }
+
+        .highlight-item {
+            background-color: #A1BF36;
+        }
+
+        
+
+
     </style>
 </head>
 
@@ -1234,13 +1321,13 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about-us.html">About Us</a></li>
-                    <li class="dropdown-item"> 
+                    <li class="dropdown-item">
                         <div class="row d-flex align-items-center justify-content-between">
-                            <div class="col-5" onclick="window.location.href='saas-products.html'" style="margin: 3%;"> 
-                                    Products 
+                            <div class="col-5" onclick="window.location.href='saas-products.html'" style="margin: 3%;">
+                                Products
                             </div>
                             <div class="col-5" style="margin-top: 3%;">
-                                <label class="arrow" onclick="toggleDropdown('Products-menu')">▼</label> 
+                                <label class="arrow" onclick="toggleDropdown('Products-menu')">▼</label>
                             </div>
 
                         </div>
@@ -1260,14 +1347,14 @@
 
                     <li class="dropdown-item">
                         <div class="row d-flex align-items-center justify-content-between">
-                            <div class="col-5" onclick="window.location.href='services.html'"  style="margin: 3%;">
+                            <div class="col-5" onclick="window.location.href='services.html'" style="margin: 3%;">
                                 Services
                             </div>
                             <div class="col-5" style="margin-top: 3%;">
                                 <label class="arrow" onclick="toggleDropdown('Services-menu')">▼</label>
                             </div>
 
-                        </div> 
+                        </div>
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
                             <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
@@ -1275,10 +1362,10 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-        <li><a href="social-media-optimization.html">SMO</a></li>
-        <li><a href="social-media-marketing.html">SMM</a></li>
-        <li><a href="app-store-optimization.html">ASO</a></li>
-        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -1291,63 +1378,82 @@
         </div>
     </header>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const dropdownToggle = document.getElementById('dropdownToggle');
-            const dropdownMenu = document.getElementById('dropdownMenu');
-
-            if (dropdownToggle && dropdownMenu) {
-                dropdownToggle.addEventListener('click', function () {
-                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-                });
-                document.addEventListener('click', function (event) {
-                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
-                        dropdownMenu.style.display = 'none';
-                    }
-                });
-            }
-        });
-        function toggleDropdown(menuId) {
-            var menu = document.getElementById(menuId);
-            if (menu.style.display === "none" || menu.style.display === "") {
-                menu.style.display = "block";
-            } else {
-                menu.style.display = "none";
-            }
-        }
-
-    </script>
-
-    <main style="margin-top:50px">
 
 
-
-        <div class="row">
-            <div class="col-6">
-                <img src="img/index/hoempageframe.png" class="responsive-img" alt="Image" />
-            </div>
-            <div class="col-6">
-
-                <marquee behavior="scroll" direction="up" scrollamount="4">
-                    <div class="marquee-card" onclick="window.location.href='digifms.html'">
-                        <img src="img/icons/digiFMS.svg" />
+    <main style="margin-top:70px"> 
+        <div class="row showinweb">
+            <div class="col-12 img-container">
+                <img src="img/index/hoempageframe.png" class="responsive-img" alt="Image">
+                <div class="overlay-wrapper">
+                    <div class="info-card" onclick="window.location.href='digiclinic.html'">
+                        <img src="img/index/Maskgroup.png" alt="icon">
+                        <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
                     </div>
-                    <div class="marquee-card" onclick="window.location.href='digiCRM.html'">
-                        <img src="img/icons/digiCRM.svg" />
+                    <div class="grid-container">
+                        <marquee direction="up" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                            <div class="infoone-card" onclick="window.location.href='mobile-app-development.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p>Building Innovative Mobile Apps</p>
+                            </div>
+                            <div class="infoone-card" onclick="window.location.href='digischool.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
+                            </div>
+                        </marquee>
+
+                        <marquee direction="down" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                            <div class="infoone-card" onclick="window.location.href='digipm.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                            </div>
+                            <div class="infoone-card highlight" onclick="window.location.href='digipm.html'">
+                                <img src="img/index/Maskgroup.png" alt="icon">
+                                <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                            </div>
+                        </marquee>
+
                     </div>
-                    <div class="marquee-card" onclick="window.location.href='digiOffice.html'">
-                        <img src="img/icons/digiOffice.svg" />
-                    </div>
-                    <div class="marquee-card" onclick="window.location.href='digiSchool.html'">
-                        <img src="img/icons/digiSchool.svg" />
-                    </div>
-                </marquee>
+                </div>
             </div>
         </div>
 
+
+        <div class="row showinmob" style="margin: 10px;">
+            <div class="col-12 image-container">
+                <div class="main-info-card" onclick="window.location.href='digiclinic.html'">
+                    <img src="img/index/Maskgroup.png" alt="icon">
+                    <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
+                </div>
+                <div class="card-grid-container">
+                    <marquee direction="up" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                        <div class="card-item" onclick="window.location.href='mobile-app-development.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p>Building Innovative Mobile Apps</p>
+                        </div>
+                        <div class="card-item" onclick="window.location.href='digischool.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
+                        </div>
+                    </marquee>
+
+                    <marquee direction="down" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                        <div class="card-item" onclick="window.location.href='digipm.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                        </div>
+                        <div class="card-item highlight-item" onclick="window.location.href='digipm.html'">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                        </div>
+                    </marquee>
+                </div>
+            </div>
+        </div>
+
+
         <div class="framebg row">
             <div class="col-12">
-                <b class="frmagebg-txt"> 
+                <b class="frmagebg-txt">
                     We are the bridge to success, our products seamlessly connect business and technology.
 
                 </b>
@@ -1458,38 +1564,38 @@
         </div>
         <script>
             document.addEventListener("DOMContentLoaded", function () {
-    let index = 0;
-    const visibleCards = 2;
-    const cards = document.querySelectorAll(".webdigicard");
-    const totalCards = 4;
-    const track = document.querySelector(".carousel-track");
-    const nextBtn = document.querySelector(".scroll-right");
-    const prevBtn = document.querySelector(".scroll-left");
+                let index = 0;
+                const visibleCards = 2;
+                const cards = document.querySelectorAll(".webdigicard");
+                const totalCards = 4;
+                const track = document.querySelector(".carousel-track");
+                const nextBtn = document.querySelector(".scroll-right");
+                const prevBtn = document.querySelector(".scroll-left");
 
-    function updateArrows() {
-        prevBtn.style.opacity = index === 0 ? "0.5" : "1";
-        prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
-        let maxIndex = totalCards - visibleCards;
-        nextBtn.style.opacity = index >= maxIndex ? "0.5" : "1";
-        nextBtn.style.pointerEvents = index >= maxIndex ? "none" : "auto";
-    }
+                function updateArrows() {
+                    prevBtn.style.opacity = index === 0 ? "0.5" : "1";
+                    prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
+                    let maxIndex = totalCards - visibleCards;
+                    nextBtn.style.opacity = index >= maxIndex ? "0.5" : "1";
+                    nextBtn.style.pointerEvents = index >= maxIndex ? "none" : "auto";
+                }
 
-    function moveCarousel(direction) {
-        const maxIndex = totalCards - visibleCards;
+                function moveCarousel(direction) {
+                    const maxIndex = totalCards - visibleCards;
 
-        if (direction === 1 && index < maxIndex) {
-            index++;
-        } else if (direction === -1 && index > 0) {
-            index--;
-        }
+                    if (direction === 1 && index < maxIndex) {
+                        index++;
+                    } else if (direction === -1 && index > 0) {
+                        index--;
+                    }
 
-        track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
-        updateArrows();
-    }
-    nextBtn.addEventListener("click", () => moveCarousel(1));
-    prevBtn.addEventListener("click", () => moveCarousel(-1));
-    updateArrows();
-});
+                    track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
+                    updateArrows();
+                }
+                nextBtn.addEventListener("click", () => moveCarousel(1));
+                prevBtn.addEventListener("click", () => moveCarousel(-1));
+                updateArrows();
+            });
 
 
         </script>
@@ -1622,11 +1728,11 @@
                             <p>Ensure flawless performance and exceptional quality with our application testing services. Your application's features work as intended.</p>
                         </div>
                     </div>
-                </div> 
-                    <button class="learn-more" onclick="window.location.href='services.html'">
-                        Learn More
-                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                    </button> 
+                </div>
+                <button class="learn-more" onclick="window.location.href='services.html'">
+                    Learn More
+                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                </button>
             </div>
             <div class="image-section">
                 <img src="img/index/frame2.png" alt="Business services">
@@ -1781,7 +1887,32 @@
         });
     </script>
     <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const dropdownToggle = document.getElementById('dropdownToggle');
+            const dropdownMenu = document.getElementById('dropdownMenu');
 
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener('click', function () {
+                    dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+                });
+                document.addEventListener('click', function (event) {
+                    if (!dropdownMenu.contains(event.target) && !dropdownToggle.contains(event.target)) {
+                        dropdownMenu.style.display = 'none';
+                    }
+                });
+            }
+        });
+        function toggleDropdown(menuId) {
+            var menu = document.getElementById(menuId);
+            if (menu.style.display === "none" || menu.style.display === "") {
+                menu.style.display = "block";
+            } else {
+                menu.style.display = "none";
+            }
+        }
+
+    </script>
     <script>
         document.addEventListener("DOMContentLoaded", () => {
             let index = 0;
