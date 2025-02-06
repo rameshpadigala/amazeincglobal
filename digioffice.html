@@ -27,7 +27,6 @@
             .showinmob {
                 display: block !important;
             }
-
             .subbox {
                 display: flex;
                 flex-direction: column;
@@ -54,6 +53,9 @@
 
             li {
                 text-align: start;
+            }
+            .checkbtn {
+                float: none !important;
             }
         }
 
@@ -337,7 +339,15 @@
             border-radius: 5px;
             color: white;
         }
-
+        .checkbtn {
+            color: #fff;
+            margin-bottom: 10px;
+            float: inline-end;
+            background: #A1BF36;
+            border: none;
+            padding: 5px;
+            border-radius: 5px;
+        }
         .marquee {
             width: 100%;
             overflow: hidden;
@@ -930,7 +940,7 @@
                             changing the recruitment process.
                         </b>
                     </label>
-                    <button class="submibtn mt-3" type="button" style="float: inline-end; background: #A1BF36; color: white;">Know more</button>
+                    <button class="checkbtn mt-3" type="button">Know more</button>
                 </div>
                 <div class="col-lg-1"></div>
             </div>
@@ -1551,7 +1561,7 @@
                         Book a personalized demo to see how Amaze One provides the visibility <br />
                         you need to set the right goals - and the tools you need.
                     </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
+                    <button class="submibtn mt-3" style="" onclick="window.location.href='reach-us.html'">
                         <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
                     </button>
                 </div>
