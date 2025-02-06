@@ -992,7 +992,7 @@
             justify-content: center;
         }
 
-        
+
         .overlay-wrapper {
             position: absolute;
             top: 50%;
@@ -1005,6 +1005,7 @@
             border-radius: 20px;
             background-color: white;
             padding: 10px;
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
         } 
        
         .info-card {
@@ -1034,6 +1035,14 @@
                 height: auto;
             }
 
+            .infoone-card p {
+              color:white;
+            }
+
+            .info-card p {
+                color: white;
+            }
+
        
         .grid-container {
             display: grid;
@@ -1043,24 +1052,7 @@
         .highlight {
             background-color: #A1BF36;
         }
- 
-      
-
-        .infoone-card {
-            background-color: #4173AE;
-            padding: 12%;
-            display: flex;
-            align-items: center;
-            flex-direction: column;
-            border-radius: 17px;
-            text-align: center;
-            margin-top: 10px;
-        }
-
-            .infoone-card img {
-                width: 60px;
-                height: auto;
-            }
+  
 
         .image-container {
             width: 100%;
@@ -1388,26 +1380,26 @@
             <div class="col-12 img-container">
                 <img src="img/index/hoempageframe.png" class="responsive-image" alt="Image">
                 <div class="overlay-wrapper">
-                    <div class="info-card">
+                    <div class="info-card" onclick="window.location.href='digiclinic.html'">
                         <img src="img/index/Maskgroup.png" alt="icon">
                         <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
                     </div>
                     <div class="grid-container">
-                        <div class="infoone-card">
+                        <div class="infoone-card"  onclick="window.location.href='mobile-app-development.html'">
                             <img src="img/index/Maskgroup.png" alt="icon">
                             <p>Building Innovative Mobile Apps</p>
                         </div>
-                        <div class="infoone-card">
+                        <div class="infoone-card"  onclick="window.location.href='digischool.html'">
                             <img src="img/index/Maskgroup.png" alt="icon">
-                            <p><strong>digi School</strong> for Seamless School Management</p>
+                            <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
                         </div>
-                        <div class="infoone-card">
+                        <div class="infoone-card"  onclick="window.location.href='digipm.html'">
                             <img src="img/index/Maskgroup.png" alt="icon">
-                            <p><strong>digi School</strong> for Seamless School Management</p>
+                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
                         </div>
-                        <div class="infoone-card highlight">
+                        <div class="infoone-card highlight"  onclick="window.location.href='digipm.html'">
                             <img src="img/index/Maskgroup.png" alt="icon">
-                            <p><strong>digi School</strong> for Seamless School Management</p>
+                            <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
                         </div>
                     </div>
                 </div>
