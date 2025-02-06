@@ -979,45 +979,39 @@
             right: 0;
         }
 
+        
+        .grid-card {
+          /*  width: 100%;
+            max-width: 100%;*/
+            height: auto;
+            overflow: hidden;
+            border-radius: 20px;
+            background-color: white;
+            padding: 10px;
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+        }
         .responsive-img {
             width: 100%;
             height: 100%;
             max-width: 100%;
             object-fit: cover;
         }
-        .img-container {
-            position: relative;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-        }
 
-
-        .overlay-wrapper {
-            position: absolute;
-            top: 50%;
-            right: 3%;
-            transform: translateY(-50%);
-            width: 90%;
-            max-width: 320px;
-            height: auto; /* Removed fixed height */
-            overflow: hidden;
-            border-radius: 20px;
-            background-color: white;
-            padding: 10px;
-            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
-        } 
-       
         .info-card {
             background-color: #A1BF36;
             border-radius: 15px;
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
-            padding: 15px;
+            height: 100px;
             text-align: left;
             display: flex;
             align-items: center;
             gap: 15px;
         }
+
+            .info-card img {
+                width: 60px;
+                height: auto;
+            }
 
         .infoone-card {
             background-color: #4173AE;
@@ -1047,11 +1041,7 @@
             }
 
        
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-            gap: 10px;
-        } 
+         
         .highlight {
             background-color: #A1BF36;
         }
@@ -1380,8 +1370,48 @@
 
 
 
-    <main style="margin-top:70px"> 
-        <div class="row showinweb">
+    <main style="margin-top:70px">
+
+        <div class="row">
+            <div class="col-9">
+                <img src="img/index/homepageframe.png" class="responsive-img" />
+            </div>
+            <div class="col-3 grid-card" style=" display: flex; justify-content: flex-end;">
+                 
+                    <div class="row" style="margin:3%">
+                        <div class="col-12 info-card">
+                            <img src="img/index/Maskgroup.png" alt="icon">
+                            <p><strong>digi Clinic:</strong> Connecting Doctors and Patients Online</p>
+                        </div> 
+                        <div class="col-6">
+                            <marquee direction="up" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                                <div class="infoone-card" onclick="window.location.href='mobile-app-development.html'">
+                                    <img src="img/index/Maskgroup.png" alt="icon">
+                                    <p>Building Innovative Mobile Apps</p>
+                                </div>
+                                <div class="infoone-card" onclick="window.location.href='digischool.html'">
+                                    <img src="img/index/Maskgroup.png" alt="icon">
+                                    <p><strong>digi School</strong> for <br /> Seamless School <br />Management</p>
+                                </div>
+                            </marquee>
+                        </div>
+                        <div class="col-6">
+                            <marquee direction="down" class="mt-2" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="7">
+                                <div class="infoone-card" onclick="window.location.href='digipm.html'">
+                                    <img src="img/index/Maskgroup.png" alt="icon">
+                                    <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                                </div>
+                                <div class="infoone-card highlight" onclick="window.location.href='digipm.html'">
+                                    <img src="img/index/Maskgroup.png" alt="icon">
+                                    <p>Management <br />Company<br />uses <strong>digiPM</strong></p>
+                                </div>
+                            </marquee>
+                        </div>
+                    </div>
+                   
+            </div>
+        </div>
+        <!--<div class="row showinweb">
             <div class="col-12 img-container">
                 <img src="img/index/hoempageframe.png" class="responsive-img" alt="Image">
                 <div class="overlay-wrapper">
@@ -1415,7 +1445,7 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div>-->
 
 
         <div class="row showinmob" style="margin: 10px;">
