@@ -821,10 +821,10 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-            <li><a href="social-media-optimization.html">SMO</a></li>
-            <li><a href="social-media-marketing.html">SMM</a></li>
-            <li><a href="app-store-optimization.html">ASO</a></li>
-            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -882,16 +882,16 @@
                                 <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
                                 </span>
-                                <input type="text" class="form-control" placeholder="Your Name" required>
+                                <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required >
                             </div>
                         </div>
                         <div class="row g-3">
                             <div class="col-md-6">
                                 <div class="input-group">
-                                    <span class="input-group-text">
-                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                    <span class="input-group-text"> 
+                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon" >
                                     </span>
-                                    <input type="tel" class="form-control" placeholder="Enter Phone" required>
+                                    <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
                                 </div>
                             </div>
                             <div class="col-md-6">
@@ -899,15 +899,15 @@
                                     <span class="input-group-text">
                                         <img src="img/digiproducts_services/email.svg" alt="Email Icon">
                                     </span>
-                                    <input type="email" class="form-control" placeholder="Enter Email" required>
+                                    <input type="email" class="form-control" placeholder="Enter Email"  id="EmailAddressID" required>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-3">
-                            <textarea class="form-control" rows="4" placeholder="Type something..." required></textarea>
+                            <textarea class="form-control" rows="4" placeholder="Type something..." id="MessageID" required></textarea>
                         </div>
                         <div class="mt-4 text-center">
-                            <button type="submit" class="btn-custom w-100">
+                            <button type="submit" class="btn-custom w-100" onclick="Save()">
                                 <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
                             </button>
                         </div>
@@ -1290,5 +1290,50 @@
             });
         });
     </script>
+    <script>
+        function Save() {
+            if (document.getElementById('FirstNameID').value == '') {
+                swal('Please Enter First Name.');
+            }
+            else if (document.getElementById('EmailAddressID').value == '') {
+                swal('Please Enter EmailID');
+            }
+            else if (document.getElementById('phonenumber').value == '') {
+                swal('Please Enter Phone number');
+            }
+            else if (document.getElementById('MessageID').value == '') {
+                swal('Please Enter Message');
+            }
+            else {
+                var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                var isemailID = document.getElementById("EmailAddressID").value;
+                if (reg.test(isemailID) == false) {
+                    swal('Please enter a valid email.');
+                }
+                else {
+                    $.post("https://103.12.1.103/EcoworkxAPI/Master/SendMailcomman",
+                        {
+                            "emailto": "sekhar.amazeinc@gmail.com",
+                            "emailsubject": "ENQUIRY FROM WEBSITE",
+                            "FromEmail": "mauly@amazeinc.in",
+                            "ContentType": "text/html",
+                            "emailbody": 'The below has enquired on Amazeone USA Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                                '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
+                                '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
+                                '<b>Message : </b>' + document.getElementById("MessageID").value
+                        },
+                        function (data, status) {
+                            swal('Thank you. Our team will get back to you soon.');
+                            document.getElementById("FirstNameID").value = '';
+                            document.getElementById("EmailAddressID").value = '';
+                            document.getElementById("MessageID").value = '';
+                            document.getElementById("phonenumber").value = '';
+
+                        });
+                }
+            }
+        }
+    </script>
+
 </body>
 </html>
