@@ -18,68 +18,99 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <style>
+        main {
+            overflow-x: hidden !important;
+        }
 
         .boxcontainer {
-            padding: 20px;
-            display: grid;
-            grid-template-columns: 1fr;
-            margin: 0 auto;
-            background-color: #2E3C4E;
+            width: 90%;
+            margin: auto;
+            padding: 20px 0;
         }
 
+        @media screen and (max-width: 1024px) {
+            .card {
+                width: 30%;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .middiv {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 80%;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .card {
+                width: 100% !important;
+            }
+
+                .card h4 {
+                    font-size: 1rem;
+                }
+        }
+
+        .middiv {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .indiv img {
+            width: 40px;
+        }
+
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
+            }
         .card {
-            background-color: #fff;
-            color: #333;
-            border-radius: 10px;
-            width: 15rem;
-            height: 20rem;
-            padding: 2rem;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
-            margin: 20px 0px 30px 25px;
+            width: 20%;
+            padding: 35px;
+            display: flex;
+            justify-content: space-between;
+            flex-direction: row;
+            border-radius: 8px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
         }
 
-            .card .icon {
+            .card h4 {
+                font-size: 20px;
+                margin-top: -10px;
+                font-weight: 600;
+            }
+
+            .card img {
                 width: 50px;
                 height: 50px;
-                margin: 0 auto 15px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
+                margin-top:-15px;
             }
-
-                .card .icon img {
-                    height: 50px;
-                }
-
-            .card .title {
-                font-size: 18px;
-                font-weight: bold;
-                color: #345fbc;
-                margin: 10px 0;
+            .card label{
+                font-size:small;
             }
-
-            .card .description {
-                font-size: 14px;
-                color: #666;
-                margin-bottom: 20px;
+            .link{
+                margin-top:15px;
             }
-
-            .card .link {
-                font-size: 14px;
-                font-weight: bold;
-                color: #76b947;
-                text-decoration: none;
-                display: inline-flex;
-                justify-content: center;
-                gap: 5px;
-            }
-
-                .card .link:hover {
-                    text-decoration: underline;
-                }
-
+        .card a {
+            text-decoration: none;
+            color: #76b947;
+        }
         .arrow {
             font-size: 16px;
             display: inline-block;
@@ -167,7 +198,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -50rem;
+            right: -40rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -395,7 +426,7 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-          /*  max-width: 1200px;
+            /*  max-width: 1200px;
             margin: auto;*/
             padding: 20px;
         }
@@ -565,7 +596,7 @@
 <body>
     <header>
         <div class="showinweb mt-1">
-            <div class="row headerdiv">
+            <div class="row  headerdiv">
                 <div class="col-lg-3">
                     <a href="index.html">
                         <img src="img/common/logo.png" alt="Logo" style="width: 65%; margin-left: 10%;" />
@@ -679,7 +710,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -742,12 +773,12 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
+                    <!--<a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="blogs.html">Blogs</a>-->
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire Now</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
                 </div>
             </div>
         </div>
@@ -811,21 +842,22 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-        <li><a href="social-media-optimization.html">SMO</a></li>
-        <li><a href="social-media-marketing.html">SMM</a></li>
-        <li><a href="app-store-optimization.html">ASO</a></li>
-        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
-                    <li><a href="careers.html">Careers</a></li>
+                    <!--<li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>-->
                 </ul>
             </div>
 
         </div>
-    </header>    <script>
+    </header>
+    <script>
         document.addEventListener('DOMContentLoaded', function () {
             const dropdownToggle = document.getElementById('dropdownToggle');
             const dropdownMenu = document.getElementById('dropdownMenu');
@@ -869,6 +901,114 @@
             </div>
         </div>
         <div class="boxcontainer">
+            <div class="middiv">
+                <div class="card">
+                    <div>
+                        <h4>Web App Development</h4>
+                        <label>Crafting technology through web application</label>
+                        <div class="link">
+                            <a href="web-app-development-usa.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/webApp.svg" alt="Web App Development">
+                    </div>
+                <div class="card">
+                    <div>
+                        <h4>Mobile App Development</h4>
+                        <label>Developing novel mobile applications</label>
+                        <div class="link">
+                            <a href="mobile-app-development-usa.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/mobApp.svg" alt="Mobile App Development">
+                    </div>
+                <div class="card">
+                    <div>
+                        <h4>Application Testing</h4>
+                        <label>Fine-tuning software developments through QA</label>
+                        <div class="link">
+                            <a href="application-testing.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/apptesting.svg" alt="UI/UX Design">
+                    </div>
+                <div class="card">
+                    <div>
+                        <h4>Amaze Starter Kit</h4>
+                        <label>The Amaze Starter Kit drives business innovation</label>
+                        <div class="link">
+                            <a href="amaze-starter-kit.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/amazeKit.svg" alt="SEO & Marketing">
+                    </div>
+            </div>
+            <div class="middiv">
+                <div class="card">
+                    <div>
+                        <h4>Digital Marketing</h4>
+                        <label>Expert digital marketing for business success</label>
+                        <div class="link">
+                            <a href="digital-marketing-usa.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>                        
+                    </div>
+                    <img src="img/services/digitalMarket.svg" alt="Web App Development">
+                </div>
+                <div class="card">
+                    <div>
+                        <h4>SEO</h4>
+                        <label>AmazeOne's SEO enhances your business's visibility</label>
+                        <div class="link">
+                            <a href="seo-services-usa.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/seo.svg" alt="Mobile App Development">
+                    </div>
+                <div class="card">
+                    <div>
+                        <h4>SMM</h4>
+                        <label>AmazeOne's SMM Enhance's brand's social media impact</label>
+                        <div class="link">
+                            <a href="social-media-marketing.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/smm.svg" alt="UI/UX Design">
+                    </div>
+                <div class="card">
+                    <div>
+                        <h4>SMO</h4>
+                        <label>AmazeOne's SMO Optimizie's social presence for brands</label>
+                        <div class="link">
+                            <a href="social-media-optimization.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                        </div>
+                        <img src="img/services/smo.svg" alt="SEO & Marketing">
+                    </div>
+            </div>
+            <div class="middiv">
+                <div class="card">
+                    <div>
+                        <h4>ASO</h4>
+                        <label style="margin-top:15%">AmazeOne's ASO Defining Metrics for App Success</label>
+                        <div class="link">
+                            <a href="app-store-optimization.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/aso.svg" alt="Web App Development">
+                    </div>
+                <div class="card">
+                    <div>
+                        <h4>E-Commerce SEO</h4>
+                        <label>AmazeOne enhances e-stores online presence</label>
+                        <div class="link">
+                            <a href="ecommerce-seo-services.html">Learn more <img src="img/products/arrow.png" style="width: 15%; height: 20%; margin-top: 0%;" /></a>
+                        </div>
+                    </div>
+                        <img src="img/services/ecommerce.svg" alt="Mobile App Development">
+                    </div>
+            </div>
+        </div>
+        <!--<div class="boxcontainer">
             <div class="card">
                 <div class="icon"><img src="img/services/web app.svg" alt="Icon"></div>
                 <div class="title">Web App Development</div>
@@ -893,7 +1033,7 @@
                 <div class="title">Amaze Starter Kit</div>
                 <div class="description">The Amaze Starter Kit drives business innovation.</div>
                 <a href="amaze-starter-kit.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-            </div>
+            </div><br />
             <div class="card">
                 <div class="icon"><img src="img/services/digital marketing.svg" alt="Icon"></div>
                 <div class="title">Digital Marketing</div>
@@ -917,7 +1057,7 @@
                 <div class="title">SMO</div>
                 <div class="description">AmazeOne's SMO Optimizie's social presence for brands</div>
                 <a href="social-media-optimization.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-            </div>
+            </div><br />
             <div class="card">
                 <div class="icon"><img src="img/services/aso.png" alt="Icon"></div>
                 <div class="title">ASO</div>
@@ -930,7 +1070,7 @@
                 <div class="description">AmazeOne enhances e-stores online presence.</div>
                 <a href="#" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
             </div>
-        </div>
+        </div>-->
         <div class="stats-section">
             <p style="color:white;text-align:center">WE'RE ON A MISSION TO</p>
             <h2>Help Business Grow Faster than Ever</h2>

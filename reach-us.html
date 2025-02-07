@@ -110,7 +110,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -50rem;
+            right: -40rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -174,7 +174,24 @@
                 #dropdownMenu a:hover {
                     background-color: #f4f4f4;
                 }
+        .indiv img {
+            width: 40px;
+        }
 
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
+            }
         @media (max-width: 768px) {
             #dropdownMenu {
                 display: none;
@@ -565,7 +582,7 @@
 <body>
     <header>
         <div class="showinweb mt-1">
-            <div class="row headerdiv">
+            <div class="row  headerdiv">
                 <div class="col-lg-3">
                     <a href="index.html">
                         <img src="img/common/logo.png" alt="Logo" style="width: 65%; margin-left: 10%;" />
@@ -679,7 +696,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -742,12 +759,12 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
+                    <!--<a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="blogs.html">Blogs</a>-->
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire Now</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
                 </div>
             </div>
         </div>
@@ -811,21 +828,22 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-            <li><a href="social-media-optimization.html">SMO</a></li>
-            <li><a href="social-media-marketing.html">SMM</a></li>
-            <li><a href="app-store-optimization.html">ASO</a></li>
-            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
-                    <li><a href="careers.html">Careers</a></li>
+                    <!--<li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>-->
                 </ul>
             </div>
 
         </div>
-    </header>    <script>
+    </header>
+    <script>
         document.addEventListener('DOMContentLoaded', function () {
             const dropdownToggle = document.getElementById('dropdownToggle');
             const dropdownMenu = document.getElementById('dropdownMenu');
@@ -859,11 +877,11 @@
                     <h1><b>Get In Touch</b></h1>
                     <hr />
                     <label>Come and visit our office or simply send us an email anytime you want. We are open to all suggestions from our audience.</label>
-                    <input class="inputs" type="text" placeholder="Full Name" />
-                    <input class="inputs" type="text" placeholder="Phone Number" />
-                    <input class="inputs" type="text" placeholder="Email Address" />
-                    <textarea class="inputs" placeholder="Enter your message here"></textarea>
-                    <button type="button" class="submibtn"><img src="img/about-us/Send.png" /><b>Send Enquiry</b></button>
+                    <input class="inputs" type="text" placeholder="Full Name" id="FirstNameID" />
+                    <input class="inputs" type="text" placeholder="Phone Number" id="phonenumber"/>
+                    <input class="inputs" type="text" placeholder="Email Address" id="EmailAddressID"/>
+                    <textarea class="inputs" placeholder="Enter your message here" id="MessageID"></textarea>
+                    <button type="button" class="submibtn" onclick="Save()"><img src="img/about-us/Send.png" /><b>Send Enquiry</b></button>
                 </div>
                 <div class="col-lg-7">
                     <br />
@@ -1038,31 +1056,31 @@
             <div class="footer-links">
                 <h3>Company</h3>
                 <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Blogs</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Services</h3>
                 <ul>
-                    <li><a href="#">Mobile App Development</a></li>
-                    <li><a href="#">Amaze Starter Kit</a></li>
-                    <li><a href="#">Web App Development</a></li>
-                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                    <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
+                    <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Products</h3>
                 <ul>
-                    <li><a href="#">digiFMS</a></li>
-                    <li><a href="#">digiCMS</a></li>
-                    <li><a href="#">digiPM</a></li>
-                    <li><a href="#">digiOffice</a></li>
-                    <li><a href="#">digiLMS</a></li>
-                    <li><a href="#">digiHospital</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digipm.html">digiPM</a></li>
+                    <li><a href="digioffice.html">digiOffice</a></li>
+                    <li><a href="digilmp.html">digiLMS</a></li>
+                    <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
         </div>
@@ -1075,7 +1093,7 @@
                 <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
                 <a href="#" class="footer-txt">Terms of Service</a>
                 <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">©  <span id="year"></span>   Amaze One. All rights reserved.</span>
+                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
             </div>
 
         </div>
@@ -1096,6 +1114,50 @@
     <script>
         document.getElementById("year").innerHTML = new Date().getFullYear();
     </script>
+    <script>
+        debugger
+        function Save() {
+            if (document.getElementById('FirstNameID').value == '') {
+                swal('Please Enter First Name.');
+            }
+            else if (document.getElementById('EmailAddressID').value == '') {
+                swal('Please Enter EmailID');
+            }
+            else if (document.getElementById('phonenumber').value == '') {
+                swal('Please Enter Phone number');
+            }
+            else if (document.getElementById('MessageID').value == '') {
+                swal('Please Enter Message');
+            }
+            else {
+                var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                var isemailID = document.getElementById("EmailAddressID").value;
+                if (reg.test(isemailID) == false) {
+                    swal('Please enter a valid email.');
+                }
+                else {
+                    $.post("https://103.12.1.103/EcoworkxAPI/Master/SendMailcomman",
+                        {
+                            "emailto": "sekhar.amazeinc@gmail.com",
+                            "emailsubject": "ENQUIRY FROM WEBSITE",
+                            "FromEmail": "mauly@amazeinc.in",
+                            "ContentType": "text/html",
+                            "emailbody": 'The below has enquired on Amazeone USA Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                                '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
+                                '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
+                                '<b>Message : </b>' + document.getElementById("MessageID").value
+                        },
+                        function (data, status) {
+                            swal('Thank you. Our team will get back to you soon.');
+                            document.getElementById("FirstNameID").value = '';
+                            document.getElementById("EmailAddressID").value = '';
+                            document.getElementById("MessageID").value = '';
+                            document.getElementById("phonenumber").value = '';
 
+                        });
+                }
+            }
+        }
+    </script>
 </body>
 </html>

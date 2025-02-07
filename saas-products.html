@@ -24,6 +24,10 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <style>
+        main {
+            overflow-x: hidden !important;
+        }
+
         .container {
             padding: 20px;
             display: grid;
@@ -33,59 +37,218 @@
             margin: 0 auto;
         }
 
-        .card {
-            background-color: #fff;
-            color: #333;
-            border-radius: 10px;
-            padding: 20px;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
+        .middiv {
+            display: flex;
+            padding: 30px;
         }
 
-            .card .icon {
-                width: 50px;
-                height: 50px;
-                margin: 0 auto 15px;
-                background-color: #23374d;
-                border-radius: 50%;
-                display: flex;
-                align-items: center;
-                justify-content: center;
+        .maincontainer {
+            background-color: #2E3C4E;
+            border-radius: 30px;
+            width: 65%;
+            height: 50vh;
+            margin: 2% auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            overflow: hidden;
+        }
+        .indiv img {
+            width: 40px;
+        }
+
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
             }
+        .containercard {
+            color: #fff;
+            flex: 1;
+        }
 
-                .card .icon img {
-                    width: 30px;
-                    height: 30px;
-                }
-
-            .card .title {
-                font-size: 18px;
+            .containercard h3 {
+                font-size: 2rem;
                 font-weight: bold;
-                color: #345fbc;
-                margin: 10px 0;
             }
 
-            .card .description {
-                font-size: 14px;
-                color: #666;
-                margin-bottom: 20px;
+
+        .learn-more {
+            color: #A2C418;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 20px;
+            float:right
+        }
+
+            .learn-more::after {
+                content: '\2192';
+                margin-left: 8px;
+                text-decoration:none;
             }
 
-            .card .link {
-                font-size: 14px;
-                font-weight: bold;
-                color: #76b947;
-                text-decoration: none;
-                display: inline-flex;
+        .image-container {
+            flex: 1;
+            max-width: 350px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+            .image-container img {
+                width: 88%;
+                margin-left: -16px;
+                height: auto;
+                object-fit: cover;
+                border-radius: 15px;
+            }
+
+        @media screen and (max-width: 768px) {
+            .maincontainer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image-container {
+                max-width: 100%;
+            }
+
+            .containercard {
+                text-align: center;
+            }
+        }
+
+      /*  .marquee-container {
+            width: 100%;
+            max-width: 250px;
+             height: 40vh; 
+            max-height: 500px;
+            overflow: hidden;
+            background-color: #2E3C4E;
+            border-radius: 30px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }*/
+        .marquee-container {
+            width: 100%;
+            max-width: 250px;
+            height: 40vh; /* Adjust based on your layout */
+            max-height: 500px;
+            overflow: hidden;
+            background-color: #2E3C4E;
+            border-radius: 30px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+        .marquee-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            height: auto;
+        }
+        .marquee-content {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            animation: scrollMarquee 10s linear infinite;
+            align-items: center;
+        }
+        .marquee-container:hover .marquee-content {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollMarquee {
+            0% {
+                transform: translateY(0%);
+            }
+
+            100% {
+                transform: translateY(-50%);
+            }
+        }
+
+        .card {
+            display: flex;
+            width: 100%;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            background-color: white;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+
+            .card img {
+                max-width: 50px;
+                height: auto;
+            }
+
+        .cardbox {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #2E3C4E;
+            border-radius: 30px;
+            width: 20%;
+            min-width: 200px;
+            padding: 2%;
+            margin: 2%;
+        }
+
+
+
+        @media screen and (max-width: 1024px) {
+            .maincontainer {
+                width: 80%;
+                padding: 20px;
+            }
+
+            .cardbox {
+                width: 40%;
+                min-width: 180px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .middiv .row {
+                flex-direction: column;
                 align-items: center;
-                gap: 5px;
             }
 
-                .card .link:hover {
-                    text-decoration: underline;
-                }
+            .maincontainer {
+                width: 90%;
+                padding: 15px;
+                text-align: center;
+            }
 
+            .containercard img {
+                max-width: 80px;
+            }
+
+            .cardbox {
+                width: 80%;
+                min-width: 160px;
+            }
+
+            .card {
+                flex-direction: column;
+            }
+        }
 
         .imgbackground {
             background-color: #2E3C4E;
@@ -176,7 +339,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -50rem;
+            right: -40rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -404,7 +567,7 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-          /*  max-width: 1200px;
+            /*  max-width: 1200px;
             margin: auto;*/
             padding: 20px;
         }
@@ -574,7 +737,7 @@
 <body>
     <header>
         <div class="showinweb mt-1">
-            <div class="row headerdiv">
+            <div class="row  headerdiv">
                 <div class="col-lg-3">
                     <a href="index.html">
                         <img src="img/common/logo.png" alt="Logo" style="width: 65%; margin-left: 10%;" />
@@ -688,7 +851,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -751,12 +914,12 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
-                    <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <!--<a href="careers.html">Careers</a>
+                <a href="reach-us.html">Reach us</a>
+                <a href="blogs.html">Blogs</a>-->
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire Now</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
                 </div>
             </div>
         </div>
@@ -820,10 +983,10 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-            <li><a href="social-media-optimization.html">SMO</a></li>
-            <li><a href="social-media-marketing.html">SMM</a></li>
-            <li><a href="app-store-optimization.html">ASO</a></li>
-            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                        <li><a href="social-media-optimization.html">SMO</a></li>
+                        <li><a href="social-media-marketing.html">SMM</a></li>
+                        <li><a href="app-store-optimization.html">ASO</a></li>
+                        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -834,7 +997,8 @@
             </div>
 
         </div>
-    </header>    <script>
+    </header>
+    <script>
         document.addEventListener('DOMContentLoaded', function () {
             const dropdownToggle = document.getElementById('dropdownToggle');
             const dropdownMenu = document.getElementById('dropdownMenu');
@@ -877,7 +1041,142 @@
                 </div>
             </div>
         </div>
-        <div class="container-fluid" style="background-color: #2E3C4E">
+
+        <div class="middiv">
+            <div class="maincontainer">
+                <div class="image-container">
+                    <img id="descImg" src="img/products/officeimg.svg" alt="digiOffice" />
+                </div>
+                <div class="containercard" id="descriptionBox">
+                    <h3 id="descTitle">digiOffice</h3>
+                    <label class="mt-4 me-5" id="descText">
+                        A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform.
+                    </label>
+                    <a href="digioffice.html" id="link" class="learn-more mt-5 me-5">Learn more</a>
+                </div>
+            </div>
+
+            <div class="cardbox">
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <div class="card"
+                             data-title="digiClinic"
+                             data-img="img/products/clinicimg.svg"
+                             data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
+                             data-link="digiclinic.html">
+                            <img src="img/products/digiClinic.svg" />
+                            <label>digiClinic</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiOffice"
+                             data-img="img/products/officeimg.svg"
+                             data-description="A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform."
+                             data-link="digioffice.html">
+                            <img src="img/products/digiOffice.svg" />
+                            <label>digiOffice</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiFMS"
+                             data-img="img/products/fmsimg.svg"
+                             data-description="Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory,assets and maintenance work orders"
+                             data-link="digifms.html">
+                            <img src="img/products/digiFMS.svg" />
+                            <label>digiFMS</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiCMS"
+                             data-img="img/products/cmsimg.svg"
+                             data-description="digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management"
+                             data-link="digicms.html">
+                            <img src="img/products/digiCMS.svg" />
+                            <label>digiCMS</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiCRM"
+                             data-img="img/products/crmimg.svg"
+                             data-description="digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support.Boost sales and streamline interactions with a seamless CRM experience."
+                             data-link="digicrm.html">
+                            <img src="img/products/digiCRM.svg" />
+                            <label>digiCRM</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiHospital"
+                             data-img="img/products/hospitalimg.svg"
+                             data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
+                             data-link="digihospital.html">
+                            <img src="img/products/digiHospital.svg" />
+                            <label>digiHospital</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiLMS"
+                             data-img="img/products/lmpimg.svg"
+                             data-description="The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process,from training management through online learning platforms."
+                             data-link="digilmp.html">
+                            <img src="img/products/digiLMP.svg" />
+                            <label>digiLMS</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiPM"
+                             data-img="img/products/pmimg.svg"
+                             data-description="Digital Property Management Software for Real Estate companies to digitally market their properties."
+                             data-link="digipm.html">
+                            <img src="img/products/digiPM.svg" />
+                            <label>digiPM</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiSchool"
+                             data-img="img/products/schoolimg.svg"
+                             data-description="digiSchool is a school ERP platform that helps school management manage multiple branches of the school."
+                             data-link="digischool.html">
+                            <img src="img/products/digiSchool.svg" />
+                            <label>digiSchool</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!--<div class="middiv">
+            <div class="row">
+                <div class="maincontainer">
+                    <div class="containercard">
+                        <div class="image-container">
+                            <img src="img/products/officeimg.svg" alt="digiOffice" />
+                        </div>
+                        <div class="containercard">
+                            <h3>digiOffice</h3>
+                            <label>
+                                digiOffice applications are built to tackle the most complex business challenges,
+                                streamlining daily HR processes, enhancing employee interactions,
+                                and delivering actionable insights.
+                            </label>
+                            <a href="#" class="learn-more">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="cardbox">
+                    <div class="marquee-container">
+                        <div class="marquee-content">
+                            <div class="card"><img src="img/products/digiClinic.svg" /><label>digiClinic</label></div>
+                            <div class="card"><img src="img/products/digiOffice.svg" /><label>digiOffice</label></div>
+                            <div class="card"><img src="img/products/digiFMS.svg" /><label>digiFMS</label></div>
+                            <div class="card"><img src="img/products/digiCMS.svg" /><label>digiCMS</label></div>
+                            <div class="card"><img src="img/products/digiCRM.svg" /><label>digiCRM</label></div>
+                            <div class="card"><img src="img/products/digiHospital.svg" /><label>digiHospital</label></div>
+                            <div class="card"><img src="img/products/digiLMP.svg" /><label>digiLMP</label></div>
+                            <div class="card"><img src="img/products/digiPM.svg" /><label>digiPM</label></div>
+                            <div class="card"><img src="img/products/digiSchool.svg" /><label>digiSchool</label></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>-->
+        <!--<div class="container-fluid" style="background-color: #2E3C4E">
             <div class="container">
                 <div class="card">
                     <div class="icon"><img src="img/products/ic-digiFMS.svg"></div>
@@ -935,7 +1234,7 @@
                 </div>
             </div>
 
-        </div>
+        </div>-->
         <div class="stats-section">
             <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
             <h2>Help Business Grow Faster than Ever</h2>
@@ -1033,6 +1332,42 @@
 
         </div>
     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const marqueeContent = document.querySelector(".marquee-content");
+            const marqueeWrapper = document.createElement("div");
+            marqueeWrapper.classList.add("marquee-wrapper");
+
+            // Duplicate content for a seamless loop
+            const clone = marqueeContent.cloneNode(true);
+            marqueeWrapper.appendChild(marqueeContent);
+            marqueeWrapper.appendChild(clone);
+
+            // Append the wrapper inside the container
+            document.querySelector(".marquee-container").appendChild(marqueeWrapper);
+        });
+
+
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const cards = document.querySelectorAll(".card");
+
+            cards.forEach(card => {
+                card.addEventListener("click", function () {
+                    const title = this.getAttribute("data-title");
+                    const imgSrc = this.getAttribute("data-img");
+                    const description = this.getAttribute("data-description");
+                    const link = this.getAttribute("data-link");
+
+                    document.getElementById("descTitle").innerText = title;
+                    document.getElementById("descImg").src = imgSrc;
+                    document.getElementById("descText").innerText = description;
+                    document.getElementById("link").href = link;
+                });
+            });
+        });
+    </script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const d = new Date();
