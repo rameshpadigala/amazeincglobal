@@ -1,11 +1,1 @@
-<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-<mask id="mask0_871_42027" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="2" y="6" width="44" height="36">
-<path d="M41 8H7C5.34315 8 4 9.34315 4 11V37C4 38.6569 5.34315 40 7 40H41C42.6569 40 44 38.6569 44 37V11C44 9.34315 42.6569 8 41 8Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
-<path d="M4 11C4 10.2044 4.31607 9.44129 4.87868 8.87868C5.44129 8.31607 6.20435 8 7 8H41C41.7957 8 42.5587 8.31607 43.1213 8.87868C43.6839 9.44129 44 10.2044 44 11V20H4V11Z" fill="white" stroke="white" stroke-width="4"/>
-<path d="M8 14C8 12.8954 8.89543 12 10 12C11.1046 12 12 12.8954 12 14C12 15.1046 11.1046 16 10 16C8.89543 16 8 15.1046 8 14Z" fill="black"/>
-<path d="M14 14C14 12.8954 14.8954 12 16 12C17.1046 12 18 12.8954 18 14C18 15.1046 17.1046 16 16 16C14.8954 16 14 15.1046 14 14Z" fill="black"/>
-</mask>
-<g mask="url(#mask0_871_42027)">
-<path d="M0 0H48V48H0V0Z" fill="#A1BF36"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none"><mask id="a" width="44" height="36" x="2" y="6" maskUnits="userSpaceOnUse" style="mask-type:luminance"><path stroke="#fff" stroke-linejoin="round" stroke-width="4" d="M41 8H7a3 3 0 0 0-3 3v26a3 3 0 0 0 3 3h34a3 3 0 0 0 3-3V11a3 3 0 0 0-3-3Z"/><path fill="#fff" stroke="#fff" stroke-width="4" d="M4 11a3 3 0 0 1 3-3h34a3 3 0 0 1 3 3v9H4z"/><path fill="#000" d="M8 14a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14 14a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/></mask><g mask="url(#a)"><path fill="#A1BF36" d="M0 0h48v48H0z"/></g></svg>
