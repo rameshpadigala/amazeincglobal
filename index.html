@@ -532,9 +532,12 @@
         @media (max-width: 768px) {
             .frame-card {
                 width: 100%;
-                margin: 10px 0;
+                margin: 10px;
+                max-width: max-content;
+                padding: 10px;
             }
         }
+
 
         @media (min-width: 769px) {
             .frame-card {
@@ -1503,6 +1506,23 @@
                     <div class="carousel-track">
                         <div class="webdigicard">
                             <div class="image-div">
+                                <img src="img/products/ic-digiOffice.svg" class="crdimage" />
+                                <label class="cardlabel">digiOffice</label>
+
+                            </div>
+
+                            <div class="subdiv">
+
+                                <label>A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more. Empower your workforce with automation and efficiency, all in one platform.</label>
+                            </div>
+                            <button class="digicardbutton" onclick="window.location.href='digioffice.html'">
+                                Learn More
+                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                            </button>
+
+                        </div>
+                        <div class="webdigicard">
+                            <div class="image-div">
                                 <img src="img/products/ic-digiCRM.svg" class="crdimage" />
                                 <label class="cardlabel">digiCRM</label>
 
@@ -1599,23 +1619,7 @@
                             </button>
 
                         </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiOffice.svg" class="crdimage" />
-                                <label class="cardlabel">digiOffice</label>
 
-                            </div>
-
-                            <div class="subdiv">
-
-                                <label>A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more. Empower your workforce with automation and efficiency, all in one platform.</label>
-                            </div>
-                            <button class="digicardbutton" onclick="window.location.href='digioffice.html'">
-                                Learn More
-                                <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                            </button>
-
-                        </div>
                         <div class="webdigicard">
                             <div class="image-div">
                                 <img src="img/products/ic-digiPM.svg" class="crdimage" />
@@ -1670,6 +1674,8 @@
                 const nextBtn = document.querySelector(".scroll-right");
                 const prevBtn = document.querySelector(".scroll-left");
 
+                let autoSlide;
+
                 function updateArrows() {
                     prevBtn.style.opacity = index === 0 ? "0.5" : "1";
                     prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
@@ -1690,8 +1696,39 @@
                     track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
                     updateArrows();
                 }
-                nextBtn.addEventListener("click", () => moveCarousel(1));
-                prevBtn.addEventListener("click", () => moveCarousel(-1));
+
+                function startAutoSlide() {
+                    autoSlide = setInterval(() => {
+                        moveCarousel(1);
+                        if (index >= totalCards - visibleCards) {
+                            index = -1;
+                        }
+                    }, 3000);
+                }
+
+                function stopAutoSlide() {
+                    clearInterval(autoSlide);
+                }
+
+                // Delay auto-sliding for 5 seconds
+                setTimeout(() => {
+                    startAutoSlide();
+                }, 10000);
+
+                nextBtn.addEventListener("click", () => {
+                    stopAutoSlide();
+                    moveCarousel(1);
+                });
+
+                prevBtn.addEventListener("click", () => {
+                    stopAutoSlide();
+                    moveCarousel(-1);
+                });
+
+                // Pause auto-slide on hover
+                track.addEventListener("mouseenter", stopAutoSlide);
+                track.addEventListener("mouseleave", startAutoSlide);
+
                 updateArrows();
             });
 
@@ -1815,7 +1852,7 @@
         </div>
         <div class="main-wrapper">
             <div class="text-section">
-                <label style="color: #6a7682; font-size: 12px; ">Elevate Your Business</label>
+                <label style="color: #6a7682; font-size: 12px; ">Service Catalog</label>
                 <h2 style="font-size: 34px;"><b>Unleashing Innovation and <br /> Efficiency</b></h2>
                 <p style="color: #6a7682; font-size: 18px ">Maximize Your Business Potential with our Expert IT Consulting.</p>
                 <div class="services">
