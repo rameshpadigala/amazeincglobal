@@ -1,10 +1,1 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<mask id="mask0_2820_15853" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
-<path d="M10.5 6.5L5.5 10V22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M10.5 2L15.5 5.5V12L19 14.5V22H10.5V2Z" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M2 22H22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</mask>
-<g mask="url(#mask0_2820_15853)">
-<path d="M0 0H24V24H0V0Z" fill="#A1BF36"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"><mask id="a" width="22" height="22" x="1" y="1" maskUnits="userSpaceOnUse" style="mask-type:luminance"><path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m10.5 6.5-5 3.5v12"/><path fill="#fff" fill-rule="evenodd" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m10.5 2 5 3.5V12l3.5 2.5V22h-8.5z" clip-rule="evenodd"/><path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 22h20"/></mask><g mask="url(#a)"><path fill="#A1BF36" d="M0 0h24v24H0z"/></g></svg>
