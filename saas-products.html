@@ -126,7 +126,7 @@
             }
         }
 
-        .marquee-container {
+      /*  .marquee-container {
             width: 100%;
             max-width: 250px;
              height: 40vh; 
@@ -137,8 +137,27 @@
             padding: 10px;
             display: flex;
             justify-content: center;
+        }*/
+        .marquee-container {
+            width: 100%;
+            max-width: 250px;
+            height: 40vh; /* Adjust based on your layout */
+            max-height: 500px;
+            overflow: hidden;
+            background-color: #2E3C4E;
+            border-radius: 30px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            position: relative;
         }
-
+        .marquee-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            height: auto;
+        }
         .marquee-content {
             display: flex;
             flex-direction: column;
@@ -146,7 +165,6 @@
             animation: scrollMarquee 10s linear infinite;
             align-items: center;
         }
-
         .marquee-container:hover .marquee-content {
             animation-play-state: paused;
         }
@@ -1031,10 +1049,8 @@
                 </div>
                 <div class="containercard" id="descriptionBox">
                     <h3 id="descTitle">digiOffice</h3>
-                    <label class="mt-4" id="descText">
-                        digiOffice applications are built to tackle the most complex business challenges,
-                        streamlining daily HR processes, enhancing employee interactions,
-                        and delivering actionable insights.
+                    <label class="mt-4 me-5" id="descText">
+                        A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform.
                     </label>
                     <a href="digioffice.html" id="link" class="learn-more mt-5 me-5">Learn more</a>
                 </div>
@@ -1046,9 +1062,7 @@
                         <div class="card"
                              data-title="digiClinic"
                              data-img="img/products/clinicimg.svg"
-                             data-description=" digiOffice applications are built to tackle the most complex business challenges,
-                                                streamlining daily HR processes, enhancing employee interactions,
-                                                and delivering actionable insights."
+                             data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
                              data-link="digiclinic.html">
                             <img src="img/products/digiClinic.svg" />
                             <label>digiClinic</label>
@@ -1057,8 +1071,7 @@
                         <div class="card"
                              data-title="digiOffice"
                              data-img="img/products/officeimg.svg"
-                             data-description="digiOffice applications are built to tackle the most complex business challenges, 
-                             streamlining daily HR processes, enhancing employee interactions, and delivering actionable insights."
+                             data-description="A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform."
                              data-link="digioffice.html">
                             <img src="img/products/digiOffice.svg" />
                             <label>digiOffice</label>
@@ -1067,7 +1080,7 @@
                         <div class="card"
                              data-title="digiFMS"
                              data-img="img/products/fmsimg.svg"
-                             data-description="digiFMS helps manage facilities and services efficiently, optimizing resources."
+                             data-description="Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory,assets and maintenance work orders"
                              data-link="digifms.html">
                             <img src="img/products/digiFMS.svg" />
                             <label>digiFMS</label>
@@ -1076,7 +1089,7 @@
                         <div class="card"
                              data-title="digiCMS"
                              data-img="img/products/cmsimg.svg"
-                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-description="digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management"
                              data-link="digicms.html">
                             <img src="img/products/digiCMS.svg" />
                             <label>digiCMS</label>
@@ -1084,7 +1097,7 @@
                         <div class="card"
                              data-title="digiCRM"
                              data-img="img/products/crmimg.svg"
-                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-description="digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support.Boost sales and streamline interactions with a seamless CRM experience."
                              data-link="digicrm.html">
                             <img src="img/products/digiCRM.svg" />
                             <label>digiCRM</label>
@@ -1092,7 +1105,7 @@
                         <div class="card"
                              data-title="digiHospital"
                              data-img="img/products/hospitalimg.svg"
-                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
                              data-link="digihospital.html">
                             <img src="img/products/digiHospital.svg" />
                             <label>digiHospital</label>
@@ -1100,7 +1113,7 @@
                         <div class="card"
                              data-title="digiLMS"
                              data-img="img/products/digiCMS.svg"
-                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-description="The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process,from training management through online learning platforms."
                              data-link="digilmp.html">
                             <img src="img/products/digiLMP.svg" />
                             <label>digiLMS</label>
@@ -1108,7 +1121,7 @@
                         <div class="card"
                              data-title="digiPM"
                              data-img="img/products/pmimg.svg"
-                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-description="Digital Property Management Software for Real Estate companies to digitally market their properties."
                              data-link="digipm.html">
                             <img src="img/products/digiPM.svg" />
                             <label>digiPM</label>
@@ -1116,7 +1129,7 @@
                         <div class="card"
                              data-title="digiSchool"
                              data-img="img/products/schoolimg.svg"
-                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-description="digiSchool is a school ERP platform that helps school management manage multiple branches of the school."
                              data-link="digischool.html">
                             <img src="img/products/digiSchool.svg" />
                             <label>digiSchool</label>
@@ -1321,6 +1334,23 @@
     </footer>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
+            const marqueeContent = document.querySelector(".marquee-content");
+            const marqueeWrapper = document.createElement("div");
+            marqueeWrapper.classList.add("marquee-wrapper");
+
+            // Duplicate content for a seamless loop
+            const clone = marqueeContent.cloneNode(true);
+            marqueeWrapper.appendChild(marqueeContent);
+            marqueeWrapper.appendChild(clone);
+
+            // Append the wrapper inside the container
+            document.querySelector(".marquee-container").appendChild(marqueeWrapper);
+        });
+
+
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
             const cards = document.querySelectorAll(".card");
 
             cards.forEach(card => {
@@ -1338,7 +1368,6 @@
             });
         });
     </script>
-
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const d = new Date();
