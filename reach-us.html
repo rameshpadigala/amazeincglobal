@@ -110,7 +110,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -50rem;
+            right: -40rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -174,7 +174,24 @@
                 #dropdownMenu a:hover {
                     background-color: #f4f4f4;
                 }
+        .indiv img {
+            width: 40px;
+        }
 
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
+            }
         @media (max-width: 768px) {
             #dropdownMenu {
                 display: none;
@@ -565,7 +582,7 @@
 <body>
     <header>
         <div class="showinweb mt-1">
-            <div class="row  headerdiv" style="text-align: right;">
+            <div class="row  headerdiv">
                 <div class="col-lg-3">
                     <a href="index.html">
                         <img src="img/common/logo.png" alt="Logo" style="width: 65%; margin-left: 10%;" />
@@ -679,7 +696,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -742,9 +759,9 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
+                    <!--<a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="blogs.html">Blogs</a>-->
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
@@ -818,9 +835,9 @@
                         </ul>
                     </li>
 
-                    <li><a href="careers.html">Careers</a></li>
+                    <!--<li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>-->
                 </ul>
             </div>
 
@@ -860,11 +877,11 @@
                     <h1><b>Get In Touch</b></h1>
                     <hr />
                     <label>Come and visit our office or simply send us an email anytime you want. We are open to all suggestions from our audience.</label>
-                    <input class="inputs" type="text" placeholder="Full Name" />
-                    <input class="inputs" type="text" placeholder="Phone Number" />
-                    <input class="inputs" type="text" placeholder="Email Address" />
-                    <textarea class="inputs" placeholder="Enter your message here"></textarea>
-                    <button type="button" class="submibtn"><img src="img/about-us/Send.png" /><b>Send Enquiry</b></button>
+                    <input class="inputs" type="text" placeholder="Full Name" id="FirstNameID" />
+                    <input class="inputs" type="text" placeholder="Phone Number" id="phonenumber"/>
+                    <input class="inputs" type="text" placeholder="Email Address" id="EmailAddressID"/>
+                    <textarea class="inputs" placeholder="Enter your message here" id="MessageID"></textarea>
+                    <button type="button" class="submibtn" onclick="Save()"><img src="img/about-us/Send.png" /><b>Send Enquiry</b></button>
                 </div>
                 <div class="col-lg-7">
                     <br />
@@ -1097,6 +1114,50 @@
     <script>
         document.getElementById("year").innerHTML = new Date().getFullYear();
     </script>
+    <script>
+        debugger
+        function Save() {
+            if (document.getElementById('FirstNameID').value == '') {
+                swal('Please Enter First Name.');
+            }
+            else if (document.getElementById('EmailAddressID').value == '') {
+                swal('Please Enter EmailID');
+            }
+            else if (document.getElementById('phonenumber').value == '') {
+                swal('Please Enter Phone number');
+            }
+            else if (document.getElementById('MessageID').value == '') {
+                swal('Please Enter Message');
+            }
+            else {
+                var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                var isemailID = document.getElementById("EmailAddressID").value;
+                if (reg.test(isemailID) == false) {
+                    swal('Please enter a valid email.');
+                }
+                else {
+                    $.post("https://103.12.1.103/EcoworkxAPI/Master/SendMailcomman",
+                        {
+                            "emailto": "sekhar.amazeinc@gmail.com",
+                            "emailsubject": "ENQUIRY FROM WEBSITE",
+                            "FromEmail": "mauly@amazeinc.in",
+                            "ContentType": "text/html",
+                            "emailbody": 'The below has enquired on Amazeone USA Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                                '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
+                                '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
+                                '<b>Message : </b>' + document.getElementById("MessageID").value
+                        },
+                        function (data, status) {
+                            swal('Thank you. Our team will get back to you soon.');
+                            document.getElementById("FirstNameID").value = '';
+                            document.getElementById("EmailAddressID").value = '';
+                            document.getElementById("MessageID").value = '';
+                            document.getElementById("phonenumber").value = '';
 
+                        });
+                }
+            }
+        }
+    </script>
 </body>
 </html>
