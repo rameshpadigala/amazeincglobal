@@ -19,6 +19,9 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
     <style>
+        main {
+            overflow-x: hidden;
+        }
         @media only screen and (max-width: 600px) {
             .showinweb {
                 display: none !important;
@@ -67,7 +70,24 @@
             display: flex;
             justify-content: center;
         }
+        .indiv img {
+            width: 40px;
+        }
 
+        .indiv label {
+            margin-left: 5px;
+            position: relative;
+            top: -10px;
+            font-size: 14px;
+        }
+
+        .indiv a {
+            font-size: 16px;
+        }
+
+            .indiv a:hover {
+                font-size: 16px;
+            }
 
         .header-bar {
             display: flex;
@@ -148,7 +168,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -50rem;
+            right: -40rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -556,7 +576,7 @@
 <body>
     <header>
         <div class="showinweb mt-1">
-            <div class="row headerdiv">
+            <div class="row  headerdiv">
                 <div class="col-lg-3">
                     <a href="index.html">
                         <img src="img/common/logo.png" alt="Logo" style="width: 65%; margin-left: 10%;" />
@@ -670,7 +690,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -733,12 +753,12 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
+                    <!--<a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="blogs.html">Blogs</a>-->
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire Now</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
                 </div>
             </div>
         </div>
@@ -802,21 +822,22 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-            <li><a href="social-media-optimization.html">SMO</a></li>
-            <li><a href="social-media-marketing.html">SMM</a></li>
-            <li><a href="app-store-optimization.html">ASO</a></li>
-            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
-                    <li><a href="careers.html">Careers</a></li>
+                    <!--<li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>-->
                 </ul>
             </div>
 
         </div>
-    </header>    <script>
+    </header>
+    <script>
         document.addEventListener('DOMContentLoaded', function () {
             const dropdownToggle = document.getElementById('dropdownToggle');
             const dropdownMenu = document.getElementById('dropdownMenu');
@@ -860,7 +881,7 @@
                                 <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
                                 </span>
-                                <input type="text" class="form-control" placeholder="Your Name" required>
+                                <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
                             </div>
                         </div>
                         <div class="row g-3">
@@ -869,7 +890,7 @@
                                     <span class="input-group-text">
                                         <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
                                     </span>
-                                    <input type="tel" class="form-control" placeholder="Enter Phone" required>
+                                    <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
                                 </div>
                             </div>
                             <div class="col-md-6">
@@ -877,15 +898,15 @@
                                     <span class="input-group-text">
                                         <img src="img/digiproducts_services/email.svg" alt="Email Icon">
                                     </span>
-                                    <input type="email" class="form-control" placeholder="Enter Email" required>
+                                    <input type="email" class="form-control" placeholder="Enter Email" id="EmailAddressID" required>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-3">
-                            <textarea class="form-control" rows="4" placeholder="Type something..." required></textarea>
+                            <textarea class="form-control" rows="4" placeholder="Type something..." id="MessageID" required></textarea>
                         </div>
                         <div class="mt-4 text-center">
-                            <button type="submit" class="btn-custom w-100">
+                            <button type="submit" class="btn-custom w-100" onclick="Save()">
                                 <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
                             </button>
                         </div>
@@ -1281,6 +1302,51 @@
 
         </div>
     </footer>
+    <script>
+        function Save() {
+            if (document.getElementById('FirstNameID').value == '') {
+                swal('Please Enter First Name.');
+            }
+            else if (document.getElementById('EmailAddressID').value == '') {
+                swal('Please Enter EmailID');
+            }
+            else if (document.getElementById('phonenumber').value == '') {
+                swal('Please Enter Phone number');
+            }
+            else if (document.getElementById('MessageID').value == '') {
+                swal('Please Enter Message');
+            }
+            else {
+                var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                var isemailID = document.getElementById("EmailAddressID").value;
+                if (reg.test(isemailID) == false) {
+                    swal('Please enter a valid email.');
+                }
+                else {
+                    $.post("https://103.12.1.103/EcoworkxAPI/Master/SendMailcomman",
+                        {
+                            "emailto": "sekhar.amazeinc@gmail.com",
+                            "emailsubject": "ENQUIRY FROM WEBSITE",
+                            "FromEmail": "mauly@amazeinc.in",
+                            "ContentType": "text/html",
+                            "emailbody": 'The below has enquired on Amazeone USA Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                                '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
+                                '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
+                                '<b>Message : </b>' + document.getElementById("MessageID").value
+                        },
+                        function (data, status) {
+                            swal('Thank you. Our team will get back to you soon.');
+                            document.getElementById("FirstNameID").value = '';
+                            document.getElementById("EmailAddressID").value = '';
+                            document.getElementById("MessageID").value = '';
+                            document.getElementById("phonenumber").value = '';
+
+                        });
+                }
+            }
+        }
+    </script>
+
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const d = new Date();
