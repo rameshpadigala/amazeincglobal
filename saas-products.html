@@ -37,38 +37,88 @@
             margin: 0 auto;
         }
 
+        .middiv {
+            display: flex;
+            padding: 30px;
+        }
+
         .maincontainer {
             background-color: #2E3C4E;
-            border-radius: 15px;
-            width: 60%;
+            border-radius: 30px;
+            width: 65%;
             height: 50vh;
             margin: 2% auto;
-            padding: 30px;
             display: flex;
             align-items: center;
-            justify-content: center;
+            justify-content: space-between;
+            overflow: hidden;
         }
 
         .containercard {
             color: #fff;
-            text-align: left;
+            flex: 1;
         }
 
-            .containercard img {
-                width: 100%;
+            .containercard h3 {
+                font-size: 2rem;
+                font-weight: bold;
             }
+
+
+        .learn-more {
+            color: #A2C418;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 20px;
+            float:right
+        }
+
+            .learn-more::after {
+                content: '\2192';
+                margin-left: 8px;
+                text-decoration:none;
+            }
+
+        .image-container {
+            flex: 1;
+            max-width: 350px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+            .image-container img {
+                width: 88%;
+                margin-left: -16px;
+                height: auto;
+                object-fit: cover;
+                border-radius: 15px;
+            }
+
+        @media screen and (max-width: 768px) {
+            .maincontainer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image-container {
+                max-width: 100%;
+            }
+
+            .containercard {
+                text-align: center;
+            }
+        }
 
         .marquee-container {
             width: 100%;
             max-width: 250px;
-            height: 40vh;
+             height: 40vh; 
             max-height: 500px;
             overflow: hidden;
             background-color: #2E3C4E;
             border-radius: 30px;
             padding: 10px;
             display: flex;
-            align-items: center;
             justify-content: center;
         }
 
@@ -97,15 +147,15 @@
         .card {
             display: flex;
             width: 100%;
-            padding: 2%;
+            padding: 10px;
             border-radius: 12px;
-            margin-top: 5%;
             box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
             text-align: center;
             background-color: white;
             flex-direction: row;
-            justify-content: space-evenly;
+            justify-content: center;
             align-items: center;
+            gap: 40px;
         }
 
             .card img {
@@ -119,32 +169,23 @@
             align-items: center;
             background-color: #2E3C4E;
             border-radius: 30px;
-            width: 30%;
+            width: 20%;
             min-width: 200px;
             padding: 2%;
             margin: 2%;
         }
 
+
+
         @media screen and (max-width: 1024px) {
             .maincontainer {
                 width: 80%;
-                height: auto;
-                padding: 15px;
-            }
-
-            .marquee-container {
-                max-width: 200px;
-                height: 50vh;
+                padding: 20px;
             }
 
             .cardbox {
                 width: 40%;
                 min-width: 180px;
-            }
-
-            .card {
-                width: 90%;
-                padding: 6%;
             }
         }
 
@@ -156,34 +197,24 @@
 
             .maincontainer {
                 width: 90%;
-                text-align: center;
                 padding: 15px;
-            }
-
-            .containercard {
                 text-align: center;
             }
 
-                .containercard img {
-                    max-width: 80px;
-                    margin-bottom: 10px;
-                }
+            .containercard img {
+                max-width: 80px;
+            }
 
             .cardbox {
                 width: 80%;
                 min-width: 160px;
             }
 
-            .marquee-container {
-                max-width: 180px;
-                height: 40vh;
-            }
-
             .card {
                 flex-direction: column;
-                text-align: center;
             }
         }
+
         .imgbackground {
             background-color: #2E3C4E;
             color: #fff;
@@ -975,27 +1006,130 @@
                 </div>
             </div>
         </div>
+
         <div class="middiv">
-            <div class="row">
-                <div class="col-lg-8 maincontainer">
-                    <div class="containercard">
-                        <div class="row">
-                            <div class="col-lg-4">
-                                <img src="img/products/officeimg.svg" />
-                            </div>
-                            <div class="col-lg-8">
-                                <h3>digiOffice</h3>
-                                <label>
-                                    digiOffice applications are built to tackle the
-                                    most complex business challenges, streamlining
-                                    daily HR processes, enhancing employee
-                                    interactions, and delivering actionable insights.
-                                </label>
-                            </div>
+            <div class="maincontainer">
+                <div class="image-container">
+                    <img id="descImg" src="img/products/officeimg.svg" alt="digiOffice" />
+                </div>
+                <div class="containercard" id="descriptionBox">
+                    <h3 id="descTitle">digiOffice</h3>
+                    <label class="mt-4" id="descText">
+                        digiOffice applications are built to tackle the most complex business challenges,
+                        streamlining daily HR processes, enhancing employee interactions,
+                        and delivering actionable insights.
+                    </label>
+                    <a href="digioffice.html" id="link" class="learn-more mt-5 me-5">Learn more</a>
+                </div>
+            </div>
+
+            <div class="cardbox">
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <div class="card"
+                             data-title="digiClinic"
+                             data-img="img/products/clinicimg.svg"
+                             data-description=" digiOffice applications are built to tackle the most complex business challenges,
+                                                streamlining daily HR processes, enhancing employee interactions,
+                                                and delivering actionable insights."
+                             data-link="digiclinic.html">
+                            <img src="img/products/digiClinic.svg" />
+                            <label>digiClinic</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiOffice"
+                             data-img="img/products/officeimg.svg"
+                             data-description="digiOffice applications are built to tackle the most complex business challenges, 
+                             streamlining daily HR processes, enhancing employee interactions, and delivering actionable insights."
+                             data-link="digioffice.html">
+                            <img src="img/products/digiOffice.svg" />
+                            <label>digiOffice</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiFMS"
+                             data-img="img/products/fmsimg.svg"
+                             data-description="digiFMS helps manage facilities and services efficiently, optimizing resources."
+                             data-link="digifms.html">
+                            <img src="img/products/digiFMS.svg" />
+                            <label>digiFMS</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiCMS"
+                             data-img="img/products/cmsimg.svg"
+                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-link="digicms.html">
+                            <img src="img/products/digiCMS.svg" />
+                            <label>digiCMS</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiCRM"
+                             data-img="img/products/crmimg.svg"
+                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-link="digicrm.html">
+                            <img src="img/products/digiCRM.svg" />
+                            <label>digiCRM</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiHospital"
+                             data-img="img/products/hospitalimg.svg"
+                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-link="digihospital.html">
+                            <img src="img/products/digiHospital.svg" />
+                            <label>digiHospital</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiLMS"
+                             data-img="img/products/digiCMS.svg"
+                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-link="digilmp.html">
+                            <img src="img/products/digiLMP.svg" />
+                            <label>digiLMS</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiPM"
+                             data-img="img/products/pmimg.svg"
+                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-link="digipm.html">
+                            <img src="img/products/digiPM.svg" />
+                            <label>digiPM</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiSchool"
+                             data-img="img/products/schoolimg.svg"
+                             data-description="digiCMS simplifies content management with user-friendly tools and automation."
+                             data-link="digischool.html">
+                            <img src="img/products/digiSchool.svg" />
+                            <label>digiSchool</label>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4 cardbox">
+            </div>
+        </div>
+
+
+
+        <!--<div class="middiv">
+            <div class="row">
+                <div class="maincontainer">
+                    <div class="containercard">
+                        <div class="image-container">
+                            <img src="img/products/officeimg.svg" alt="digiOffice" />
+                        </div>
+                        <div class="containercard">
+                            <h3>digiOffice</h3>
+                            <label>
+                                digiOffice applications are built to tackle the most complex business challenges,
+                                streamlining daily HR processes, enhancing employee interactions,
+                                and delivering actionable insights.
+                            </label>
+                            <a href="#" class="learn-more">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="cardbox">
                     <div class="marquee-container">
                         <div class="marquee-content">
                             <div class="card"><img src="img/products/digiClinic.svg" /><label>digiClinic</label></div>
@@ -1011,9 +1145,7 @@
                     </div>
                 </div>
             </div>
-        </div>
-
-
+        </div>-->
         <!--<div class="container-fluid" style="background-color: #2E3C4E">
             <div class="container">
                 <div class="card">
@@ -1170,6 +1302,26 @@
 
         </div>
     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const cards = document.querySelectorAll(".card");
+
+            cards.forEach(card => {
+                card.addEventListener("click", function () {
+                    const title = this.getAttribute("data-title");
+                    const imgSrc = this.getAttribute("data-img");
+                    const description = this.getAttribute("data-description");
+                    const link = this.getAttribute("data-link");
+
+                    document.getElementById("descTitle").innerText = title;
+                    document.getElementById("descImg").src = imgSrc;
+                    document.getElementById("descText").innerText = description;
+                    document.getElementById("link").href = link;
+                });
+            });
+        });
+    </script>
+
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const d = new Date();
