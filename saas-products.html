@@ -46,7 +46,7 @@
             background-color: #2E3C4E;
             border-radius: 30px;
             width: 65%;
-            height: 50vh;
+            height: 70vh;
             margin: 2% auto;
             display: flex;
             align-items: center;
@@ -105,7 +105,7 @@
 
             .image-container img {
                 width: 88%;
-                margin-left: -16px;
+                /*margin-left: -16px;*/
                 height: auto;
                 object-fit: cover;
                 border-radius: 15px;
@@ -125,24 +125,10 @@
                 text-align: center;
             }
         }
-
-      /*  .marquee-container {
-            width: 100%;
-            max-width: 250px;
-             height: 40vh; 
-            max-height: 500px;
-            overflow: hidden;
-            background-color: #2E3C4E;
-            border-radius: 30px;
-            padding: 10px;
-            display: flex;
-            justify-content: center;
-        }*/
         .marquee-container {
             width: 100%;
             max-width: 250px;
-            height: 40vh; /* Adjust based on your layout */
-            max-height: 500px;
+            height: 60vh; 
             overflow: hidden;
             background-color: #2E3C4E;
             border-radius: 30px;
@@ -190,7 +176,7 @@
             flex-direction: row;
             justify-content: center;
             align-items: center;
-            gap: 40px;
+            gap: 20px;
         }
 
             .card img {
@@ -225,11 +211,29 @@
         }
 
         @media screen and (max-width: 768px) {
+            .marquee-container:hover:not(:active) .marquee-content {
+                animation-play-state: paused;
+            }
+            .marquee-container {
+                width: 100%;
+                max-width: 250px;
+                height: 40vh;
+                overflow: hidden;
+                background-color: #2E3C4E;
+                border-radius: 30px;
+                padding: 10px;
+                display: flex;
+                justify-content: center;
+                position: relative;
+            }
             .middiv .row {
                 flex-direction: column;
                 align-items: center;
             }
-
+            .middiv {
+                padding: 5px;
+                display:block;
+            }
             .maincontainer {
                 width: 90%;
                 padding: 15px;
@@ -241,12 +245,17 @@
             }
 
             .cardbox {
-                width: 80%;
+                width: 90%;
                 min-width: 160px;
+                margin-left:20px;
             }
 
             .card {
-                flex-direction: column;
+                flex-direction: row;
+                width: 100%;
+                gap: 40px;
+                display: flex;
+                margin-left: 0px !important;
             }
         }
 
@@ -900,7 +909,7 @@
                                             <img src="img/services/digital marketing.svg" />
                                         </div>
                                         <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
                                             <ul class="listmenu">
                                                 <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
                                                 <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
@@ -981,7 +990,7 @@
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
                         <li><a href="social-media-optimization.html">SMO</a></li>
                         <li><a href="social-media-marketing.html">SMM</a></li>
@@ -1049,7 +1058,7 @@
                 </div>
                 <div class="containercard" id="descriptionBox">
                     <h3 id="descTitle">digiOffice</h3>
-                    <label class="mt-4 me-5" id="descText">
+                    <label class="mt-4" id="descText">
                         A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform.
                     </label>
                     <a href="digioffice.html" id="link" class="learn-more mt-5 me-5">Learn more</a>
@@ -1059,7 +1068,7 @@
             <div class="cardbox">
                 <div class="marquee-container">
                     <div class="marquee-content">
-                        <div class="card"
+                        <div class="card mt-4"
                              data-title="digiClinic"
                              data-img="img/products/clinicimg.svg"
                              data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
@@ -1107,7 +1116,7 @@
                              data-img="img/products/hospitalimg.svg"
                              data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
                              data-link="digihospital.html">
-                            <img src="img/products/digiHospital.svg" />
+                            <img src="img/products/digiHospital.svg" class="ms-4"/>
                             <label>digiHospital</label>
                         </div>
                         <div class="card"
@@ -1121,7 +1130,7 @@
                         <div class="card"
                              data-title="digiPM"
                              data-img="img/products/pmimg.svg"
-                             data-description="Digital Property Management Software for Real Estate companies to digitally market their properties."
+                             data-description="digital Property Management Software for Real Estate companies to digitally market their properties."
                              data-link="digipm.html">
                             <img src="img/products/digiPM.svg" />
                             <label>digiPM</label>
@@ -1138,103 +1147,6 @@
                 </div>
             </div>
         </div>
-
-
-
-        <!--<div class="middiv">
-            <div class="row">
-                <div class="maincontainer">
-                    <div class="containercard">
-                        <div class="image-container">
-                            <img src="img/products/officeimg.svg" alt="digiOffice" />
-                        </div>
-                        <div class="containercard">
-                            <h3>digiOffice</h3>
-                            <label>
-                                digiOffice applications are built to tackle the most complex business challenges,
-                                streamlining daily HR processes, enhancing employee interactions,
-                                and delivering actionable insights.
-                            </label>
-                            <a href="#" class="learn-more">Learn more</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="cardbox">
-                    <div class="marquee-container">
-                        <div class="marquee-content">
-                            <div class="card"><img src="img/products/digiClinic.svg" /><label>digiClinic</label></div>
-                            <div class="card"><img src="img/products/digiOffice.svg" /><label>digiOffice</label></div>
-                            <div class="card"><img src="img/products/digiFMS.svg" /><label>digiFMS</label></div>
-                            <div class="card"><img src="img/products/digiCMS.svg" /><label>digiCMS</label></div>
-                            <div class="card"><img src="img/products/digiCRM.svg" /><label>digiCRM</label></div>
-                            <div class="card"><img src="img/products/digiHospital.svg" /><label>digiHospital</label></div>
-                            <div class="card"><img src="img/products/digiLMP.svg" /><label>digiLMP</label></div>
-                            <div class="card"><img src="img/products/digiPM.svg" /><label>digiPM</label></div>
-                            <div class="card"><img src="img/products/digiSchool.svg" /><label>digiSchool</label></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>-->
-        <!--<div class="container-fluid" style="background-color: #2E3C4E">
-            <div class="container">
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiFMS.svg"></div>
-                    <div class="title">digiFMS</div>
-                    <div class="description">Software solution for property management</div>
-                    <a href="digifms.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiOffice.svg"></div>
-                    <div class="title">digiOffice</div>
-                    <div class="description">digiOffice seamless HR-related operations</div>
-                    <a href="digioffice.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiClinic.svg"></div>
-                    <div class="title">digiClinic</div>
-                    <div class="description">Facility Management Software</div>
-                    <a href="digiclinic.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiCMS.svg"></div>
-                    <div class="title">digiCMS</div>
-                    <div class="description">Software solution for construction companies</div>
-                    <a href="digicms.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiSchool.svg"></div>
-                    <div class="title">digiSchool</div>
-                    <div class="description">Manage seamless school operations</div>
-                    <a href="digischool.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiLMS.svg"></div>
-                    <div class="title">digiLMS</div>
-                    <div class="description">Seamless learning management software</div>
-                    <a href="digilmp.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiPM.svg"></div>
-                    <div class="title">digiPM</div>
-                    <div class="description">digiPM to digitally manage properties</div>
-                    <a href="digipm.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiHospital.svg"></div>
-                    <div class="title">digiHospital</div>
-                    <div class="description">Bridging gap between doctors & patients.</div>
-                    <a href="digihospital.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiCRM.svg"></div>
-                    <div class="title">digiCRM</div>
-                    <div class="description">Versatile cloud-based lead management software</div>
-                    <a href="digiCRM.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-            </div>
-
-        </div>-->
         <div class="stats-section">
             <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
             <h2>Help Business Grow Faster than Ever</h2>
@@ -1302,7 +1214,7 @@
                     <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
                     <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                     <li><a href="web-app-development-usa.html">Web App Development</a></li>
-                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                    <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
                 </ul>
             </div>
 
@@ -1337,8 +1249,6 @@
             const marqueeContent = document.querySelector(".marquee-content");
             const marqueeWrapper = document.createElement("div");
             marqueeWrapper.classList.add("marquee-wrapper");
-
-            // Duplicate content for a seamless loop
             const clone = marqueeContent.cloneNode(true);
             marqueeWrapper.appendChild(marqueeContent);
             marqueeWrapper.appendChild(clone);
