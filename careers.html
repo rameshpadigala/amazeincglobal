@@ -7,7 +7,7 @@
     <meta content="amaze one careers, careers at amaze one , amaze one job openings, job vacancies at amaze one " name="keywords">
     <meta content="Explore exciting career opportunities at Amaze One. Join our team and apply for jobs to be a part of our innovative and dynamic workforce." name="description">
     <link rel="canonical" href="https://www.amazeone.co/careers.html" />
-    <link href="img/common/favicon.png" rel="icon">
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
@@ -139,14 +139,15 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-            /*max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -158,29 +159,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -189,73 +192,70 @@
                     text-decoration: none;
                 }
 
-
-
         .footer-bottom {
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            padding: 20px 0;
+            padding: 1px 0;
             border-top: 1px solid #ddd;
             text-align: center;
-            gap: 10px;
+            gap: 20px;
         }
-
-            .footer-bottom .social-icons {
-                display: flex;
-                gap: 20px;
-                align-items: center;
-            }
 
         .footer-txt {
             font-size: 12px;
-            text-align: center;
             color: #476D9D;
             text-decoration: none;
-            margin-top: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        @media (min-width: 1025px) {
+            .footer-container {
+                display: flex;
+                align-items: flex-start;
+            }
+
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
         }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                /*text-align: center;*/
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                flex-direction: row;
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -287,22 +287,7 @@
             }
         }
 
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
-            }
-        }
+         
 
         .submibtn {
             background-color: #476D9D;
@@ -747,7 +732,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -40rem;
+            right: -50rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -935,7 +920,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -984,7 +969,7 @@
                                             <img src="img/services/digital marketing.svg" />
                                         </div>
                                         <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
                                             <ul class="listmenu">
                                                 <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
                                                 <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
@@ -998,9 +983,9 @@
                             </div>
                         </div>
                     </div>
-                    <!--<a href="careers.html">Careers</a>
+                    <a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>-->
+                    <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
@@ -1065,18 +1050,18 @@
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-            <li><a href="social-media-optimization.html">SMO</a></li>
-            <li><a href="social-media-marketing.html">SMM</a></li>
-            <li><a href="app-store-optimization.html">ASO</a></li>
-            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
-                    <!--<li><a href="careers.html">Careers</a></li>
+                    <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>-->
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
@@ -1255,8 +1240,8 @@
     <footer>
         <div class="footer-container">
             <div class="footer-logo">
-                <img src="img/common/logo.png" alt="AmazeOne Logo">
-                <p>AmazeOne is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+                <img src="img/common/logo.png" alt="Amaze One Logo">
+                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
             </div>
 
             <div class="footer-links">
@@ -1293,15 +1278,16 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  AmazeOne All rights reserved.</span>
+                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
-
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <script>

@@ -7,7 +7,7 @@
     <meta content="software as a service products, saas products, saas product development services, saas software products, selling saas products, best saas products" name="keywords">
     <meta content="Unlock innovation with Amaze One's SaaS products in the USA. Explore cutting-edge software solutions to boost your business efficiency and growth." name="description">
     <link rel="canonical" href="https://www.amazeone.co/saas-products.html" />
-    <link href="img/common/favicon.png" rel="icon">
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -46,7 +46,7 @@
             background-color: #2E3C4E;
             border-radius: 30px;
             width: 65%;
-            height: 50vh;
+            height: 70vh;
             margin: 2% auto;
             display: flex;
             align-items: center;
@@ -105,7 +105,7 @@
 
             .image-container img {
                 width: 88%;
-                margin-left: -16px;
+                /*margin-left: -16px;*/
                 height: auto;
                 object-fit: cover;
                 border-radius: 15px;
@@ -125,24 +125,10 @@
                 text-align: center;
             }
         }
-
-      /*  .marquee-container {
-            width: 100%;
-            max-width: 250px;
-             height: 40vh; 
-            max-height: 500px;
-            overflow: hidden;
-            background-color: #2E3C4E;
-            border-radius: 30px;
-            padding: 10px;
-            display: flex;
-            justify-content: center;
-        }*/
         .marquee-container {
             width: 100%;
             max-width: 250px;
-            height: 40vh; /* Adjust based on your layout */
-            max-height: 500px;
+            height: 60vh; 
             overflow: hidden;
             background-color: #2E3C4E;
             border-radius: 30px;
@@ -190,7 +176,7 @@
             flex-direction: row;
             justify-content: center;
             align-items: center;
-            gap: 40px;
+            gap: 20px;
         }
 
             .card img {
@@ -225,11 +211,29 @@
         }
 
         @media screen and (max-width: 768px) {
+            .marquee-container:hover:not(:active) .marquee-content {
+                animation-play-state: paused;
+            }
+            .marquee-container {
+                width: 100%;
+                max-width: 250px;
+                height: 40vh;
+                overflow: hidden;
+                background-color: #2E3C4E;
+                border-radius: 30px;
+                padding: 10px;
+                display: flex;
+                justify-content: center;
+                position: relative;
+            }
             .middiv .row {
                 flex-direction: column;
                 align-items: center;
             }
-
+            .middiv {
+                padding: 5px;
+                display:block;
+            }
             .maincontainer {
                 width: 90%;
                 padding: 15px;
@@ -241,12 +245,17 @@
             }
 
             .cardbox {
-                width: 80%;
+                width: 90%;
                 min-width: 160px;
+                margin-left:20px;
             }
 
             .card {
-                flex-direction: column;
+                flex-direction: row;
+                width: 100%;
+                gap: 40px;
+                display: flex;
+                margin-left: 0px !important;
             }
         }
 
@@ -339,7 +348,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -40rem;
+            right: -50rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -567,14 +576,15 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-            /*  max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -586,29 +596,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -617,74 +629,70 @@
                     text-decoration: none;
                 }
 
-
-
-
         .footer-bottom {
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            padding: 20px 0;
+            padding: 1px 0;
             border-top: 1px solid #ddd;
             text-align: center;
-            gap: 10px;
+            gap: 20px;
         }
-
-            .footer-bottom .social-icons {
-                display: flex;
-                gap: 20px;
-                align-items: center;
-            }
 
         .footer-txt {
             font-size: 12px;
-            text-align: center;
             color: #476D9D;
             text-decoration: none;
-            margin-top: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        @media (min-width: 1025px) {
+            .footer-container {
+                display: flex;
+                align-items: flex-start;
+            }
+
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
         }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                /*text-align: center;*/
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                flex-direction: row;
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -713,23 +721,6 @@
 
             .showinmob {
                 display: none !important;
-            }
-        }
-
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
             }
         }
     </style>
@@ -851,7 +842,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -900,7 +891,7 @@
                                             <img src="img/services/digital marketing.svg" />
                                         </div>
                                         <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
                                             <ul class="listmenu">
                                                 <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
                                                 <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
@@ -914,9 +905,9 @@
                             </div>
                         </div>
                     </div>
-                    <!--<a href="careers.html">Careers</a>
-                <a href="reach-us.html">Reach us</a>
-                <a href="blogs.html">Blogs</a>-->
+                    <a href="careers.html">Careers</a>
+                    <a href="reach-us.html">Reach us</a>
+                    <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
@@ -981,12 +972,12 @@
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-                        <li><a href="social-media-optimization.html">SMO</a></li>
-                        <li><a href="social-media-marketing.html">SMM</a></li>
-                        <li><a href="app-store-optimization.html">ASO</a></li>
-                        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -1049,7 +1040,7 @@
                 </div>
                 <div class="containercard" id="descriptionBox">
                     <h3 id="descTitle">digiOffice</h3>
-                    <label class="mt-4 me-5" id="descText">
+                    <label class="mt-4" id="descText">
                         A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform.
                     </label>
                     <a href="digioffice.html" id="link" class="learn-more mt-5 me-5">Learn more</a>
@@ -1059,7 +1050,7 @@
             <div class="cardbox">
                 <div class="marquee-container">
                     <div class="marquee-content">
-                        <div class="card"
+                        <div class="card mt-4"
                              data-title="digiClinic"
                              data-img="img/products/clinicimg.svg"
                              data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
@@ -1107,7 +1098,7 @@
                              data-img="img/products/hospitalimg.svg"
                              data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
                              data-link="digihospital.html">
-                            <img src="img/products/digiHospital.svg" />
+                            <img src="img/products/digiHospital.svg" class="ms-4" />
                             <label>digiHospital</label>
                         </div>
                         <div class="card"
@@ -1121,7 +1112,7 @@
                         <div class="card"
                              data-title="digiPM"
                              data-img="img/products/pmimg.svg"
-                             data-description="Digital Property Management Software for Real Estate companies to digitally market their properties."
+                             data-description="digital Property Management Software for Real Estate companies to digitally market their properties."
                              data-link="digipm.html">
                             <img src="img/products/digiPM.svg" />
                             <label>digiPM</label>
@@ -1138,103 +1129,6 @@
                 </div>
             </div>
         </div>
-
-
-
-        <!--<div class="middiv">
-            <div class="row">
-                <div class="maincontainer">
-                    <div class="containercard">
-                        <div class="image-container">
-                            <img src="img/products/officeimg.svg" alt="digiOffice" />
-                        </div>
-                        <div class="containercard">
-                            <h3>digiOffice</h3>
-                            <label>
-                                digiOffice applications are built to tackle the most complex business challenges,
-                                streamlining daily HR processes, enhancing employee interactions,
-                                and delivering actionable insights.
-                            </label>
-                            <a href="#" class="learn-more">Learn more</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="cardbox">
-                    <div class="marquee-container">
-                        <div class="marquee-content">
-                            <div class="card"><img src="img/products/digiClinic.svg" /><label>digiClinic</label></div>
-                            <div class="card"><img src="img/products/digiOffice.svg" /><label>digiOffice</label></div>
-                            <div class="card"><img src="img/products/digiFMS.svg" /><label>digiFMS</label></div>
-                            <div class="card"><img src="img/products/digiCMS.svg" /><label>digiCMS</label></div>
-                            <div class="card"><img src="img/products/digiCRM.svg" /><label>digiCRM</label></div>
-                            <div class="card"><img src="img/products/digiHospital.svg" /><label>digiHospital</label></div>
-                            <div class="card"><img src="img/products/digiLMP.svg" /><label>digiLMP</label></div>
-                            <div class="card"><img src="img/products/digiPM.svg" /><label>digiPM</label></div>
-                            <div class="card"><img src="img/products/digiSchool.svg" /><label>digiSchool</label></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>-->
-        <!--<div class="container-fluid" style="background-color: #2E3C4E">
-            <div class="container">
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiFMS.svg"></div>
-                    <div class="title">digiFMS</div>
-                    <div class="description">Software solution for property management</div>
-                    <a href="digifms.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiOffice.svg"></div>
-                    <div class="title">digiOffice</div>
-                    <div class="description">digiOffice seamless HR-related operations</div>
-                    <a href="digioffice.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiClinic.svg"></div>
-                    <div class="title">digiClinic</div>
-                    <div class="description">Facility Management Software</div>
-                    <a href="digiclinic.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiCMS.svg"></div>
-                    <div class="title">digiCMS</div>
-                    <div class="description">Software solution for construction companies</div>
-                    <a href="digicms.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiSchool.svg"></div>
-                    <div class="title">digiSchool</div>
-                    <div class="description">Manage seamless school operations</div>
-                    <a href="digischool.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiLMS.svg"></div>
-                    <div class="title">digiLMS</div>
-                    <div class="description">Seamless learning management software</div>
-                    <a href="digilmp.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiPM.svg"></div>
-                    <div class="title">digiPM</div>
-                    <div class="description">digiPM to digitally manage properties</div>
-                    <a href="digipm.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiHospital.svg"></div>
-                    <div class="title">digiHospital</div>
-                    <div class="description">Bridging gap between doctors & patients.</div>
-                    <a href="digihospital.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-                <div class="card">
-                    <div class="icon"><img src="img/products/ic-digiCRM.svg"></div>
-                    <div class="title">digiCRM</div>
-                    <div class="description">Versatile cloud-based lead management software</div>
-                    <a href="digiCRM.html" class="link">Learn more <span class="arrow"><img src="img/products/arrow.png" /></span></a>
-                </div>
-            </div>
-
-        </div>-->
         <div class="stats-section">
             <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
             <h2>Help Business Grow Faster than Ever</h2>
@@ -1321,15 +1215,16 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
+                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
-
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <script>
@@ -1337,8 +1232,6 @@
             const marqueeContent = document.querySelector(".marquee-content");
             const marqueeWrapper = document.createElement("div");
             marqueeWrapper.classList.add("marquee-wrapper");
-
-            // Duplicate content for a seamless loop
             const clone = marqueeContent.cloneNode(true);
             marqueeWrapper.appendChild(marqueeContent);
             marqueeWrapper.appendChild(clone);
