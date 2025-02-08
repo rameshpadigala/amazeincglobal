@@ -78,19 +78,19 @@
         }
 
 
-
         .footer-container {
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-          /*  max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -102,29 +102,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -133,73 +135,70 @@
                     text-decoration: none;
                 }
 
+        .footer-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding: 1px 0;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            gap: 20px;
+        }
 
         .footer-txt {
             font-size: 12px;
-            text-align: center;
             color: #476D9D;
             text-decoration: none;
-            margin-top: 10px;
         }
 
-        .footer-bottom {
+        .social-icons {
             display: flex;
-            flex-direction: column;
+            gap: 15px;
             align-items: center;
-            padding: 20px 0;
-            border-top: 1px solid #ddd;
-            text-align: center;
-            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
-            .footer-bottom .social-icons {
+        @media (min-width: 1025px) {
+            .footer-container {
                 display: flex;
-                gap: 20px;
-                align-items: center;
+                align-items: flex-start;
             }
 
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+        }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                text-align: center;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                flex-direction: row;
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -1268,10 +1267,10 @@
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
-            <li><a href="social-media-optimization.html">SMO</a></li>
-            <li><a href="social-media-marketing.html">SMM</a></li>
-            <li><a href="app-store-optimization.html">ASO</a></li>
-            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
 
@@ -1366,7 +1365,7 @@
 
                 </div>
             </div>
-            <div class="col-1 d-none d-md-block" >
+            <div class="col-1 d-none d-md-block">
                 <img src="img/common/right-frame.png" />
             </div>
         </div>
@@ -1392,12 +1391,12 @@
                     </div>
                     <div class="numbers-card">
                         <span class="badge-img" style=" background-color: mediumaquamarine;">3</span>
-                       
-                            <label>Title & Bullet Optimization</label>
-                            <p>
-                                We measure and analyze the performance of your products and campaigns on E-commerce. This includes tracking data such as sales, search ranking, click-through rate, and customer behavior.
-                            </p>
-                         
+
+                        <label>Title & Bullet Optimization</label>
+                        <p>
+                            We measure and analyze the performance of your products and campaigns on E-commerce. This includes tracking data such as sales, search ranking, click-through rate, and customer behavior.
+                        </p>
+
 
                     </div>
                     <div class="numbers-card">
@@ -1518,15 +1517,16 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
+                <a href="#"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="#"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="#"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="#"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
-
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
