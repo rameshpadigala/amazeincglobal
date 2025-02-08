@@ -410,19 +410,19 @@
             width: 20px;
             height: 20px;
         }
-        /*footer*/
         .footer-container {
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-           /* max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -434,29 +434,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -465,74 +467,70 @@
                     text-decoration: none;
                 }
 
-
-
-
         .footer-bottom {
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            padding: 20px 0;
+            padding: 1px 0;
             border-top: 1px solid #ddd;
             text-align: center;
-            gap: 10px;
+            gap: 20px;
         }
-
-            .footer-bottom .social-icons {
-                display: flex;
-                gap: 20px;
-                align-items: center;
-            }
 
         .footer-txt {
             font-size: 12px;
-            text-align: center;
             color: #476D9D;
             text-decoration: none;
-            margin-top: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        @media (min-width: 1025px) {
+            .footer-container {
+                display: flex;
+                align-items: flex-start;
+            }
+
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
         }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                text-align: center;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                flex-direction: row;
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -564,22 +562,7 @@
             }
         }
 
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
-            }
-        }
+       
     </style>
 </head>
 <body>
@@ -1047,27 +1030,27 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>College Notifications</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Online Classes</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Online Exam</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Activities</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Digital Library</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Class Progress</label>
                                     </div>
                                 </div>
@@ -1091,19 +1074,19 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Concessions/Discounts</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Fee Alerts for dues/payments</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Fee Receipts / Chalan</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center" style="text-align: start;">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Multi-Level Reporting-Student-wise, Campus-wise, Class-wise</label>
                                     </div>
                                 </div>
@@ -1111,19 +1094,19 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row" style="color:#fff">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Rent Payments</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Rent Receipts</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Property Management Staff Lookup</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Vacation Notice</label>
                                     </div>
                                 </div>
@@ -1147,31 +1130,31 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Vacancies openings and Recruitment</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Staff profile</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Staff attendance & Leaves</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Salary management</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Staff Time Table</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Lesson planning</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Substitute Lecturers</label>
                                     </div>
                                 </div>
@@ -1179,23 +1162,23 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Appraisal Management</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Student Attendance</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Class progress</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Courses, Syllabus</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Class Timings</label>
                                     </div>
                                 </div>
@@ -1219,15 +1202,15 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Performance of Staff</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Performance of Students</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Fee Collection, Due analysis</label>
                                     </div>
                                 </div>
@@ -1235,15 +1218,15 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row" style="color:#fff">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Control over Concessions</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Admissions performance analysis</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>MIS reports</label>
                                     </div>
                                 </div>
@@ -1267,15 +1250,15 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Exam Time Table</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Marks, Scores Graphical Analysis</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Competitive Exams</label>
                                     </div>
                                 </div>
@@ -1299,15 +1282,15 @@
                             <div class="col-lg-6 col-12">
                                 <div class="row">
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Books, Magazines</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Accessions register</label>
                                     </div>
                                     <div class="col-12 d-flex align-items-center">
-                                        <img src="img/Digiproducts_services/correct.svg" class="me-2"/>
+                                        <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                         <label>Library Issue/Return transactions</label>
                                     </div>
                                 </div>
@@ -1359,34 +1342,35 @@
                     <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
                     <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                     <li><a href="web-app-development-usa.html">Web App Development</a></li>
-                    <li><a href="Digital-marketing-usa.html">Digital Marketing</a></li>
+                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Products</h3>
                 <ul>
-                    <li><a href="Digifms.html">DigiFMS</a></li>
-                    <li><a href="Digicms.html">DigiCMS</a></li>
-                    <li><a href="Digipm.html">DigiPM</a></li>
-                    <li><a href="Digioffice.html">DigiOffice</a></li>
-                    <li><a href="Digilmp.html">digiLMS</a></li>
-                    <li><a href="Digihospital.html">DigiHospital</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digipm.html">digiPM</a></li>
+                    <li><a href="digioffice.html">digiOffice</a></li>
+                    <li><a href="digilmp.html">digiLMS</a></li>
+                    <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
+                <a href="#"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="#"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="#"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="#"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
-
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <script>
