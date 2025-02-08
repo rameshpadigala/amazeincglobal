@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Best Construction Management Software | DigiCMS | AmazeOne</title>
+    <title>Best Construction Management Software | digiCMS | AmazeOne</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="construction project management, construction management software, construction and project management, construction project management software, real estate software" name="keywords">
     <meta content="Transform your construction projects with digiCMS by Amaze One, your ultimate solution for the best construction management software." name="description">
-    <link rel="canonical" href="https://www.amazeone.co/digicms.html" />
-    <link href="img/common/favicon.png" rel="icon">
+    <link rel="canonical" href="https://www.amazeone.co/digiCMS.html" />
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -167,7 +167,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -40rem;
+            right: -50rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -205,6 +205,16 @@
                 display: block !important;
             }
 
+
+            .submibtn {
+                float: none !important;
+            }
+            .boxcontainer {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
             .subbox {
                 display: flex;
                 flex-direction: column;
@@ -350,7 +360,7 @@
 
         .container-fluid {
             background-size: cover;
-            background-image: url('img/digiproducts_services/digicms background.png');
+            background-image: url('img/Digiproducts_services/digiCMS background.png');
             margin-top: -8%;
         }
 
@@ -447,19 +457,19 @@
             width: 20px;
             height: 20px;
         }
-        /*footer*/
         .footer-container {
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-            /*max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -471,29 +481,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -502,74 +514,70 @@
                     text-decoration: none;
                 }
 
-
-
-
         .footer-bottom {
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            padding: 20px 0;
+            padding: 1px 0;
             border-top: 1px solid #ddd;
             text-align: center;
-            gap: 10px;
+            gap: 20px;
         }
-
-            .footer-bottom .social-icons {
-                display: flex;
-                gap: 20px;
-                align-items: center;
-            }
 
         .footer-txt {
             font-size: 12px;
-            text-align: center;
             color: #476D9D;
             text-decoration: none;
-            margin-top: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        @media (min-width: 1025px) {
+            .footer-container {
+                display: flex;
+                align-items: flex-start;
+            }
+
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
         }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                /*text-align: center;*/
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                flex-direction: row;
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -601,22 +609,7 @@
             }
         }
 
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
-            }
-        }
+         
     </style>
 </head>
 <body>
@@ -643,28 +636,28 @@
                                         <div class="col-lg-4">
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiOffice.svg" />
+                                                    <img src="img/products/ic-DigiOffice.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h5><a href="digioffice.html">digiOffice</a></h5>
+                                                    <h5><a href="Digioffice.html">DigiOffice</a></h5>
                                                     <label>Office Management Software</label>
                                                 </div>
                                             </div>
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiPM.svg" />
+                                                    <img src="img/products/ic-DigiPM.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digipm.html">digiPM</a></h4>
+                                                    <h4><a href="Digipm.html">DigiPM</a></h4>
                                                     <label>Property Management Software</label>
                                                 </div>
                                             </div>
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiClinic.svg" />
+                                                    <img src="img/products/ic-DigiClinic.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digiclinic.html">digiClinic</a></h4>
+                                                    <h4><a href="Digiclinic.html">DigiClinic</a></h4>
                                                     <label>Clinic Management Software</label>
                                                 </div>
                                             </div>
@@ -672,28 +665,28 @@
                                         <div class="col-lg-4">
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiFMS.svg" />
+                                                    <img src="img/products/ic-DigiFMS.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digifms.html">digiFMS</a></h4>
+                                                    <h4><a href="Digifms.html">DigiFMS</a></h4>
                                                     <label>Facility Management Software</label>
                                                 </div>
                                             </div>
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiSchool.svg" />
+                                                    <img src="img/products/ic-DigiSchool.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digischool.html">digiSchool</a></h4>
+                                                    <h4><a href="Digischool.html">DigiSchool</a></h4>
                                                     <label>School Management Software</label>
                                                 </div>
                                             </div>
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiLMP.svg" />
+                                                    <img src="img/products/ic-DigiLMP.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digilmp.html">digiLMS</a></h4>
+                                                    <h4><a href="Digilmp.html">DigiLMS</a></h4>
                                                     <label>Learning Management System</label>
                                                 </div>
                                             </div>
@@ -704,25 +697,25 @@
                                                     <img src="img/products/ic-digiCMS.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digicms.html">digiCMS</a></h4>
+                                                    <h4><a href="digiCMS.html">digiCMS</a></h4>
                                                     <label>Construction Management Software</label>
                                                 </div>
                                             </div>
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiHospital.svg" />
+                                                    <img src="img/products/ic-DigiHospital.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digihospital.html">digiHospital</a></h4>
+                                                    <h4><a href="Digihospital.html">DigiHospital</a></h4>
                                                     <label>Hospital Management Software</label>
                                                 </div>
                                             </div>
                                             <div class="row">
                                                 <div class="col-lg-2">
-                                                    <img src="img/products/ic-digiCRM.svg" />
+                                                    <img src="img/products/ic-DigiCRM.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digicrm.html">digiCRM</a></h4>
+                                                    <h4><a href="Digicrm.html">DigiCRM</a></h4>
                                                     <label>Lead Management Software</label>
                                                 </div>
                                             </div>
@@ -736,7 +729,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -782,10 +775,10 @@
                                 <div class="col-lg-3 mt-4">
                                     <div class="row">
                                         <div class="col-lg-2">
-                                            <img src="img/services/digital marketing.svg" />
+                                            <img src="img/services/Digital marketing.svg" />
                                         </div>
                                         <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <h4><a href="Digital-marketing-usa.html">Digital Marketing</a></h4>
                                             <ul class="listmenu">
                                                 <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
                                                 <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
@@ -799,9 +792,9 @@
                             </div>
                         </div>
                     </div>
-                    <!--<a href="careers.html">Careers</a>
+                    <a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>-->
+                    <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
@@ -839,15 +832,15 @@
                         </div>
 
                         <ul id="Products-menu" class="dropdown-submenu" style="display:none;">
-                            <li><a href="digioffice.html">digiOffice</a></li>
-                            <li><a href="digifms.html">digiFMS</a></li>
-                            <li><a href="digicms.html">digiCMS</a></li>
-                            <li><a href="digipm.html">digiPM</a></li>
-                            <li><a href="digischool.html">digiSchool</a></li>
-                            <li><a href="digihospital.html">digiHospital</a></li>
-                            <li><a href="digiclinic.html">digiClinic</a></li>
-                            <li><a href="digilmp.html">digiLMS</a></li>
-                            <li><a href="digicrm.html">digiCRM</a></li>
+                            <li><a href="Digioffice.html">DigiOffice</a></li>
+                            <li><a href="Digifms.html">DigiFMS</a></li>
+                            <li><a href="digiCMS.html">digiCMS</a></li>
+                            <li><a href="Digipm.html">DigiPM</a></li>
+                            <li><a href="Digischool.html">DigiSchool</a></li>
+                            <li><a href="Digihospital.html">DigiHospital</a></li>
+                            <li><a href="Digiclinic.html">DigiClinic</a></li>
+                            <li><a href="Digilmp.html">DigiLMS</a></li>
+                            <li><a href="Digicrm.html">DigiCRM</a></li>
                         </ul>
                     </li>
 
@@ -866,7 +859,7 @@
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <li><a href="Digital-marketing-usa.html">Digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
@@ -875,9 +868,9 @@
                         </ul>
                     </li>
 
-                    <!--<li><a href="careers.html">Careers</a></li>
+                    <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>-->
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
@@ -916,9 +909,8 @@
                 <div class="col-lg-5" style="margin-top:10%">
                     <label style="letter-spacing:2px">SOFTWARE SOLUTION FOR REAL ESTATE COMPANIES</label>
                     <h1 class="mt-2"><b>What is digiCMS?</b></h1>
-                    <h2>DigiCMS: Construction Management Software Solutions</h2>
+                    <h2>digiCMS: Construction Management Software Solutions</h2>
                     <label>
-                        digiCMS Construction Management Software.
                         digiCMS is a software solution for Real Estate companies to manage the construction process along with contractor’s management.
                     </label>
                 </div>
@@ -929,7 +921,7 @@
                         <div class="mb-3">
                             <div class="input-group">
                                 <span class="input-group-text">
-                                    <img src="img/digiproducts_services/name.svg" alt="Name Icon">
+                                    <img src="img/Digiproducts_services/name.svg" alt="Name Icon">
                                 </span>
                                 <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
                             </div>
@@ -938,7 +930,7 @@
                             <div class="col-md-6">
                                 <div class="input-group">
                                     <span class="input-group-text">
-                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                        <img src="img/Digiproducts_services/phone.svg" alt="Phone Icon">
                                     </span>
                                     <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
                                 </div>
@@ -946,7 +938,7 @@
                             <div class="col-md-6">
                                 <div class="input-group">
                                     <span class="input-group-text">
-                                        <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                        <img src="img/Digiproducts_services/email.svg" alt="Email Icon">
                                     </span>
                                     <input type="email" class="form-control" placeholder="Enter Email" id="EmailAddressID" required>
                                 </div>
@@ -971,24 +963,48 @@
                 <img src="img/about-us/aboutus-logo 1.png" />
             </marquee>
         </div>
-        <div class="container" style="background-color: #476D9D; border-radius: 0px 0px 70px 70px; width: 75%; padding: 20px; ">
-            <div class="row" style="color:#fff">
-                <div class="col-lg-3">
-                    <img src="img/digiproducts_services/digioffice 1.png" />
+        <div class="showinweb">
+            <div class="container" style="background-color: #476D9D; border-radius: 0px 0px 70px 70px; width: 75%; padding: 20px; ">
+                <div class="row" style="color:#fff">
+                    <div class="col-lg-3">
+                        <img src="img/Digiproducts_services/Digioffice 1.png" />
+                    </div>
+                    <div class="col-lg-1"></div>
+                    <div class="col-lg-7">
+                        <h2><b>Build Better, Faster, and Smarter with digiCMS Construction Software</b></h2>
+                        <label class="mt-2" style="color:#fff">
+                            <b>
+                                digiCMS is a construction management software designed for real estate companies to streamline
+                                and optimize the construction process It allows developers to create contractors, assign them to projects, track progress in real-time, manage staff,
+                                communicate with contractors, clients, and Digitally manage the construction process.
+                            </b>
+                        </label>
+                        <button class="submibtn mt-3" type="button" style="float: inline-end; background: #A1BF36; color: white;">Know more</button>
+                    </div>
+                    <div class="col-lg-1"></div>
                 </div>
-                <div class="col-lg-1"></div>
-                <div class="col-lg-7">
-                    <h2><b>Build Better, Faster, and Smarter with DigiCMS Construction Software</b></h2>
-                    <label class="mt-2" style="color:#fff">
-                        <b>
-                            digiCMS is a construction management software designed for real estate companies to streamline
-                            and optimize the construction process It allows developers to create contractors, assign them to projects, track progress in real-time, manage staff,
-                            communicate with contractors, clients, and digitally manage the construction process.
-                        </b>
-                    </label>
-                    <button class="submibtn mt-3" type="button" style="float: inline-end; background: #A1BF36; color: white;">Know more</button>
+            </div>
+        </div>
+        <div class="showinmob">
+            <div class="boxcontainer" style="background-color: #476D9D; width: 105%; padding: 30px; ">
+                <div class="row" style="color:#fff">
+                    <div class="col-lg-3 ms-2">
+                        <img src="img/Digiproducts_services/Digioffice 1.png" />
+                    </div>
+                    <div class="col-lg-1"></div>
+                    <div class="col-lg-7">
+                        <h2><b>Build Better, Faster, and Smarter with digiCMS Construction Software</b></h2>
+                        <label class="mt-2" style="color:#fff">
+                            <b>
+                                digiCMS is a construction management software designed for real estate companies to streamline
+                                and optimize the construction process It allows developers to create contractors, assign them to projects, track progress in real-time, manage staff,
+                                communicate with contractors, clients, and Digitally manage the construction process.
+                            </b>
+                        </label>
+                        <button class="submibtn mt-3" type="button" style="float: inline-end; background: #A1BF36; color: white;">Know more</button>
+                    </div>
+                    <div class="col-lg-1"></div>
                 </div>
-                <div class="col-lg-1"></div>
             </div>
         </div>
         <div class="mt-3" style="text-align:center">
@@ -1000,28 +1016,28 @@
         <div class="container boxdiv mt-4">
             <div class="row">
                 <div class="col-lg-6 subbox">
-                    <img src="img/digiproducts_services/digifms icon1.svg" />
+                    <img src="img/Digiproducts_services/Digifms icon1.svg" />
                     <h3>Web App for Real Estate Company</h3>
                     <label>
                         Use the web application to create projects, create staff, create contractors, daily updates of work progress, payments and more
                     </label>
                 </div>
                 <div class="col-lg-6 subbox">
-                    <img src="img/digiproducts_services/digicms icon2.svg" />
+                    <img src="img/Digiproducts_services/digicms icon2.svg" />
                     <h3>Mobile App for Project Reviews</h3>
                     <label>
                         Real Estate company staff can view project details, get assigned for reviewing projects at site, upload photos and videos, generate daily reports.
                     </label>
                 </div>
                 <div class="col-lg-6 subbox">
-                    <img src="img/digiproducts_services/digicms icon3.svg" />
+                    <img src="img/Digiproducts_services/digicms icon3.svg" />
                     <h3>Web App for Contractors</h3>
                     <label>
                         Use the web application to create contractor staff, assign work, update daily progress, raise invoices, track payments and more.
                     </label>
                 </div>
                 <div class="col-lg-6 subbox">
-                    <img src="img/digiproducts_services/digicms icon4.svg" />
+                    <img src="img/Digiproducts_services/digiCMS icon4.svg" />
                     <h3>Application for Top Management</h3>
                     <label>
                         View project progress, view outstanding payments and receivables, view staff productivity and generate various reports.
@@ -1041,7 +1057,7 @@
                         </label>
                         <ul class="mt-4" style="color: grey; letter-spacing: 1px; font-size: 18px; list-style: inside;">
                             <li>Cloud-based solution that can be accessed anytime and anywhere with internet connection</li>
-                            <li>You can digitize every transaction and activity of your office</li>
+                            <li>You can Digitize every transaction and activity of your office</li>
                             <li>Complete process automation with little or no human intervention</li>
                             <li>Allow your employees to work anywhere and still track every activity</li>
                             <li>Access company-wide data and reports anytime anywhere</li>
@@ -1053,7 +1069,7 @@
                         </ul>
                     </div>
                     <div class="col-lg-5">
-                        <img src="img/digiproducts_services/digicms 1.png" style="width:100%" />
+                        <img src="img/Digiproducts_services/digiCMS 1.png" style="width:100%" />
                     </div>
                 </div>
             </div>
@@ -1065,9 +1081,9 @@
                     <label class="d-block text-secondary text-uppercase" style="letter-spacing: 2px; font-size: 10px;">SOFTWARE SOLUTION FOR REAL ESTATE COMPANIES</label>
                     <h1 class="mt-2"><b>digiCMS Modules</b></h1>
                 </div>
-                <div class="row align-items-center mt-4">
+                <div class="row align-items-center text-center text-md-start mt-4">
                     <div class="col-lg-4 col-md-6 text-center">
-                        <img src="img/digiproducts_services/digicms 2.png" class="img-fluid" />
+                        <img src="img/Digiproducts_services/digiCMS 2.png" class="img-fluid" />
                     </div>
                     <div class="col-lg-1 d-none d-lg-block"></div>
                     <div class="col-lg-7 col-md-6">
@@ -1076,61 +1092,61 @@
                         <div class="row mt-3">
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Login Module</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>User Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Project Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Contractor Management</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Client Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>PO Management​​​​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Project Documents</label>
                                 </div>
                             </div>
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Asset Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Inventory Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Vendor Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Project Report</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Project Reviews​​​​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Project Action Items​​​​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Dashboard, reports and analytics</label>
                                 </div>
                             </div>
@@ -1142,51 +1158,51 @@
 
         <div class="thirdsecdiv py-5" style="background-color: #2E3C4E; color: #fff;">
             <div class="container">
-                <div class="row align-items-center">
+                <div class="row align-items-center text-center text-md-start">
+                    <div class="col-lg-5 col-md-6 text-center mt-4 mt-md-0">
+                        <img src="img/Digiproducts_services/digiCMS 3.png" class="img-fluid" />
+                    </div>
                     <div class="col-lg-7 col-md-6">
                         <h3 class="mt-3"><b>Contractor Web App</b></h3>
                         <label>Streamline Your Contracting Business with a Powerful Web Application.</label>
                         <div class="row mt-4">
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Login</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Contractor Staff Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Daily updates​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Contractor Documents</label>
                                 </div>
                             </div>
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Contractor PO​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Invoices​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Payments​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Dashboard, Analytics and Reports</label>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="col-lg-5 col-md-6 text-center mt-4 mt-md-0">
-                        <img src="img/digiproducts_services/digicms 3.png" class="img-fluid" />
                     </div>
                 </div>
             </div>
@@ -1194,9 +1210,9 @@
 
         <div class="divmiddle py-5">
             <div class="container">
-                <div class="row align-items-center">
+                <div class="row align-items-center text-center text-md-start">
                     <div class="col-lg-5 col-md-6 text-center">
-                        <img src="img/digiproducts_services/digicms 4.png" class="img-fluid" />
+                        <img src="img/Digiproducts_services/digiCMS 4.png" class="img-fluid" />
                     </div>
                     <div class="col-lg-7 col-md-6">
                         <h3 class="mt-3"><b>Staff Mobile App</b></h3>
@@ -1204,41 +1220,41 @@
                         <div class="row mt-3">
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Login</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Profile Management​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Work Schedule​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Update Work Progress</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Reports​</label>
                                 </div>
                             </div>
                             <div class="col-lg-6 col-md-6 col-12">
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Attendance​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Leaves​</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Chat Support</label>
                                 </div>
                                 <div class="d-flex align-items-center mb-2">
-                                    <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                    <img src="img/Digiproducts_services/correct.svg" class="me-2" />
                                     <label>Video Calls</label>
                                 </div>
                             </div>
@@ -1309,15 +1325,16 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
+                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
-
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <script>
