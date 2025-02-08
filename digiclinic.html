@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Best Clinic Management Software USA | DigiClinic | Amaze One </title>
+    <title>Best Clinic Management Software USA | digiClinic | Amaze One </title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="clinic manager software, dental clinic software, clinic management system features, doctor clinic software, clinic software, health clinic softwarel, best clinic management software" name="keywords">
     <meta content="Optimise Clinic Operations and Patient Care with digiClinic by Amaze One, Your Best Choice for Clinic Management Software in the USA." name="description">
     <link rel="canonical" href="https://www.amazeone.co/digiclinic.html" />
-    <link href="img/common/favicon.png" rel="icon">
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -36,6 +36,22 @@
                 flex-direction: column;
                 align-items: center;
                 text-align: center
+            }
+            .secondmiddiv h4{
+                display:flex;
+                justify-content:center;
+            }
+            .lastdiv h3,p {
+                display: flex;
+                justify-content: center;
+            }
+            .finaldiv h3,p {
+                display: flex;
+                justify-content: center;
+            }
+            .thirdmiddiv h3, p {
+                display: flex;
+                justify-content: center;
             }
         }
 
@@ -238,7 +254,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -40rem;
+            right: -50rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -363,10 +379,10 @@
 
         .secondmiddiv label {
             font-size: 18px;
-            color: grey
+            color: #fff;
         }
 
-        .thirdmiddiv label {
+        .finaldiv label {
             color: #fff;
         }
 
@@ -403,19 +419,19 @@
             width: 20px;
             height: 20px;
         }
-        /*footer*/
         .footer-container {
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-           /* max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -427,29 +443,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -458,74 +476,70 @@
                     text-decoration: none;
                 }
 
-
-
-
         .footer-bottom {
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            padding: 20px 0;
+            padding: 1px 0;
             border-top: 1px solid #ddd;
             text-align: center;
-            gap: 10px;
+            gap: 20px;
         }
-
-            .footer-bottom .social-icons {
-                display: flex;
-                gap: 20px;
-                align-items: center;
-            }
 
         .footer-txt {
             font-size: 12px;
-            text-align: center;
             color: #476D9D;
             text-decoration: none;
-            margin-top: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        @media (min-width: 1025px) {
+            .footer-container {
+                display: flex;
+                align-items: flex-start;
+            }
+
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
         }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                /*text-align: center;*/
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                flex-direction: row;
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -557,22 +571,7 @@
             }
         }
 
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
-            }
-        }
+        
     </style>
 </head>
 <body>
@@ -692,7 +691,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -741,7 +740,7 @@
                                             <img src="img/services/digital marketing.svg" />
                                         </div>
                                         <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
                                             <ul class="listmenu">
                                                 <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
                                                 <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
@@ -755,9 +754,9 @@
                             </div>
                         </div>
                     </div>
-                    <!--<a href="careers.html">Careers</a>
+                    <a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>-->
+                    <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
@@ -822,7 +821,7 @@
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
@@ -831,9 +830,9 @@
                         </ul>
                     </li>
 
-                    <!--<li><a href="careers.html">Careers</a></li>
+                    <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>-->
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
@@ -869,9 +868,9 @@
             <div class="row topdiv">
                 <div class="col-lg-1"></div>
                 <div class="col-lg-5" style="margin-top:10%">
-                    <label style="letter-spacing:2px">DIGITIZATION OF CLINIC ACTIVITIES</label>
+                    <label style="letter-spacing:2px">digiTIZATION OF CLINIC ACTIVITIES</label>
                     <h1 class="mt-2"><b>What is digiClinic?</b></h1>
-                    <h2>DigiClinic Modules</h2>
+                    <h2>digiClinic Modules</h2>
                     <label>
                         digiClinic is a Platform for patients to book appointments with their clinic Doctor working out at nearby locality.
                     </label>
@@ -885,14 +884,14 @@
                                 <span class="input-group-text">
                                     <img src="img/digiproducts_services/name.svg" alt="Name Icon">
                                 </span>
-                                <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required >
+                                <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
                             </div>
                         </div>
                         <div class="row g-3">
                             <div class="col-md-6">
                                 <div class="input-group">
-                                    <span class="input-group-text"> 
-                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon" >
+                                    <span class="input-group-text">
+                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
                                     </span>
                                     <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
                                 </div>
@@ -902,7 +901,7 @@
                                     <span class="input-group-text">
                                         <img src="img/digiproducts_services/email.svg" alt="Email Icon">
                                     </span>
-                                    <input type="email" class="form-control" placeholder="Enter Email"  id="EmailAddressID" required>
+                                    <input type="email" class="form-control" placeholder="Enter Email" id="EmailAddressID" required>
                                 </div>
                             </div>
                         </div>
@@ -924,8 +923,8 @@
                 <img src="img/about-us/aboutus-logo 1.png" />
             </marquee>
             <label style="font-size:18px;letter-spacing:1px">
-                Using our digiClinic Software you can also book homecare appointments for Nurse, Physiotherapist, Midwives etc.
-                digiClinic best clinic management software
+                With digiClinic, you can easily book homecare appointments for nurses, physiotherapists, midwives, and more. Experience the best in clinic management with our advanced software.
+
             </label>
         </div>
         <div class="container boxdiv mt-4 me-5">
@@ -942,8 +941,8 @@
                     <img src="img/digiproducts_services/digiclinic icon2.svg" />
                     <h3>Patient Mobile App</h3>
                     <label>
-                        Using the Clinic Mobile app Patient can search and book appointments with Doctor. Patient can also book Homecare appointments.
-                        Patient can do videocalls through tele-medicine to doctors.
+                        he Patient mobile app allows patients to easily search for doctors, book appointments, and schedule homecare services. It also enables secure telemedicine video consultations for convenient remote healthcare.
+
                     </label>
                 </div>
                 <div class="col-lg-4 subbox">
@@ -962,11 +961,11 @@
                     <div class="col-lg-7 mt-3">
                         <label style="color:grey;letter-spacing:2px">WHY ARE WE DIFFERENT</label>
                         <h1 style="font-weight:700">digiClinic Platform</h1>
-                        <label class="mt-3">
+                        <label class="mt-3" style="font-size:20px">
                             A platform where users can book home-care
                             appointments of Nurse, Physiotherapist, Midwives etc.
                         </label>
-                        <ul style="color: grey; letter-spacing: 1px; font-size: 18px; list-style: inside;">
+                        <ul class="mt-3" style="color: grey; letter-spacing: 1px; font-size: 18px; list-style: inside;">
                             <li>Secure application which is HIPAA, GDPR compliant and hosted on Microsoft Azure platform in Manila</li>
                             <li>Conduct tele-medicine online sessions through video conferencing calls</li>
                             <li>Pay subscription fee per month for using digiClinic</li>
@@ -983,10 +982,10 @@
             </div>
         </div>
 
-        <div class="secondmiddiv">
+        <div class="secondmiddiv py-5" style="background-color: #2E3C4E; color:#fff">
             <div class="container">
                 <div class="text-center">
-                    <label class="text-muted d-block" style="letter-spacing:2px;font-size:14px">ALL IN ONE CUSTOMIZABLE ERP PLATFORM</label>
+                    <label style="letter-spacing: 2px; font-size: 14px; color: #fff ">ALL IN ONE CUSTOMIZABLE ERP PLATFORM</label>
                     <h1><b>digiClinic Modules</b></h1>
                 </div>
                 <div class="row align-items-center mb-4">
@@ -995,7 +994,7 @@
                     </div>
                     <div class="col-lg-1 d-none d-lg-block"></div>
                     <div class="col-lg-7 mt-4">
-                        <h4 class="mt-2"><b>Clinic Modules</b></h4>
+                        <h4 class="mt-2"><b>Clinic Module</b></h4>
                         <div class="row mt-3">
                             <div class="col-md-6 col-sm-12">
                                 <div class="d-flex align-items-center mb-2">
@@ -1023,7 +1022,7 @@
                                     <label>Patient Management</label>
                                 </div>
                             </div>
-                            <div class="col-md-6 col-sm-12">
+                            <div class="col-md-6 col-sm-12 mb-4">
                                 <div class="d-flex align-items-center mb-2">
                                     <img src="img/digiproducts_services/correct.svg" class="me-2" />
                                     <label>Appointments</label>
@@ -1055,9 +1054,12 @@
             </div>
         </div>
 
-        <div class="thirdmiddiv py-5" style="background-color: #2E3C4E; color:#fff">
+        <div class="thirdmiddiv ">
             <div class="container">
                 <div class="row align-items-center">
+                    <div class="col-lg-4 text-center text-lg-end">
+                        <img src="img/digiproducts_services/digiclinic 3.png" class="img-fluid mt-4" />
+                    </div>
                     <div class="col-lg-1 d-none d-lg-block"></div>
                     <div class="col-lg-7">
                         <h3 class="mt-3"><b>Doctor Module</b></h3>
@@ -1081,7 +1083,7 @@
                                     <label>Referrals</label>
                                 </div>
                             </div>
-                            <div class="col-md-6 col-sm-12">
+                            <div class="col-md-6 col-sm-12 mb-4">
                                 <div class="d-flex align-items-center mb-2">
                                     <img src="img/digiproducts_services/correct.svg" class="me-2" />
                                     <label>Sick Slips</label>
@@ -1101,25 +1103,23 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 text-center text-lg-end">
-                        <img src="img/digiproducts_services/digiclinic 3.png" class="img-fluid mt-4" />
-                    </div>
                 </div>
             </div>
         </div>
 
 
-        <div class="finaldiv" style="background-color: #F4F7FA">
+        <div class="finaldiv" style="background-color: #2E3C4E; color:#fff">
             <div class="container">
                 <div class="row align-items-center">
                     <div class="col-lg-4 col-md-6 text-center text-lg-start">
                         <img src="img/digiproducts_services/digiclinic 4.png" class="img-fluid mt-4" />
                     </div>
+                    <div class="col-lg-1"></div>
                     <div class="col-lg-7 col-md-6 mt-4">
                         <h3 class="mt-3"><b>Clinic App Module</b></h3>
                         <p>Designed to support caregivers, nurses, physiotherapists, and midwives in providing care and assistance to individuals in need.</p>
                         <div class="row mt-3">
-                            <div class="col-md-6">
+                            <div class="col-md-6 mb-4">
                                 <div class="d-flex align-items-center mb-2">
                                     <img src="img/digiproducts_services/correct.svg" class="me-2" />
                                     <label>Login</label>
@@ -1142,6 +1142,10 @@
         <div class="lastdiv py-5">
             <div class="container">
                 <div class="row align-items-center">
+                    <div class="col-lg-4 col-md-6 text-center text-lg-start">
+                        <img src="img/digiproducts_services/digiclinic 5.png" class="img-fluid mt-4" />
+                    </div>
+                    <div class="col-lg-1"></div>
                     <div class="col-lg-7 col-md-6">
                         <h3 class="mt-3"><b>Patient Module</b></h3>
                         <p>It provides tools and features to streamline administrative tasks, enhancing communication between patients and healthcare providers.</p>
@@ -1183,9 +1187,6 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 text-center text-lg-start">
-                        <img src="img/digiproducts_services/digiclinic 5.png" class="img-fluid mt-4" />
                     </div>
                 </div>
             </div>
@@ -1251,15 +1252,16 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
+                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
-
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <script>

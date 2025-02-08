@@ -5,9 +5,9 @@
     <title> Know More About Amaze One USA</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="digital marketing, web development, lead generation, online marketing agency, marketing agency, Online marketing company usa" name="keywords">
-    <meta content="Know more about Amaze One USA. Your Trusted Destination for Cutting-Edge Software Solutions & Digital Marketing." name="description">
+    <meta content="Know more about Amaze One USA. Your Trusted Destination for Cutting-Edge Software Solutions & digital Marketing." name="description">
     <link rel="canonical" href="https://www.amazeone.co/about-us.html" />
-    <link href="img/common/favicon.png" rel="icon">
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -35,7 +35,17 @@
                 overflow-x: hidden !important;
             }
         }
+        @media (max-width: 768px) {
+            .card {
+                flex: 0 0 48%; 
+                max-width: 48%;
+                margin: 1%;
+            }
 
+            .forminput {
+                width: 100% !important;
+            }
+        }
         header {
             background: #fff;
             position: fixed !important;
@@ -101,7 +111,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -40rem;
+            right: -50rem;
             background-color: #fff;
             min-width: 100rem;
             min-height: 17rem;
@@ -374,19 +384,19 @@
             margin-bottom: 25px;
         }
 
-
         .footer-container {
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
-           /* max-width: 1200px;
-            margin: auto;*/
             padding: 20px;
+            background: #f8f9fa;
+            gap: 20px;
+            align-items: flex-start;
         }
 
         .footer-logo {
+            flex: 1 1 300px;
             max-width: 300px;
-            margin-bottom: 20px;
         }
 
             .footer-logo img {
@@ -398,37 +408,31 @@
             .footer-logo p {
                 font-size: 14px;
                 color: #666;
+                line-height: 1.5;
+                margin: 0;
             }
 
-        .footer-txt {
-            font-size: 12px;
-            text-align: center;
-            color: #476D9D;
-            text-decoration: none;
-            margin-top: 10px;
-        }
-
         .footer-links {
-            min-width: 200px;
+            flex: 1 1 200px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
+            align-self: flex-start;
         }
 
             .footer-links h3 {
                 color: #476D9D;
-                font-size: 20px;
+                font-size: 18px;
                 font-weight: 700;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
+                margin: 0;
             }
 
             .footer-links li {
-                margin-bottom: 8px;
+                margin-bottom: 10px;
             }
 
                 .footer-links li a {
@@ -437,66 +441,70 @@
                     text-decoration: none;
                 }
 
-
-
-
         .footer-bottom {
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            padding: 20px 0;
+            padding: 1px 0;
             border-top: 1px solid #ddd;
             text-align: center;
-            gap: 10px;
+            gap: 20px;
         }
 
-            .footer-bottom .social-icons {
+        .footer-txt {
+            font-size: 12px;
+            color: #476D9D;
+            text-decoration: none;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        @media (min-width: 1025px) {
+            .footer-container {
                 display: flex;
-                gap: 20px;
-                align-items: center;
+                align-items: flex-start;
             }
 
+            .footer-logo p {
+                min-height: 100px;
+            }
+
+            .footer-links ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-links li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+        }
 
         @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                /*text-align: center;*/
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
             .footer-bottom {
                 flex-direction: column;
-                align-items: center;
-            }
-
-            .social-icons {
-                justify-content: center;
-                flex-wrap: wrap;
                 gap: 10px;
             }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-            }
-
-            .footer-bottom .social-icons a,
-            .footer-bottom .social-icons .footer-txt,
-            .footer-bottom .social-icons span {
-                display: inline-block;
-                margin-right: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-icons {
-                align-items: center;
-            }
-
-            .footer-txt {
-                font-size: 12px;
-                text-align: center;
-                color: #476D9D;
-                text-decoration: none;
-                margin-top: 10px;
-            }
-        }
+        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -754,7 +762,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -27rem; ">
+                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
                             <div class="row">
                                 <div class="col-lg-1"></div>
                                 <div class="col-lg-4 mt-4">
@@ -803,7 +811,7 @@
                                             <img src="img/services/digital marketing.svg" />
                                         </div>
                                         <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">Digital Marketing</a></h4>
+                                            <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
                                             <ul class="listmenu">
                                                 <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
                                                 <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
@@ -817,9 +825,9 @@
                             </div>
                         </div>
                     </div>
-                    <!--<a href="careers.html">Careers</a>
+                    <a href="careers.html">Careers</a>
                     <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>-->
+                    <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
@@ -884,7 +892,7 @@
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                            <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
                             <!--<li><a href="seo-services-usa.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
@@ -893,9 +901,9 @@
                         </ul>
                     </li>
 
-                    <!--<li><a href="careers.html">Careers</a></li>
+                    <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>-->
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
@@ -926,7 +934,7 @@
                 </div>
                 <div class="col-lg-6">
                     <label style="color:grey;">
-                        In Today's Fast-paced And Increasingly Digital World
+                        In Today's Fast-paced And Increasingly digital World
                     </label>
                     <h1 class="mt-2"><b>Empowering Success Through Innovative Solutions</b> </h1>
                     <div class="mt-4">
@@ -951,33 +959,40 @@
                     </div>
                 </div>
             </div>
-            <div class="container mt-4" style="text-align:center">
+        </div>
+        <div class="container mt-4" style="text-align:center">
+            <div class="showinweb">
                 <label style="color:grey;">  HOW IT WORKS  </label>
-                <h2>Delivering Exceptional Digital Solutions</h2>
+                <h2>Delivering Exceptional digital Solutions</h2>
                 <img style="width:100%" src="img/about-us/aboutus2.png" />
+            </div>
+            <div class="showinmob">
+                <label style="color:grey;">  HOW IT WORKS  </label>
+                <h2>Delivering Exceptional digital Solutions</h2>
+                <img style="width:100%" src="img/about-us/grapj-01 1.svg" />
             </div>
         </div>
         <div class="container-fluid">
             <div class="row" style="background-color: #2c3e50;">
                 <div class="col-lg-2 mt-4">
                     <div class="row">
-                        <div class="col-lg-12 card" onclick="changeAddress('India',this)">
+                        <div class="col-lg-12 mt-4 card" onclick="changeAddress('India',this)">
                             <label>INDIA<img style="width:13%;margin-left:auto;" src="img/about-us/flg-02.svg" /></label>
                         </div>
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('Philippines',this)">
-                            <label>PHILLIPINES<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-03.svg" /></label>
+                            <label>PHILLIPINES<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-04.svg" /></label>
                         </div>
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('Singapore',this)">
-                            <label>SINGAPORE<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-04.svg" /></label>
+                            <label>SINGAPORE<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-05.svg" /></label>
                         </div>
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('South Africa',this)">
-                            <label>SOUTH AFRICA<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-05.svg" /></label>
+                            <label>SOUTH AFRICA<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-03.svg" /></label>
                         </div>
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('USA',this)">
-                            <label>USA <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-06.svg" /></label>
+                            <label>USA <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-07.svg" /></label>
                         </div>
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('UAE',this)">
-                            <label>UAE <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-07.svg" /></label>
+                            <label>UAE <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-06.svg" /></label>
                         </div>
                     </div>
                 </div>
@@ -993,7 +1008,7 @@
                         <div class="mt-2" style="display:flex">
                             <span><img src="img/about-us/gps.svg" style="margin-bottom:30px" /></span> <label class="ms-3" id="address">Axis Thillai, 547, First floor, 9th Cross Rd, 3rd Phase,<br />JP Nagar, Bangalore,Karnataka, India </label><br />
                         </div>
-                        <div class="mt-2">
+                        <div>
                             <span><img src="img/about-us/mobile.svg" /></span> <label class="ms-3" id="phone">+91 8792146879</label>
                         </div>
                     </div>
@@ -1070,6 +1085,7 @@
             </div>
         </div>
 
+
     </main>
 
     <footer>
@@ -1082,45 +1098,47 @@
             <div class="footer-links">
                 <h3>Company</h3>
                 <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Blogs</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Services</h3>
                 <ul>
-                    <li><a href="#">Mobile App Development</a></li>
-                    <li><a href="#">Amaze Starter Kit</a></li>
-                    <li><a href="#">Web App Development</a></li>
-                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                    <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
+                    <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Products</h3>
                 <ul>
-                    <li><a href="#">digiFMS</a></li>
-                    <li><a href="#">digiCMS</a></li>
-                    <li><a href="#">digiPM</a></li>
-                    <li><a href="#">digiOffice</a></li>
-                    <li><a href="#">digiLMS</a></li>
-                    <li><a href="#">digiHospital</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digipm.html">digiPM</a></li>
+                    <li><a href="digioffice.html">digiOffice</a></li>
+                    <li><a href="digilmp.html">digiLMS</a></li>
+                    <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:25px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:25px" src="img/icons/ic-linkedin.svg" /></a><br />
-                <a href="#" class="footer-txt">Terms of Service</a>
-                <a href="#" class="footer-txt">Privacy Policy</a>
-                <span class="footer-txt">© <span id="year"></span>  Amaze One. All rights reserved.</span>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
+            <div>
+                <a href="#" class="footer-txt">Terms of Service</a> |
+                <a href="#" class="footer-txt">Privacy Policy</a>
+            </div>
+            <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
     <div id="preloader"></div>
