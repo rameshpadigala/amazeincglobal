@@ -420,9 +420,17 @@
                 align-items: center;
             }
 
-            .text-section, .form-container {
+            .text-section {
                 max-width: 100%;
                 padding: 15px;
+            }
+        }
+        @media screen and (max-width: 768px) {
+            .form-container {
+                max-width: 100%; /* Make it full width */
+                width: 100%; /* Ensure it's fully stretched */
+                padding: 15px; /* Adjust padding for mobile */
+                margin: 0; /* Remove any margin that might limit width */
             }
         }
 
