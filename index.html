@@ -1469,7 +1469,7 @@
                             <img src="img/products/digiOffice.svg" alt="icon">
                             <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
                         </div>
-                        <div class="infoone-card justify-content-center"  style="height:50%;">
+                        <div class="infoone-card justify-content-center" style="height:50%;">
                             <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
                         </div>
 
@@ -1526,7 +1526,7 @@
                             CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
                         </p>
                     </div>
-                    <div class="card-item highlight"  onclick="window.location.href='digipm.html'">
+                    <div class="card-item highlight" onclick="window.location.href='digipm.html'">
                         <p>
                             Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.
                         </p>
@@ -1764,11 +1764,18 @@
                         if (index >= totalCards - visibleCards) {
                             index = -1;
                         }
-                    }, 3000);
+                    }, 10000); // Auto-slide every 10 seconds
                 }
 
                 function stopAutoSlide() {
                     clearInterval(autoSlide);
+                }
+
+                function delayedAutoSlide() {
+                    stopAutoSlide();
+                    setTimeout(() => {
+                        startAutoSlide();
+                    }, 15000); // Pause for 15 seconds before restarting auto-slide
                 }
 
                 // Delay auto-sliding for 5 seconds
@@ -1779,22 +1786,23 @@
                 nextBtn.addEventListener("click", () => {
                     stopAutoSlide();
                     moveCarousel(1);
+                    delayedAutoSlide();
                 });
 
                 prevBtn.addEventListener("click", () => {
                     stopAutoSlide();
                     moveCarousel(-1);
+                    delayedAutoSlide();
                 });
 
                 // Pause auto-slide on hover
                 track.addEventListener("mouseenter", stopAutoSlide);
-                track.addEventListener("mouseleave", startAutoSlide);
+                track.addEventListener("mouseleave", delayedAutoSlide);
 
                 updateArrows();
             });
-
-
         </script>
+
 
 
 
@@ -1955,23 +1963,23 @@
         <div class="row frame-background" style="display: flex; justify-content: center;">
             <div class="col-3 frame-card">
                 <img src="img/index/digimartframe.png" class="frame-icon" />
-              
-                    <h6 class="frame-section">Digitial Marketing</h6>
 
-                    <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
-                
+                <h6 class="frame-section">Digitial Marketing</h6>
+
+                <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
+
                 <div class="link-container">
                     <a class="framelink" href="digital-marketing-usa.html">Learn More<img src="img/icons/Icon Right.svg"></a>
                 </div>
-             
+
             </div>
 
             <div class="col-3 frame-card">
                 <img src="img/index/searchengineframe.png" class="frame-icon" />
-               
-                    <h6 class="frame-section">Search Engine Optimization</h6>
-                    <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
-                
+
+                <h6 class="frame-section">Search Engine Optimization</h6>
+                <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+
                 <div class="link-container">
                     <a class="framelink" href="seo-services-usa.html">Learn More<img src="img/icons/Icon Right.svg"></a>
                 </div>
@@ -1979,11 +1987,11 @@
 
             <div class="col-3 frame-card">
                 <img src="img/index/amazekitframe.png" class="frame-icon" />
-                
-                    <h6 class="frame-section">Amaze Starter Kit</h6>
-                    <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
-              
-                <div  class="link-container">
+
+                <h6 class="frame-section">Amaze Starter Kit</h6>
+                <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
+
+                <div class="link-container">
                     <a class="framelink" href="amaze-starter-kit.html">Learn More<img src="img/icons/Icon Right.svg"></a>
 
 
