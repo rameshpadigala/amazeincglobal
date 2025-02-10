@@ -86,8 +86,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+           /* display: flex;
+            justify-content: center;*/
         }
         .indiv img {
             width: 40px;
@@ -124,7 +124,7 @@
         }
 
             #logo img {
-                height: 50px;
+                height:35px;
                 width: auto;
             }
 
@@ -318,8 +318,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /*display: flex;
+            justify-content: center;*/
         }
 
         .headerdiv a {
@@ -440,7 +440,7 @@
         }
 
         .footer-logo {
-            flex: 1 1 300px;
+            /*flex: 1 1 300px;*/
             max-width: 300px;
         }
 
@@ -537,7 +537,7 @@
         @media (max-width: 768px) {
             .footer-container {
                 display: flex;
-                text-align: center;
+                /*  text-align: center;*/
                 justify-content: center;
             }
 
@@ -549,7 +549,25 @@
                 flex-direction: column;
                 gap: 10px;
             }
-        } 
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+             /*padding: 40px 20px;*/
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                /*  margin-top: 20px;*/
+                flex: 0 0 0px;
+            }
+        }
         @media only screen and (max-width: 600px) {
             .showinweb {
                 display: none !important;
@@ -1716,10 +1734,10 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href="#"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="#"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
-                <a href="#"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="#"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
+                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
             <div>
                 <a href="#" class="footer-txt">Terms of Service</a> |
