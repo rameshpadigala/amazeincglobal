@@ -25,6 +25,17 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
     <style>
+        @media only screen and (max-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
+
+        @media only screen and (min-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
 
         body {
             font-family: Arial, sans-serif;
@@ -1042,7 +1053,7 @@
                 <h1><b class="heading-font">Amaze Starter Kit</b></h1>
             </div>
 
-            <div class="col-1">
+            <div class="col-1 d-none d-md-block">
                 <img src="img/common/left-frame.png" />
             </div>
             <div class="col-10 testing-container">
