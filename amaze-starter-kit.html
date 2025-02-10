@@ -243,8 +243,8 @@
         }
 
         .footer-logo {
-            /*flex: 1 1 300px;*/
             max-width: 300px;
+            margin-right: 12%;
         }
 
             .footer-logo img {
@@ -260,6 +260,7 @@
                 margin: 0;
             }
 
+
         .footer-links {
             flex: 1 1 200px;
             display: flex;
@@ -271,12 +272,14 @@
                 color: #476D9D;
                 font-size: 18px;
                 font-weight: 700;
+                margin-bottom: 10px;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
                 margin: 0;
+                margin-top: 15px;
             }
 
             .footer-links li {
@@ -289,12 +292,71 @@
                     text-decoration: none;
                 }
 
+
+        .footer-products {
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+
+
+        @media (min-width: 1025px) {
+            .footer-products {
+                min-height: 100px;
+            }
+
+            .footer-links:not(.footer-products) {
+                align-self: flex-start;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .footer-links {
+                flex: 0 0 auto;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+        }
+
+
         .footer-bottom {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            padding: 1px 0;
+            padding: 5px 0;
             border-top: 1px solid #ddd;
             text-align: center;
             gap: 20px;
@@ -314,62 +376,7 @@
             justify-content: center;
         }
 
-        @media (min-width: 1025px) {
-            .footer-container {
-                display: flex;
-                align-items: flex-start;
-            }
-
-            .footer-logo p {
-                min-height: 100px;
-            }
-
-            .footer-links ul {
-                display: flex;
-                flex-wrap: wrap;
-                min-height: 100px;
-                align-items: flex-start;
-            }
-
-            .footer-links li {
-                flex: 1 1 auto;
-                min-width: 150px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                /*  text-align: center;*/
-                justify-content: center;
-            }
-
-            .footer-links {
-                width: 100%;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 10px;
-            }
-        }
-
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-             /*padding: 40px 20px;*/
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                /*  margin-top: 20px;*/
-                flex: 0 0 0px;
-            }
+         }
         }
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -1235,7 +1242,7 @@
                 </ul>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
                     <li><a href="digifms.html">digiFMS</a></li>
@@ -1250,7 +1257,7 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
                 <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
                 <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
