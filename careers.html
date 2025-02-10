@@ -16,13 +16,17 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+          rel="stylesheet">
 
 
     <style>
 
 
         body {
-            font-family: Arial, sans-serif;
+            font-family: "Raleway", sans-serif;
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -38,8 +42,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /*  display: flex;
+            justify-content: center;*/
         }
 
         .showinweb {
@@ -146,8 +150,8 @@
         }
 
         .footer-logo {
-            flex: 1 1 300px;
             max-width: 300px;
+            margin-right: 12%;
         }
 
             .footer-logo img {
@@ -163,6 +167,7 @@
                 margin: 0;
             }
 
+
         .footer-links {
             flex: 1 1 200px;
             display: flex;
@@ -174,12 +179,14 @@
                 color: #476D9D;
                 font-size: 18px;
                 font-weight: 700;
+                margin-bottom: 10px;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
                 margin: 0;
+                margin-top: 15px;
             }
 
             .footer-links li {
@@ -192,12 +199,71 @@
                     text-decoration: none;
                 }
 
+
+        .footer-products {
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+
+
+        @media (min-width: 1025px) {
+            .footer-products {
+                min-height: 100px;
+            }
+
+            .footer-links:not(.footer-products) {
+                align-self: flex-start;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .footer-links {
+                flex: 0 0 auto;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+        }
+
+
         .footer-bottom {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            padding: 1px 0;
+            padding: 5px 0;
             border-top: 1px solid #ddd;
             text-align: center;
             gap: 20px;
@@ -217,45 +283,6 @@
             justify-content: center;
         }
 
-        @media (min-width: 1025px) {
-            .footer-container {
-                display: flex;
-                align-items: flex-start;
-            }
-
-            .footer-logo p {
-                min-height: 100px;
-            }
-
-            .footer-links ul {
-                display: flex;
-                flex-wrap: wrap;
-                min-height: 100px;
-                align-items: flex-start;
-            }
-
-            .footer-links li {
-                flex: 1 1 auto;
-                min-width: 150px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                /*text-align: center;*/
-                justify-content: center;
-            }
-
-            .footer-links {
-                width: 100%;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 10px;
-            }
-        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -287,7 +314,7 @@
             }
         }
 
-         
+
 
         .submibtn {
             background-color: #476D9D;
@@ -420,9 +447,18 @@
                 align-items: center;
             }
 
-            .text-section, .form-container {
+            .text-section {
                 max-width: 100%;
                 padding: 15px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .form-container {
+                max-width: 100%;
+                width: 100%;
+                padding: 15px;
+                margin: 0;
             }
         }
 
@@ -787,8 +823,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /* display: flex;
+            justify-content: center;*/
         }
 
         .headerdiv a {
@@ -988,7 +1024,7 @@
                     <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
                 </div>
             </div>
         </div>
@@ -1073,9 +1109,9 @@
             <div class="col-12 home-head-section">
 
                 <label class="head-font">Join us today!</label>
-                <h1><b class="heading-font">Accelerate your career at AmazeOne</b></h1>
+                <h1><b class="heading-font">Accelerate your career at Amaze One</b></h1>
                 <p class="main-font">
-                    Join us at AmazeOne and shape your future. Learn, grow, and get rewarded for the significant impact you make. Let's together shape Technology and Innovation to drive positive change.
+                    Join us at Amaze One and shape your future. Learn, grow, and get rewarded for the significant impact you make. Let's together shape Technology and Innovation to drive positive change.
                 </p>
             </div>
         </div>
@@ -1088,7 +1124,7 @@
         <div class="row mt-4 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
                 <h2 class="trusted">Trusted by over 100+ MNCs and businesses</h2>
-                <marquee behavior="scroll" direction="left">
+                <marquee behavior="scroll" direction="left" style="background-color:#fff">
                     <img src="img/about-us/aboutus-logo 1.png" />
                 </marquee>
             </div>
@@ -1097,7 +1133,7 @@
         <div class="main-wrapper">
             <div class="text-section">
                 <label class="text-section-label">Elevate Your Career</label>
-                <h2 style="font-size: 34px;"><b>We are AmazeOne</b></h2>
+                <h2 style="font-size: 34px;"><b>We are Amaze One</b></h2>
                 <p style="color: #6a7682; font-size: 18px ">Where work-life balance match your interesting career path We welcome new talent and value the experience one has carried through, we encourage your passion and dedication to the heights.</p>
                 <div class="services">
                     <div class="service">
@@ -1132,25 +1168,25 @@
                 <form>
                     <div class="input-group">
                         <img src="img/icons/ic-person.svg" />
-                        <input type="text" class="form-control" placeholder="Your Name" required>
+                        <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
                     </div>
 
                     <div class="input-row">
                         <div class="input-group">
                             <img src="img/icons/ic-call.svg" />
-                            <input type="text" class="form-control" placeholder="Phone Number" required>
+                            <input type="text" class="form-control" placeholder="Phone Number" id="phonenumber" required>
                         </div>
                         <div class="input-group">
                             <img src="img/icons/ic-email.svg" />
-                            <input type="email" class="form-control" placeholder="Your Email" required>
+                            <input type="email" class="form-control" placeholder="Your Email" id="EmailAddressID" required>
                         </div>
                     </div>
 
                     <div class="input-group">
-                        <textarea placeholder="Your message..." required></textarea>
+                        <textarea placeholder="Your message..." id="MessageID" required></textarea>
                     </div>
 
-                    <button class="submibtn mt-3" style="color:#fff;padding:2%;width:100%"><img src="img/about-us/Send.png" />Apply Now</button>
+                    <button class="submibtn mt-3" style="color:#fff;padding:2%;width:100%" onclick="Save()"><img src="img/about-us/Send.png" />Apply Now</button>
                 </form>
             </div>
         </div>
@@ -1160,7 +1196,7 @@
                 <div class="frame-card">
                     <img src="img/careers/ic-learn.svg" />
                     <span class="frame-section">Learning Environment</span>
-                    <p class="frame-description">At AmazeOne, you will get a learning environment that leads you to the path for the future.</p>
+                    <p class="frame-description">At Amaze One, you will get a learning environment that leads you to the path for the future.</p>
                 </div>
                 <div class="frame-card">
                     <img src="img/careers/ic-citycenter.svg" />
@@ -1170,22 +1206,22 @@
                 <div class="frame-card">
                     <img src="img/careers/ic-awsome.svg" />
                     <span class="frame-section">Awesome Clients</span>
-                    <p class="frame-description">AmazeOne has a proven record of retaining clients and welcoming new ones.</p>
+                    <p class="frame-description">Amaze One has a proven record of retaining clients and welcoming new ones.</p>
                 </div>
                 <div class="frame-card">
                     <img src="img/careers/ic-grateppl.svg" />
                     <span class="frame-section">Great People</span>
-                    <p class="frame-description">Working with experienced professionals at AmazeOne assures an exciting future.</p>
+                    <p class="frame-description">Working with experienced professionals at Amaze One assures an exciting future.</p>
                 </div>
                 <div class="frame-card">
                     <img src="img/careers/ic-awardtm.svg" />
                     <span class="frame-section">Award-Winning Team</span>
-                    <p class="frame-description">AmazeOne has won awards for delivering outstanding services aligned with our mission and vision.</p>
+                    <p class="frame-description">Amaze One has won awards for delivering outstanding services aligned with our mission and vision.</p>
                 </div>
                 <div class="frame-card">
                     <img src="img/careers/ic-env.svg" />
                     <span class="frame-section">Creative Environment</span>
-                    <p class="frame-description">Creativity is a lifeline at AmazeOne, breaking monotonous norms.</p>
+                    <p class="frame-description">Creativity is a lifeline at Amaze One, breaking monotonous norms.</p>
                 </div>
             </div>
 
@@ -1226,7 +1262,7 @@
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
-                        Book a personalized demo to see how AmazeOne provides the visibility <br />
+                        Book a personalized demo to see how Amaze One provides the visibility <br />
                         you need to set the right goals - and the tools you need.
                     </label><br />
                     <button class="submibtn mt-3" style="color: #fff; margin-bottom: 10px; padding: 1%">
@@ -1263,7 +1299,7 @@
                 </ul>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
                     <li><a href="digifms.html">digiFMS</a></li>
@@ -1278,7 +1314,7 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
                 <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
                 <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
@@ -1328,6 +1364,50 @@
             }
         }
 
+    </script>
+    <script>
+        function Save() {
+            if (document.getElementById('FirstNameID').value == '') {
+                swal('Please Enter First Name.');
+            }
+            else if (document.getElementById('EmailAddressID').value == '') {
+                swal('Please Enter EmailID');
+            }
+            else if (document.getElementById('phonenumber').value == '') {
+                swal('Please Enter Phone number');
+            }
+            else if (document.getElementById('MessageID').value == '') {
+                swal('Please Enter Message');
+            }
+            else {
+                var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                var isemailID = document.getElementById("EmailAddressID").value;
+                if (reg.test(isemailID) == false) {
+                    swal('Please enter a valid email.');
+                }
+                else {
+                    $.post("https://103.12.1.103/EcoworkxAPI/Master/SendMailcomman",
+                        {
+                            "emailto": "sekhar.amazeinc@gmail.com",
+                            "emailsubject": "ENQUIRY FROM WEBSITE",
+                            "FromEmail": "mauly@amazeinc.in",
+                            "ContentType": "text/html",
+                            "emailbody": 'The below has enquired on Amazeone USA Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                                '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
+                                '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
+                                '<b>Message : </b>' + document.getElementById("MessageID").value
+                        },
+                        function (data, status) {
+                            swal('Thank you. Our team will get back to you soon.');
+                            document.getElementById("FirstNameID").value = '';
+                            document.getElementById("EmailAddressID").value = '';
+                            document.getElementById("MessageID").value = '';
+                            document.getElementById("phonenumber").value = '';
+
+                        });
+                }
+            }
+        }
     </script>
 
 </body>

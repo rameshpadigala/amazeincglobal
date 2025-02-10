@@ -17,7 +17,16 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+          rel="stylesheet">
+
     <style>
+        body {
+            font-family: "Raleway", sans-serif !important;
+        }
+ 
         main {
             overflow-x: hidden !important;
         }
@@ -109,7 +118,7 @@
             }
 
         .link {
-            margin-top: 15px;
+            margin-top: 25px;
         }
 
         .card a {
@@ -335,8 +344,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /*   display: flex;
+            justify-content: center;*/
         }
 
         .headerdiv a {
@@ -427,6 +436,7 @@
                 display: none !important;
             }
         }
+
         .footer-container {
             display: flex;
             flex-wrap: wrap;
@@ -438,8 +448,8 @@
         }
 
         .footer-logo {
-            flex: 1 1 300px;
             max-width: 300px;
+            margin-right: 12%;
         }
 
             .footer-logo img {
@@ -455,6 +465,7 @@
                 margin: 0;
             }
 
+
         .footer-links {
             flex: 1 1 200px;
             display: flex;
@@ -466,12 +477,14 @@
                 color: #476D9D;
                 font-size: 18px;
                 font-weight: 700;
+                margin-bottom: 10px;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
                 margin: 0;
+                margin-top: 15px;
             }
 
             .footer-links li {
@@ -484,12 +497,71 @@
                     text-decoration: none;
                 }
 
+
+        .footer-products {
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+
+
+        @media (min-width: 1025px) {
+            .footer-products {
+                min-height: 100px;
+            }
+
+            .footer-links:not(.footer-products) {
+                align-self: flex-start;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .footer-links {
+                flex: 0 0 auto;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+        }
+
+
         .footer-bottom {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            padding: 1px 0;
+            padding: 5px 0;
             border-top: 1px solid #ddd;
             text-align: center;
             gap: 20px;
@@ -509,45 +581,7 @@
             justify-content: center;
         }
 
-        @media (min-width: 1025px) {
-            .footer-container {
-                display: flex;
-                align-items: flex-start;
-            }
 
-            .footer-logo p {
-                min-height: 100px;
-            }
-
-            .footer-links ul {
-                display: flex;
-                flex-wrap: wrap;
-                min-height: 100px;
-                align-items: flex-start;
-            }
-
-            .footer-links li {
-                flex: 1 1 auto;
-                min-width: 150px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                /*text-align: center;*/
-                justify-content: center;
-            }
-
-            .footer-links {
-                width: 100%;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 10px;
-            }
-        } 
         @media only screen and (max-width: 600px) {
             .showinweb {
                 display: none !important;
@@ -577,7 +611,6 @@
                 display: none !important;
             }
         }
-
     </style>
 </head>
 <body>
@@ -765,7 +798,7 @@
                     <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
                 </div>
             </div>
         </div>
@@ -954,8 +987,8 @@
                 <div class="card">
                     <div>
                         <h4>SEO</h4>
-                        <label>AmazeOne SEO enhances your business's visibility</label>
-                        <div class="link">
+                        <label>Amaze One SEO enhances your business's visibility</label>
+                        <div class="link mt-5">
                             <a href="seo-services-usa.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
                             </a>
@@ -966,7 +999,7 @@
                 <div class="card">
                     <div>
                         <h4>SMM</h4>
-                        <label>AmazeOne SMM Enhance's brand's social media impact</label>
+                        <label>Amaze One SMM Enhance's brand's social media impact</label>
                         <div class="link">
                             <a href="social-media-marketing.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
@@ -978,7 +1011,7 @@
                 <div class="card">
                     <div>
                         <h4>SMO</h4>
-                        <label>AmazeOne SMO Optimizie's social presence for brands</label>
+                        <label>Amaze One SMO Optimizie's social presence for brands</label>
                         <div class="link">
                             <a href="social-media-optimization.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
@@ -992,7 +1025,7 @@
                 <div class="card">
                     <div>
                         <h4>ASO</h4>
-                        <label style="margin-top:15%">AmazeOne ASO Defining Metrics for App Success</label>
+                        <label style="margin-top:15%">Amaze One ASO Defining Metrics for App Success</label>
                         <div class="link">
                             <a href="app-store-optimization.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
@@ -1004,7 +1037,7 @@
                 <div class="card">
                     <div>
                         <h4>E-Commerce SEO</h4>
-                        <label>AmazeOne enhances e-stores online presence</label>
+                        <label>Amaze One enhances e-stores online presence</label>
                         <div class="link">
                             <a href="ecommerce-seo-services.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
@@ -1088,7 +1121,7 @@
                 </ul>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
                     <li><a href="digifms.html">digiFMS</a></li>
@@ -1103,7 +1136,7 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
                 <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
                 <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
