@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Best Learning Management System USA | digiLMP | AmazeOne</title>
+    <title>Best Learning Management System USA | digiLMP | Amaze One</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="lms, learning management system, Digital learning, online learning platforms, school management system, learning platform, training management" name="keywords">
     <meta content="Elevate Your Education and Training with digiLMS by Amaze One - Your Top Destination for the Best Learning Management System in the USA." name="description">
@@ -17,11 +17,16 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+          rel="stylesheet">
 
     <style>
         main {
             overflow-x: hidden;
         }
+
         @media only screen and (max-width: 600px) {
             .showinweb {
                 display: none !important;
@@ -67,9 +72,10 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /* display: flex;
+            justify-content: center;*/
         }
+
         .indiv img {
             width: 40px;
         }
@@ -299,8 +305,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /*display: flex;
+            justify-content: center;*/
         }
 
         .headerdiv a {
@@ -410,6 +416,7 @@
             width: 20px;
             height: 20px;
         }
+
         .footer-container {
             display: flex;
             flex-wrap: wrap;
@@ -421,8 +428,8 @@
         }
 
         .footer-logo {
-            flex: 1 1 300px;
             max-width: 300px;
+            margin-right: 12%;
         }
 
             .footer-logo img {
@@ -438,6 +445,7 @@
                 margin: 0;
             }
 
+
         .footer-links {
             flex: 1 1 200px;
             display: flex;
@@ -449,12 +457,14 @@
                 color: #476D9D;
                 font-size: 18px;
                 font-weight: 700;
+                margin-bottom: 10px;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
                 margin: 0;
+                margin-top: 15px;
             }
 
             .footer-links li {
@@ -467,12 +477,71 @@
                     text-decoration: none;
                 }
 
+
+        .footer-products {
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+
+
+        @media (min-width: 1025px) {
+            .footer-products {
+                min-height: 100px;
+            }
+
+            .footer-links:not(.footer-products) {
+                align-self: flex-start;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .footer-links {
+                flex: 0 0 auto;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+        }
+
+
         .footer-bottom {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            padding: 1px 0;
+            padding: 5px 0;
             border-top: 1px solid #ddd;
             text-align: center;
             gap: 20px;
@@ -492,45 +561,6 @@
             justify-content: center;
         }
 
-        @media (min-width: 1025px) {
-            .footer-container {
-                display: flex;
-                align-items: flex-start;
-            }
-
-            .footer-logo p {
-                min-height: 100px;
-            }
-
-            .footer-links ul {
-                display: flex;
-                flex-wrap: wrap;
-                min-height: 100px;
-                align-items: flex-start;
-            }
-
-            .footer-links li {
-                flex: 1 1 auto;
-                min-width: 150px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                /*text-align: center;*/
-                justify-content: center;
-            }
-
-            .footer-links {
-                width: 100%;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 10px;
-            }
-        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -561,8 +591,6 @@
                 display: none !important;
             }
         }
-
-       
     </style>
 </head>
 <body>
@@ -750,7 +778,7 @@
                     <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
                 </div>
             </div>
         </div>
@@ -869,50 +897,94 @@
                     </label>
                 </div>
             </div>
-            <div class="container">
-                <div class="form-container">
-                    <form>
-                        <div class="mb-3">
-                            <div class="input-group">
-                                <span class="input-group-text">
-                                    <img src="img/Digiproducts_services/name.svg" alt="Name Icon">
-                                </span>
-                                <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
-                            </div>
-                        </div>
-                        <div class="row g-3">
-                            <div class="col-md-6">
+            <div class="showinweb">
+                <div class="container">
+                    <div class="form-container">
+                        <form>
+                            <div class="mb-3">
                                 <div class="input-group">
                                     <span class="input-group-text">
-                                        <img src="img/Digiproducts_services/phone.svg" alt="Phone Icon">
+                                        <img src="img/Digiproducts_services/name.svg" alt="Name Icon">
                                     </span>
-                                    <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
+                                    <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
                                 </div>
                             </div>
-                            <div class="col-md-6">
-                                <div class="input-group">
-                                    <span class="input-group-text">
-                                        <img src="img/Digiproducts_services/email.svg" alt="Email Icon">
-                                    </span>
-                                    <input type="email" class="form-control" placeholder="Enter Email" id="EmailAddressID" required>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <img src="img/Digiproducts_services/phone.svg" alt="Phone Icon">
+                                        </span>
+                                        <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <img src="img/Digiproducts_services/email.svg" alt="Email Icon">
+                                        </span>
+                                        <input type="email" class="form-control" placeholder="Enter Email" id="EmailAddressID" required>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="mt-3">
-                            <textarea class="form-control" rows="4" placeholder="Type something..." id="MessageID" required></textarea>
-                        </div>
-                        <div class="mt-4 text-center">
-                            <button type="submit" class="btn-custom w-100" onclick="Save()">
-                                <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
-                            </button>
-                        </div>
-                    </form>
+                            <div class="mt-3">
+                                <textarea class="form-control" rows="4" placeholder="Type something..." id="MessageID" required></textarea>
+                            </div>
+                            <div class="mt-4 text-center">
+                                <button type="submit" class="btn-custom w-100" onclick="Save()">
+                                    <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
+                                </button>
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
+
         </div>
+        <div class="showinmob">
+            <div class="form-container">
+                <form>
+                    <div class="mb-3">
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <img src="img/digiproducts_services/name.svg" alt="Name Icon">
+                            </span>
+                            <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
+                                </span>
+                                <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <img src="img/digiproducts_services/email.svg" alt="Email Icon">
+                                </span>
+                                <input type="email" class="form-control" placeholder="Enter Email" id="EmailAddressID" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <textarea class="form-control" rows="4" placeholder="Type something..." id="MessageID" required></textarea>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <button type="submit" class="btn-custom w-100" onclick="Save()">
+                            <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send Enquiry
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
         <div style="text-align:center">
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ MNCs and businesses</b></h2>
-            <marquee behavior="scroll" direction="left">
+            <marquee behavior="scroll" direction="left" style="background-color:#fff">
                 <img src="img/about-us/aboutus-logo 1.png" />
             </marquee>
             <label style="font-size:18px;letter-spacing:1px">
@@ -962,7 +1034,10 @@
         <div style="background-color: #F4F7FA">
             <div class="container">
                 <div class="row  mt-3">
-                    <div class="col-lg-7 mt-3">
+                    <div class="col-lg-5 order-1 order-lg-2">
+                        <img src="img/Digiproducts_services/Digilmp 1.png" style="width:100%" />
+                    </div>
+                    <div class="col-lg-7 mt-3 order-2 order-lg-1">
                         <label style="color:grey;letter-spacing:2px">HOW IS digiLMS  IS DIFFREENT FROM ANY OTHER LEARNING MANAGEMENT PLATFORM?</label>
                         <h1 style="font-weight:700">digiLMS:Learning Management System</h1>
                         <ul style="color: grey; letter-spacing: 1px; font-size: 18px; list-style: inside;">
@@ -976,9 +1051,6 @@
                             <li>Yearly maintenance is included</li>
                             <li>Multilingual application supporting languages like Arabic, Chinese, Malay, Indonesian, Thai and Filipino</li>
                         </ul>
-                    </div>
-                    <div class="col-lg-5">
-                        <img src="img/Digiproducts_services/Digilmp 1.png" style="width:100%" />
                     </div>
                 </div>
             </div>
@@ -1345,7 +1417,7 @@
                 </ul>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
                     <li><a href="digifms.html">digiFMS</a></li>
@@ -1360,7 +1432,7 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
                 <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
                 <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
