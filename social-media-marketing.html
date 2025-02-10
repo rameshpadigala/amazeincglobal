@@ -678,6 +678,7 @@
             border-radius: 5px;
             text-decoration: none;
             font-size: 16px;
+            cursor: pointer;
         }
 
         .mobile-card .inquire-now {
@@ -689,6 +690,7 @@
             border-radius: 5px;
             text-decoration: none;
             font-size: 16px;
+            cursor: pointer;
         }
 
 
@@ -1415,7 +1417,7 @@
                     <div><h5>Reporting :</h5></div>
                     <div><h5>Once a month</h5></div>
                 </div>
-                <a href="#" class="inquire-now">Enquire  Now</a>
+                <a href="reach-us.html" class="inquire-now">Enquire  Now</a>
             </div>
 
             <div class="pricing-card" style="background-color: #2E3C4E;">
@@ -1490,7 +1492,7 @@
                 </div>
 
 
-                <a href="#" class="inquire-now">Enquire  Now</a>
+                <a href="reach-us.html" class="inquire-now">Enquire  Now</a>
             </div>
 
             <div class="pricing-card">
@@ -1569,7 +1571,22 @@
             </div>
         </div>
 
+        <script>
+            // Handle dropdowns opening/closing
+            document.querySelectorAll('.pricecarddropdown h3, .mobiledropdown h3').forEach(header => {
+                header.addEventListener('click', function (event) {
+                    const pricecarddropdown = event.target.closest('.pricecarddropdown, .mobiledropdown');
+                    pricecarddropdown.classList.toggle('open');
+                });
+            });
 
+            // Toggle mobile details view
+            function toggleDetails(id) {
+                var details = document.getElementById(id);
+                details.style.display = details.style.display === "block" ? "none" : "block";
+            }
+
+        </script>
 
         <div class="row mobilecontainerview">
             <div class="col-1"></div>
@@ -1651,7 +1668,7 @@
                                 <div><h5>Reporting :</h5></div>
                                 <div><h5>Once a month</h5></div>
                             </div>
-                            <a href="#" class="inquire-now">Enquire  Now</a>
+                            <a href="reach-us.html" class="inquire-now">Enquire  Now</a>
                         </div>
                     </div>
 
