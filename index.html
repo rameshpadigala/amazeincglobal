@@ -2202,10 +2202,15 @@
                 nextBtn.addEventListener("click", () => moveCarousel(1));
                 prevBtn.addEventListener("click", () => moveCarousel(-1));
                 updateArrows();  // Initial update for the arrows
+
+                // Auto-slide functionality
+                setInterval(() => {
+                    moveCarousel(1);
+                }, 10000); // Slide every 10 seconds
             }
         });
-
     </script>
+
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const productDropdown = document.getElementById("dropdowntoggle");
