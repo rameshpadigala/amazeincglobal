@@ -23,6 +23,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+          rel="stylesheet">
 
     <style>
 
@@ -157,8 +161,8 @@
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /*  display: flex;
+            justify-content: center;*/
         }
 
         .headerdiv a {
@@ -206,7 +210,7 @@
 
         .webdigicard {
             flex: 0 0 25%;
-            height: 55vh;
+            height: auto;
             max-width: 295px;
             padding: 20px;
             margin: 0px 20px;
@@ -382,7 +386,7 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
+            font-family: "Raleway", sans-serif;
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -484,16 +488,10 @@
                 }
         }
 
-        .frame-background {
-            background-color: #2E3C4E;
-            padding: 2%;
-            height: auto;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-
         .frame-card {
+            display: flex;
+            flex-direction: column; /* Stack content vertically within each card */
+            justify-content: space-between; /* Distribute space evenly */
             background-color: #fff;
             color: #333;
             border-radius: 10px;
@@ -504,6 +502,34 @@
             max-width: 300px;
             margin: 10px;
         }
+
+        .link-container {
+            display: flex;
+            justify-content: flex-start; /* Align the link and icon on the same line */
+            align-items: center;
+            margin-top: auto;
+        }
+
+        .frame-background {
+            background-color: #2E3C4E;
+            padding: 2%;
+            height: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        /*.frame-card {
+            background-color: #fff;
+            color: #333;
+            border-radius: 10px;
+            padding: 1%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            max-width: 300px;
+            margin: 10px;
+        }*/
 
 
         .frame-icon {
@@ -536,6 +562,21 @@
                 max-width: max-content;
                 padding: 10px;
             }
+
+            .frame-description {
+                text-align: center;
+            }
+
+            .frame-section {
+                text-align: center;
+            }
+
+            .link-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: auto;
+            }
         }
 
 
@@ -551,8 +592,7 @@
             background: none;
             color: #A1BF36;
             text-align: left;
-        } 
-       
+        }
 
         .footer-container {
             display: flex;
@@ -565,8 +605,8 @@
         }
 
         .footer-logo {
-            flex: 1 1 300px;
             max-width: 300px;
+            margin-right: 12%;
         }
 
             .footer-logo img {
@@ -582,6 +622,7 @@
                 margin: 0;
             }
 
+
         .footer-links {
             flex: 1 1 200px;
             display: flex;
@@ -593,12 +634,14 @@
                 color: #476D9D;
                 font-size: 18px;
                 font-weight: 700;
+                margin-bottom: 10px;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
                 margin: 0;
+                margin-top: 15px;
             }
 
             .footer-links li {
@@ -611,12 +654,71 @@
                     text-decoration: none;
                 }
 
+
+        .footer-products {
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+
+
+        @media (min-width: 1025px) {
+            .footer-products {
+                min-height: 100px;
+            }
+
+            .footer-links:not(.footer-products) {
+                align-self: flex-start;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .footer-links {
+                flex: 0 0 auto;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+        }
+
+
         .footer-bottom {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            padding: 1px 0;
+            padding: 5px 0;
             border-top: 1px solid #ddd;
             text-align: center;
             gap: 20px;
@@ -636,45 +738,7 @@
             justify-content: center;
         }
 
-        @media (min-width: 1025px) {
-            .footer-container {
-                display: flex;
-                align-items: flex-start;
-            }
 
-            .footer-logo p {
-                min-height: 100px;
-            }
-
-            .footer-links ul {
-                display: flex;
-                flex-wrap: wrap;
-                min-height: 100px;
-                align-items: flex-start;
-            }
-
-            .footer-links li {
-                flex: 1 1 auto;
-                min-width: 150px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                /*text-align: center;*/
-                justify-content: center;
-            }
-
-            .footer-links {
-                width: 100%;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 10px;
-            }
-        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -980,15 +1044,18 @@
 
         .grid-card {
             max-width: 95%;
-            height: 85vh;
+            height: auto;
             overflow: hidden;
             border-radius: 20px;
             background-color: white;
             /* padding: 10px; */
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 9%;
+            margin: 3%;
+            /*    margin-top: 5%;
             margin-left: 1%;
-            margin-bottom: 1%;
+            margin-bottom: 1%;*/
+            display: flex;
+            justify-content: center;
         }
 
         .responsive-img {
@@ -1007,13 +1074,14 @@
             display: flex;
             align-items: center;
             gap: 15px;
-            flex-shrink: 0; /* Prevent shrinking */
+            flex-shrink: 0;
+            width: auto;
         }
 
             .info-card img {
                 width: 70px;
                 height: auto;
-                object-fit: cover; /* Ensure the image maintains aspect ratio */
+                object-fit: cover;
             }
 
         .infoone-card {
@@ -1024,16 +1092,17 @@
             flex-direction: column;
             border-radius: 17px;
             text-align: center;
-            margin-top: 10px;
+            /*margin-top: 10px;*/
+            margin-bottom: 5px;
             height: auto;
-            min-height: 120px; /* Ensure consistent card height */
-            flex-shrink: 0; /* Prevent shrinking */
+            min-height: 120px;
+            flex-shrink: 0;
         }
 
             .infoone-card img {
                 width: 70px;
                 height: auto;
-                object-fit: cover; /* Ensure the image maintains aspect ratio */
+                object-fit: cover;
             }
 
             .infoone-card p {
@@ -1124,6 +1193,7 @@
         .subdiv {
             margin-bottom: auto;
         }
+
         .learn-div {
             display: flex;
             justify-content: center;
@@ -1317,7 +1387,7 @@
                     <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
                 </div>
             </div>
         </div>
@@ -1401,30 +1471,33 @@
 
     <main style="margin-top:70px">
 
-        <div class="row onlyweb no-gutters">
+        <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important;">
             <div class="col-7">
                 <img src="img/index/mainframe.png" class="responsive-img" />
             </div>
             <div class="col-5">
-                <h3 style="text-align:center">News Feed</h3>
 
                 <div class="row grid-card">
+                    <div class="col-12">
+                        <h3 style="text-align:center">News Feed</h3>
+
+                    </div>
                     <div class="col-12 info-card">
                         <img src="img/products/digiOffice.svg" alt="icon">
                         <p><strong>digiOffice: </strong><br /> New security and UI enhancements are now live!</p>
                     </div>
-                    <div class="col-6 mt-4">
+                    <div class="col-6 mt-2 mb-2">
 
                         <div class="infoone-card">
                             <img src="img/products/digiOffice.svg" alt="icon">
                             <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
                         </div>
-                        <div class="infoone-card">
+                        <div class="infoone-card justify-content-center" style="height:50%;">
                             <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
                         </div>
 
                     </div>
-                    <div class="col-6 mt-4">
+                    <div class="col-6 mt-2 mb-2">
 
                         <div class="infoone-card" onclick="window.location.href='digicrm.html'">
                             <img src="img/products/digiCRM.svg" alt="icon">
@@ -1432,7 +1505,7 @@
                                 CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
                             </p>
                         </div>
-                        <div class="infoone-card highlight" onclick="window.location.href='digipm.html'">
+                        <div class="infoone-card highlight justify-content-center" onclick="window.location.href='digipm.html'">
                             <p>
                                 Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.
                             </p>
@@ -1714,11 +1787,18 @@
                         if (index >= totalCards - visibleCards) {
                             index = -1;
                         }
-                    }, 3000);
+                    }, 10000); // Auto-slide every 10 seconds
                 }
 
                 function stopAutoSlide() {
                     clearInterval(autoSlide);
+                }
+
+                function delayedAutoSlide() {
+                    stopAutoSlide();
+                    setTimeout(() => {
+                        startAutoSlide();
+                    }, 15000); // Pause for 15 seconds before restarting auto-slide
                 }
 
                 // Delay auto-sliding for 5 seconds
@@ -1729,39 +1809,29 @@
                 nextBtn.addEventListener("click", () => {
                     stopAutoSlide();
                     moveCarousel(1);
+                    delayedAutoSlide();
                 });
 
                 prevBtn.addEventListener("click", () => {
                     stopAutoSlide();
                     moveCarousel(-1);
+                    delayedAutoSlide();
                 });
 
                 // Pause auto-slide on hover
                 track.addEventListener("mouseenter", stopAutoSlide);
-                track.addEventListener("mouseleave", startAutoSlide);
+                track.addEventListener("mouseleave", delayedAutoSlide);
 
                 updateArrows();
             });
-
-
         </script>
+
 
 
 
         <div class="mobile-view-container">
             <div class="container cardsrow">
                 <div class="cards-wrapper">
-                    <div class="digicard">
-                        <img src="img/products/ic-digiFMS.svg" class="crdimage" />
-                        <label class="cardlabel">digiFMS</label>
-                        <label>
-                            Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory, assets and maintenance work orders.
-                        </label>
-                        <button class="digicardbutton" onclick="window.location.href='digifms.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
                     <div class="digicard">
                         <img src="img/products/ic-digiOffice.svg" class="crdimage" />
                         <label class="cardlabel">digiOffice</label>
@@ -1775,13 +1845,13 @@
                         </button>
                     </div>
                     <div class="digicard">
-                        <img src="img/products/ic-digiSchool.svg" class="crdimage" />
-                        <label class="cardlabel">digiSchool</label>
+                        <img src="img/products/ic-digiClinic.svg" class="crdimage" />
+                        <label class="cardlabel">digiClinic</label>
                         <label>
-                            digiSchool is a school ERP platform that helps school management manage multiple branches of the school.
+                            A smart healthcare platform that simplifies doctor appointment booking and homecare services. Connect with local clinics, nurses, physiotherapists, and midwives effortlessly.
                         </label>
 
-                        <button class="digicardbutton" onclick="window.location.href='digischool.html'">
+                        <button class="digicardbutton" onclick="window.location.href='digiclinic.html'">
                             Learn More
                             <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                         </button>
@@ -1796,6 +1866,31 @@
                             <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                         </button>
                     </div>
+                    <div class="digicard">
+                        <img src="img/products/ic-digiFMS.svg" class="crdimage" />
+                        <label class="cardlabel">digiFMS</label>
+                        <label>
+                            Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory, assets and maintenance work orders.
+                        </label>
+                        <button class="digicardbutton" onclick="window.location.href='digifms.html'">
+                            Learn More
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                        </button>
+                    </div>
+
+                    <div class="digicard">
+                        <img src="img/products/ic-digiSchool.svg" class="crdimage" />
+                        <label class="cardlabel">digiSchool</label>
+                        <label>
+                            digiSchool is a school ERP platform that helps school management manage multiple branches of the school.
+                        </label>
+
+                        <button class="digicardbutton" onclick="window.location.href='digischool.html'">
+                            Learn More
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                        </button>
+                    </div>
+
                     <div class="digicard">
                         <img src="img/products/ic-digiHospital.svg" class="crdimage" />
                         <label class="cardlabel">digiHospital</label>
@@ -1820,18 +1915,7 @@
                             <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                         </button>
                     </div>
-                    <div class="digicard">
-                        <img src="img/products/ic-digiClinic.svg" class="crdimage" />
-                        <label class="cardlabel">digiClinic</label>
-                        <label>
-                            A smart healthcare platform that simplifies doctor appointment booking and homecare services. Connect with local clinics, nurses, physiotherapists, and midwives effortlessly.
-                        </label>
 
-                        <button class="digicardbutton" onclick="window.location.href='digiclinic.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
                     <div class="digicard">
                         <img src="img/products/ic-digiCMS.svg" class="crdimage" />
                         <label class="cardlabel">digiCMS</label>
@@ -1863,8 +1947,8 @@
         </div>
         <div class="main-wrapper">
             <div class="text-section">
-                <label style="color: #6a7682; font-size: 12px; ">Service Catalog</label>
-                <h2 style="font-size: 34px;"><b>Unleashing Innovation and <br /> Efficiency</b></h2>
+                <label style="color: #000; font-size: 30px; "><b>Service Catalog</b></label>
+                <h2 style="font-size: 25px;"><b>Unleashing Innovation and Efficiency</b></h2>
                 <p style="color: #6a7682; font-size: 18px ">Maximize Your Business Potential with our Expert IT Consulting.</p>
                 <div class="services">
                     <div class="service">
@@ -1905,28 +1989,35 @@
         <div class="row frame-background" style="display: flex; justify-content: center;">
             <div class="col-3 frame-card">
                 <img src="img/index/digimartframe.png" class="frame-icon" />
-                <div>
-                    <h6 class="frame-section">Digitial Marketing</h6>
 
-                    <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
+                <h6 class="frame-section">Digitial Marketing</h6>
+
+                <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
+
+                <div class="link-container">
                     <a class="framelink" href="digital-marketing-usa.html">Learn More<img src="img/icons/Icon Right.svg"></a>
                 </div>
+
             </div>
 
             <div class="col-3 frame-card">
                 <img src="img/index/searchengineframe.png" class="frame-icon" />
-                <div>
-                    <h6 class="frame-section">Search Engine Optimization</h6>
-                    <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+
+                <h6 class="frame-section">Search Engine Optimization</h6>
+                <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+
+                <div class="link-container">
                     <a class="framelink" href="seo-services-usa.html">Learn More<img src="img/icons/Icon Right.svg"></a>
                 </div>
             </div>
 
             <div class="col-3 frame-card">
                 <img src="img/index/amazekitframe.png" class="frame-icon" />
-                <div>
-                    <h6 class="frame-section">Amaze Starter Kit</h6>
-                    <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
+
+                <h6 class="frame-section">Amaze Starter Kit</h6>
+                <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
+
+                <div class="link-container">
                     <a class="framelink" href="amaze-starter-kit.html">Learn More<img src="img/icons/Icon Right.svg"></a>
 
 
@@ -2010,7 +2101,7 @@
                 </ul>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
                     <li><a href="digifms.html">digiFMS</a></li>
@@ -2025,7 +2116,7 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
                 <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
                 <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>

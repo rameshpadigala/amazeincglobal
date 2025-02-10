@@ -23,28 +23,30 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+          rel="stylesheet">
 
     <style>
 
         body {
-            font-family: Arial, sans-serif;
+            font-family: "Raleway", sans-serif;
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            background-color: #fff;
+            background-color: #f8f9fa;
             overflow-x: hidden;
         }
 
         header {
-            /*padding:1rem;*/
             background: #fff;
-            /*box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);*/
             position: fixed !important;
             top: 0;
             width: 100%;
             z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
+            /*  display: flex;
+        justify-content: center;*/
         }
 
         .showinweb {
@@ -139,6 +141,7 @@
                     color: #000;
                     text-decoration: none;
                 }
+
         .footer-container {
             display: flex;
             flex-wrap: wrap;
@@ -150,8 +153,8 @@
         }
 
         .footer-logo {
-            flex: 1 1 300px;
             max-width: 300px;
+            margin-right: 12%;
         }
 
             .footer-logo img {
@@ -167,6 +170,7 @@
                 margin: 0;
             }
 
+
         .footer-links {
             flex: 1 1 200px;
             display: flex;
@@ -178,12 +182,14 @@
                 color: #476D9D;
                 font-size: 18px;
                 font-weight: 700;
+                margin-bottom: 10px;
             }
 
             .footer-links ul {
                 list-style: none;
                 padding: 0;
                 margin: 0;
+                margin-top: 15px;
             }
 
             .footer-links li {
@@ -196,12 +202,71 @@
                     text-decoration: none;
                 }
 
+
+        .footer-products {
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                min-height: 100px;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 auto;
+                min-width: 150px;
+            }
+
+
+        @media (min-width: 1025px) {
+            .footer-products {
+                min-height: 100px;
+            }
+
+            .footer-links:not(.footer-products) {
+                align-self: flex-start;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .footer-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .footer-links {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .footer-links {
+                flex: 0 0 auto;
+            }
+        }
+
+        footer {
+            display: flex;
+            flex-direction: column;
+            background: #f8f9fa;
+        }
+
+
         .footer-bottom {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            padding: 1px 0;
+            padding: 5px 0;
             border-top: 1px solid #ddd;
             text-align: center;
             gap: 20px;
@@ -221,45 +286,7 @@
             justify-content: center;
         }
 
-        @media (min-width: 1025px) {
-            .footer-container {
-                display: flex;
-                align-items: flex-start;
-            }
 
-            .footer-logo p {
-                min-height: 100px;
-            }
-
-            .footer-links ul {
-                display: flex;
-                flex-wrap: wrap;
-                min-height: 100px;
-                align-items: flex-start;
-            }
-
-            .footer-links li {
-                flex: 1 1 auto;
-                min-width: 150px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                /*text-align: center;*/
-                justify-content: center;
-            }
-
-            .footer-links {
-                width: 100%;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 10px;
-            }
-        } 
 
         @media only screen and (max-width: 600px) {
             .showinweb {
@@ -291,22 +318,7 @@
             }
         }
 
-        footer {
-            display: flex;
-            flex-direction: column;
-            background: #f8f9fa;
-            padding: 40px 20px;
-        }
 
-        @media (max-width: 768px) {
-            .footer-container {
-                flex-direction: column;
-            }
-
-            .footer-links {
-                margin-top: 20px;
-            }
-        }
 
         .stats-section h2 {
             font-size: 3rem;
@@ -341,73 +353,6 @@
             color: white;
         }
 
-
-
-        .frame-background {
-            background-color: #2E3C4E;
-            padding: 2%;
-            height: auto;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-
-        .frame-card {
-            background-color: #fff;
-            color: #333;
-            border-radius: 10px;
-            padding: 1%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
-            width: 100%;
-            max-width: 300px;
-            margin: 10px;
-        }
-
-
-        .frame-icon {
-            width: 100%;
-            height: auto;
-            border-radius: 2px;
-        }
-
-        .frame-section {
-            color: #476D9D;
-            font-weight: 700;
-            font-size: 17px;
-            margin: 4% 0;
-        }
-
-        .frame-description {
-            color: #6A7682;
-            font-size: 14px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: 24px;
-            letter-spacing: 0.5px;
-        }
-
-
-        @media (max-width: 768px) {
-            .frame-card {
-                width: 100%;
-                margin: 10px 0;
-            }
-        }
-
-        @media (min-width: 769px) {
-            .frame-card {
-                width: 30%;
-            }
-        }
-
-        .framelink {
-            border: none;
-            outline: none;
-            background: none;
-            color: #A1BF36;
-            text-align: left;
-        }
 
         .marquee {
             width: 100%;
@@ -471,6 +416,7 @@
             font-weight: 400;
             line-height: 27px;
             letter-spacing: 0.5px;
+            margin: 0px;
         }
 
         .frame-head {
@@ -488,7 +434,7 @@
 
         .home-head-section {
             text-align: center;
-            /*margin-top: 105px;*/
+            margin-top: 105px;
         }
 
         .head-font {
@@ -743,15 +689,6 @@
             }
 
 
-        header {
-            background: #fff;
-            position: fixed !important;
-            top: 0;
-            width: 100%;
-            z-index: 1000 !important;
-            display: flex;
-            justify-content: center;
-        }
 
         .headerdiv a {
             text-decoration: none;
@@ -947,7 +884,7 @@
                     <a href="blogs.html">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Register</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
                 </div>
             </div>
         </div>
@@ -1017,6 +954,7 @@
                             <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
                         </ul>
                     </li>
+
                     <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
                     <li><a href="blogs.html">Blogs</a></li>
@@ -1025,10 +963,10 @@
 
         </div>
     </header>
-    <main style="margin-top: 100px;">
+    <main style="margin-top:100px;">
 
 
-        <div class="row align-items-center">
+        <div class="row align-items-center" style="background-color:white">
             <div class="col-md-1 d-none d-md-block">
 
             </div>
@@ -1044,7 +982,7 @@
 
 
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center webview">
-                <img src="img/apptesting/backgroundframe.svg" class="img-fluid" />
+                <img src="img/apptesting/backgroundframe.svg" class="img-fluid" style=" max-width: 85%;" />
             </div>
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
                 <img src="img/apptesting/mobileframe.png" class="img-fluid" />
@@ -1058,7 +996,7 @@
         <div class="row mt-5 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
                 <h2 class="trusted">Trusted by over 100+ MNCs and businesses</h2>
-                <marquee behavior="scroll" direction="left">
+                <marquee behavior="scroll" direction="left" style="background-color:#fff">
                     <img src="img/about-us/aboutus-logo 1.png" />
                 </marquee>
             </div>
@@ -1152,6 +1090,10 @@
 
         </div>
 
+
+
+
+
         <div class="stats-section">
             <p style="color:white;text-align:center">WE RE ON A MISSION TO</p>
             <h2>Help Business Grow Faster than Ever</h2>
@@ -1224,7 +1166,7 @@
                 </ul>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
                     <li><a href="digifms.html">digiFMS</a></li>
@@ -1239,7 +1181,7 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                 <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href=" https://www.facebook.com/AmazeOneUSA/"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeoneusa/"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
                 <a href="https://twitter.com/AmazeOne1"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
                 <a href="https://www.linkedin.com/company/amaze-one/"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
@@ -1251,6 +1193,7 @@
             <span class="footer-txt">© <span id="year"></span> Amaze One. All rights reserved.</span>
         </div>
     </footer>
+
     <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
 
     <div id="preloader"></div>
@@ -1261,7 +1204,6 @@
             document.getElementById("year").textContent = year;
         });
     </script>
-
     <script src="js/main.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
