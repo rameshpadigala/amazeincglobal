@@ -483,20 +483,10 @@
                     height: auto;
                 }
         }
-        .link-container{
-            margin-top:auto;
-        }
-
-        .frame-background {
-            background-color: #2E3C4E;
-            padding: 2%;
-            height: auto;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-
         .frame-card {
+            display: flex;
+            flex-direction: column; /* Stack content vertically within each card */
+            justify-content: space-between; /* Distribute space evenly */
             background-color: #fff;
             color: #333;
             border-radius: 10px;
@@ -507,6 +497,33 @@
             max-width: 300px;
             margin: 10px;
         }
+
+        .link-container {
+            display: flex;
+            justify-content: flex-start; /* Align the link and icon on the same line */
+            align-items: center;
+            margin-top: auto;
+        }
+        .frame-background {
+            background-color: #2E3C4E;
+            padding: 2%;
+            height: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        /*.frame-card {
+            background-color: #fff;
+            color: #333;
+            border-radius: 10px;
+            padding: 1%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            max-width: 300px;
+            margin: 10px;
+        }*/
 
 
         .frame-icon {
