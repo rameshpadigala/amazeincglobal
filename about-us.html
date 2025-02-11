@@ -38,7 +38,17 @@
                 overflow-x: hidden !important;
             }
         }
+        @media (min-width: 992px) {
+            .desktop-margin {
+                margin-top: 8rem !important;
+            }
+        }
 
+        @media (max-width: 991px) {
+            .desktop-margin {
+                margin-top: 0 !important;
+            }
+        }
         @media (max-width: 768px) {
             .card {
                 flex: 0 0 48%;
@@ -50,9 +60,11 @@
                 width: 100% !important;
             }
         }
+
         body {
             font-family: "Raleway", sans-serif;
         }
+
         header {
             background: #fff;
             position: fixed !important;
@@ -117,9 +129,9 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -50rem;
+            right:-55rem;
             background-color: #fff;
-            min-width: 100rem;
+            min-width: 106rem;
             min-height: 17rem;
             z-index: 1;
         }
@@ -658,6 +670,15 @@
             outline: none;
         }
     </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSEZWV53Q3"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-VSEZWV53Q3');
+    </script>
 </head>
 
 <body>
@@ -678,8 +699,8 @@
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
                             <div class="row">
-                                <div class="col-lg-1"></div>
-                                <div class="col-lg-11 mt-4">
+                                <div class="col-lg-2"></div>
+                                <div class="col-lg-8 mt-4">
                                     <div class="row indiv">
                                         <div class="col-lg-4">
                                             <div class="row">
@@ -770,6 +791,7 @@
                                         </div>
                                     </div>
                                 </div>
+                                 <div class="col-lg-2"></div>
                             </div>
                         </div>
                     </div>
@@ -777,66 +799,72 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right: -40rem; ">
+                        <div class="dropdown-content mt-3" style=" right:-45rem; ">
                             <div class="row">
-                                <div class="col-lg-1"></div>
-                                <div class="col-lg-4 mt-4">
+                                <div class="col-lg-2"></div>
+                                <div class="col-lg-8">
                                     <div class="row">
-                                        <div class="col-lg-1">
-                                            <img src="img/services/mob app dev.svg" />
+                                        <div class="col-lg-4 mt-4">
+                                            <div class="row">
+                                                <div class="col-lg-1">
+                                                    <img src="img/services/mob app dev.svg" />
+                                                </div>
+                                                <div class="col-lg-11 mb-4">
+                                                    <h4><a href="mobile-app-development-usa.html">Mobile App Development </a></h4>
+                                                    <label style=" margin-left: 10px; ">Transform Your Ideas into Powerful Mobile Apps with Our Expert Development Services</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-1">
+                                                    <img src="img/services/web app.svg" />
+                                                </div>
+                                                <div class="col-lg-11 mb-4">
+                                                    <h4> <a href="web-app-development-usa.html">Web App Development </a></h4>
+                                                    <label style=" margin-left: 10px; ">Get Your App Off the Ground with our Comprehensive Amaze Starter Kit</label>
+                                                </div>
+                                            </div>
                                         </div>
-                                        <div class="col-lg-11 mb-4">
-                                            <h4><a href="mobile-app-development-usa.html">Mobile App Development </a></h4>
-                                            <label>Transform Your Ideas into Powerful Mobile  <br /> Apps with Our Expert Development Services</label>
+                                        <div class="col-lg-4 mt-4">
+                                            <div class="row">
+                                                <div class="col-lg-1">
+                                                    <img src="img/services/amaze kit.svg" />
+                                                </div>
+                                                <div class="col-lg-11 mb-4">
+                                                    <h4> <a href="amaze-starter-kit.html">Amaze Starter Kit</a></h4>
+                                                    <label style=" margin-left: 10px; ">Unlock the Full Potential of Web Technology with Our Cutting-Edge Web App Development</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-1">
+                                                    <img src="img/services/test.svg" />
+                                                </div>
+                                                <div class="col-lg-11">
+                                                    <h4> <a href="application-testing.html">Application Testing</a></h4>
+                                                    <label style=" margin-left: 10px; ">Ensure Flawless Performance and Exceptional Quality with Our Application Testing Services</label>
+                                                </div>
+                                            </div>
                                         </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-lg-1">
-                                            <img src="img/services/web app.svg" />
-                                        </div>
-                                        <div class="col-lg-11 mb-4">
-                                            <h4> <a href="web-app-development-usa.html">Web App Development </a></h4>
-                                            <label>Get Your App Off the Ground with our <br /> Comprehensive Amaze Starter Kit</label>
+                                        <div class="col-lg-1"></div>
+                                        <div class="col-lg-3 mt-4">
+                                            <div class="row">
+                                                <div class="col-lg-2">
+                                                    <img src="img/services/digital marketing.svg" />
+                                                </div>
+                                                <div class="col-lg-10">
+                                                    <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
+                                                    <ul class="listmenu">
+                                                        <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
+                                                        <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
+                                                        <li><a style="font-size:16px" href="social-media-optimization.html">SMO</a></li>
+                                                        <li><a style="font-size:16px" href="app-store-optimization.html">ASO</a></li>
+                                                        <li><a style="font-size:16px" href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
-                                <div class="col-lg-4 mt-4">
-                                    <div class="row">
-                                        <div class="col-lg-1">
-                                            <img src="img/services/amaze kit.svg" />
-                                        </div>
-                                        <div class="col-lg-11 mb-4">
-                                            <h4> <a href="amaze-starter-kit.html">Amaze Starter Kit</a></h4>
-                                            <label>Unlock the Full Potential of Web Technology <br /> with Our Cutting-Edge Web App Development</label>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-lg-1">
-                                            <img src="img/services/test.svg" />
-                                        </div>
-                                        <div class="col-lg-11">
-                                            <h4> <a href="application-testing.html">Application Testing</a></h4>
-                                            <label>Ensure Flawless Performance and Exceptional <br /> Quality with Our Application Testing Services</label>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-3 mt-4">
-                                    <div class="row">
-                                        <div class="col-lg-2">
-                                            <img src="img/services/digital marketing.svg" />
-                                        </div>
-                                        <div class="col-lg-10">
-                                            <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
-                                            <ul class="listmenu">
-                                                <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
-                                                <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
-                                                <li><a style="font-size:16px" href="social-media-optimization.html">SMO</a></li>
-                                                <li><a style="font-size:16px" href="app-store-optimization.html">ASO</a></li>
-                                                <li><a style="font-size:16px" href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
+                                <div class="col-lg-2"></div>
                             </div>
                         </div>
                     </div>
@@ -925,10 +953,10 @@
         </div>
     </header>
 
-    <main >
+    <main style="margin-top: 60px;">
         <div class="container-fluid">
             <div class="row" style="background: linear-gradient(to bottom right,#fff,#f9fdd7);">
-                <div class="col-lg-7" style="margin-top: 100px;">
+                <div class="col-lg-7" style="margin-top: 10px;">
                     <h6>WHAT DRIVES US</h6>
                     <h1><b>Amaze One: Leading technology solutions provider specializing in software innovation, web development, and digital transformation.</b></h1>
                     <p>
@@ -1083,10 +1111,10 @@
         </div>
         <div class="row align-items-center" style="background-color: #2c3e50;padding: 20px 0;">
             <div class="row w-100">
-                <div class="col-12 col-lg-5" style="background-image: url('img/common/Frame 2383.png'); background-size: cover; background-position: center; height: 300px;">
+                <div class="col-12 col-lg-5" >
                     <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-                <div class="col-12 col-lg-7 text-center text-lg-left" style="margin-top:30px; padding-left: 10px;">
+<div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
