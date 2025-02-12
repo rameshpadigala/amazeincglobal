@@ -366,8 +366,25 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digioffice background.png');
-            margin-top: -8%;
+            /*margin-top: -8%;*/
         }
+        @media (max-width: 768px) {
+            .container-fluid {
+                background-image: url('img/digiproducts_services/digioffice background.png');
+                background-size: cover; 
+                background-position: center;
+                background-repeat: no-repeat;
+                width: 50vh;
+                height: 30vh; 
+                min-height: 100%; 
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                /* align-items: center; */
+            }
+        }
+
+       
 
         .topdiv label {
             color: grey;
@@ -961,18 +978,18 @@
     </script>
     <main style="margin-top: 50px;">
         <div class="container-fluid">
-            <div class="row topdiv">
+             
+            <div class="row">
                 <div class="col-lg-1"></div>
-                <div class="col-lg-5" style="margin-top:10%">
+                <div class="col-lg-11">
                     <label style="letter-spacing:2px">HR PLATFORM SOLUTION </label>
                     <h1 class="mt-2"><b>What is digiOffice?</b></h1>
-                    <h2>digiOffice: HR Platform Solution</h2>
                     <label>digiOffice is a the best HRMS tool for HR information system helping <br /> companies to manage HR related information and process.</label>
                 </div>
-            </div>
-            <div class="showinweb">
-                <div class="container">
-                    <div class="form-container">
+                <div class="col-lg-1"></div>
+
+                <div class="col-lg-11 showinweb" style="margin-bottom:10%">
+                    <div class="d-flex">
                         <form>
                             <div class="mb-3">
                                 <div class="input-group">
@@ -1012,7 +1029,8 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div>      
+        
         <div class="showinmob">
             <div class="form-container">
                 <form>
