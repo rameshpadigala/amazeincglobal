@@ -110,14 +110,17 @@
         }
 
         .card {
-            width: 22%;
-            padding: 25px;
+            width: 20%;
+            padding: 30px;
             display: flex;
+            flex-wrap: wrap;
             justify-content: space-between;
-            flex-direction: row;
+            flex-direction: column;
             border-radius: 8px;
             box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
         }
+
+       
 
             .card h4 {
                 font-size: 20px;
@@ -126,9 +129,8 @@
             }
 
             .card img {
-                width: 50px;
-                height: 50px;
-                margin-top: -15px;
+                width: 50px; 
+                margin-top: -20px;
             }
 
             .card label {
@@ -136,13 +138,23 @@
             }
 
         .link {
-            margin-top: 25px;
+            margin-top: 20px; 
         }
 
         .card a {
             text-decoration: none;
             color: #76b947;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 5px; 
         }
+
+            .card a img {
+                width: 15px;
+                height: 15px;
+            }
+
 
         .arrow {
             font-size: 16px;
@@ -233,7 +245,7 @@
             position: absolute;
             right: -55rem;
             background-color: #fff;
-            min-width: 106rem;
+            min-width: 110rem;
             min-height: 17rem;
         }
 
@@ -759,7 +771,7 @@
                         <a href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style=" right:-45rem; ">
+                        <div class="dropdown-content mt-3" style=" right:-50rem; ">
                             <div class="row">
                                 <div class="col-lg-2"></div>
                                 <div class="col-lg-8">
@@ -958,7 +970,10 @@
         <div class="boxcontainer">
             <div class="middiv">
                 <div class="card">
+
                     <div>
+                        <img src="img/services/webApp.svg" alt="Web App Development" style=" float: right;">
+
                         <h4>Web App Development</h4>
                         <label>Crafting technology through web application</label>
                         <div class="link">
@@ -967,10 +982,11 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/webApp.svg" alt="Web App Development">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/mobApp.svg" alt="Mobile App Development" style=" float: right;">
+
                         <h4>Mobile App Development</h4>
                         <label>Developing novel mobile applications</label>
                         <div class="link">
@@ -979,10 +995,11 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/mobApp.svg" alt="Mobile App Development">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/apptesting.svg" alt="UI/UX Design" style=" float: right;">
+
                         <h4>Application Testing</h4>
                         <label>Fine-tuning software developments through QA</label>
                         <div class="link">
@@ -991,10 +1008,11 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/apptesting.svg" alt="UI/UX Design">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/amazeKit.svg" alt="SEO & Marketing" style=" float: right;">
+
                         <h4>Amaze Starter Kit</h4>
                         <label>The Amaze Starter Kit drives business innovation</label>
                         <div class="link">
@@ -1003,12 +1021,13 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/amazeKit.svg" alt="SEO & Marketing">
                 </div>
             </div>
             <div class="middiv">
                 <div class="card">
                     <div>
+                        <img src="img/services/digitalMarket.svg" alt="Web App Development" style=" float: right;">
+
                         <h4>Digital Marketing</h4>
                         <label>Expert digital marketing for business success</label>
                         <div class="link">
@@ -1017,22 +1036,24 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/digitalMarket.svg" alt="Web App Development">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/seo.svg" alt="Mobile App Development" style=" float: right;">
+
                         <h4>SEO</h4>
                         <label>Amaze One SEO enhances your business's visibility</label>
-                        <div class="link mt-5">
+                        <div class="link">
                             <a href="seo-services-usa.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/seo.svg" alt="Mobile App Development">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/smm.svg" alt="UI/UX Design" style=" float: right;">
+
                         <h4>SMM</h4>
                         <label>Amaze One SMM Enhance's brand's social media impact</label>
                         <div class="link">
@@ -1041,10 +1062,11 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/smm.svg" alt="UI/UX Design">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/smo.svg" alt="SEO & Marketing" style=" float: right;">
+
                         <h4>SMO</h4>
                         <label>Amaze One SMO Optimizie's social presence for brands</label>
                         <div class="link">
@@ -1053,24 +1075,26 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/smo.svg" alt="SEO & Marketing">
                 </div>
             </div>
             <div class="middiv">
                 <div class="card">
                     <div>
+                        <img src="img/services/aso.svg" alt="Web App Development" style=" float: right;">
+
                         <h4>ASO</h4>
-                        <label style="margin-top:15%">Amaze One ASO Defining Metrics for App Success</label>
+                        <label>Amaze One ASO Defining Metrics for App Success</label>
                         <div class="link">
                             <a href="app-store-optimization.html">
                                 Learn more <img src="img/products/arrow.png" style="width: 15px;height: 20px;margin-top: 0%;" />
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/aso.svg" alt="Web App Development">
                 </div>
                 <div class="card">
                     <div>
+                        <img src="img/services/ecommerce.svg" alt="Mobile App Development" style=" float: right;">
+
                         <h4>E-Commerce SEO</h4>
                         <label>Amaze One enhances e-stores online presence</label>
                         <div class="link">
@@ -1079,7 +1103,6 @@
                             </a>
                         </div>
                     </div>
-                    <img src="img/services/ecommerce.svg" alt="Mobile App Development">
                 </div>
             </div>
         </div>
