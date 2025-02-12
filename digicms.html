@@ -391,7 +391,18 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/Digiproducts_services/digiCMS background.png');
-            margin-top: -8%;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container-fluid {
+                background-image: none;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
         }
 
         .topdiv label {
@@ -971,20 +982,23 @@
 
     </script>
     <main style="margin-top: 50px;">
+        <div class="col-12 d-flex justify-content-md-end justify-content-center showinmob">
+            <img src="img/Digiproducts_services/digiCMS background.png" class="img-fluid">
+        </div>
         <div class="container-fluid">
-            <div class="row topdiv">
+            <div class="row">
                 <div class="col-lg-1"></div>
-                <div class="col-lg-5" style="margin-top:10%">
-                    <label style="letter-spacing:2px">SOFTWARE SOLUTION FOR REAL ESTATE COMPANIES</label>
-                    <h1 class="mt-2"><b>What is digiCMS?</b></h1> 
+                <div class="col-lg-11">
+                    <label style="letter-spacing:2px">SOFTWARE SOLUTION FOR REAL ESTATE COMPANIES </label>
+                    <h1 class="mt-2"><b>What is digiCMS?</b></h1>
                     <label>
                         digiCMS is a software solution for Real Estate companies to manage the construction process along with contractor’s management.
                     </label>
                 </div>
-            </div>
-            <div class="showinweb">
-                <div class="container">
-                    <div class="form-container">
+                <div class="col-lg-1"></div>
+
+                <div class="col-lg-11 showinweb" style="margin-bottom:10%">
+                    <div class="d-flex">
                         <form>
                             <div class="mb-3">
                                 <div class="input-group">
@@ -1025,6 +1039,7 @@
                 </div>
             </div>
         </div>
+
         <div class="showinmob">
             <div class="form-container">
                 <form>

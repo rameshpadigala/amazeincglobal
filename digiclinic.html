@@ -364,7 +364,18 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digiclinic background.png');
-            margin-top: -8%;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container-fluid {
+                background-image: none;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
         }
 
         .topdiv label {
@@ -942,20 +953,21 @@
 
     </script>    
     <main style="margin-top: 50px;">
+        <div class="col-12 d-flex justify-content-md-end justify-content-center showinmob">
+            <img src="img/digiproducts_services/digiclinic background.png" class="img-fluid">
+        </div>
         <div class="container-fluid">
-            <div class="row topdiv">
+            <div class="row">
                 <div class="col-lg-1"></div>
-                <div class="col-lg-5" style="margin-top:10%">
-                    <label style="letter-spacing:2px">DIGITIZATION OF CLINIC ACTIVITIES</label>
-                    <h1 class="mt-2"><b>What is digiClinic?</b></h1> 
-                    <label>
-                        digiClinic is a Platform for patients to book appointments with their clinic Doctor working out at nearby locality.
-                    </label>
+                <div class="col-lg-11">
+                    <label style="letter-spacing:2px">DIGITIZATION OF CLINIC ACTIVITIES </label>
+                    <h1 class="mt-2"><b>What is digiClinic?</b></h1>
+                    <label>digiClinic is a Platform for patients to book appointments with their clinic Doctor working out at nearby locality.</label>
                 </div>
-            </div>
-            <div class="showinweb">
-                <div class="container">
-                    <div class="form-container">
+                <div class="col-lg-1"></div>
+
+                <div class="col-lg-11 showinweb" style="margin-bottom:10%">
+                    <div class="d-flex">
                         <form>
                             <div class="mb-3">
                                 <div class="input-group">
@@ -994,9 +1006,9 @@
                         </form>
                     </div>
                 </div>
-
             </div>
         </div>
+
         <div class="showinmob">
             <div class="form-container">
                 <form>
@@ -1315,10 +1327,10 @@
 
         <div class="row align-items-center" style="background-color: #2c3e50;padding: 20px 0;">
             <div class="row w-100">
-                <div class="col-12 col-lg-5" >
+                <div class="col-12 col-lg-5">
                     <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-<div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
+                <div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">

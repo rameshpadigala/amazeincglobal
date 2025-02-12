@@ -338,10 +338,22 @@
             letter-spacing: 1px;
         }
 
+
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digipm 2.png');
-            margin-top: -8%;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container-fluid {
+                background-image: none;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
         }
 
         .topdiv label {
@@ -913,19 +925,21 @@
 
     </script>       
     <main style="margin-top: 50px;">
+        <div class="col-12 d-flex justify-content-md-end justify-content-center showinmob">
+            <img src="img/digiproducts_services/digipm 2.png" class="img-fluid">
+        </div>
         <div class="container-fluid">
-            <div class="row topdiv">
+            <div class="row">
                 <div class="col-lg-1"></div>
-                <div class="col-lg-5" style="margin-top:10%">
-                    <label style="letter-spacing:2px">Software Solution for Real Estate companies</label>
+                <div class="col-lg-11">
+                    <label style="letter-spacing:2px">Software Solution for Real Estate companies </label>
                     <h1 class="mt-2"><b>What is digiPM?</b></h1>
-                    <!--<h2>digiPM: Property Management <br /> Software Solution</h2>-->
                     <label>digital Property Management Software for Real Estate <br /> companies to digitally market their properties.</label>
                 </div>
-            </div>
-            <div class="showinweb">
-                <div class="container">
-                    <div class="form-container">
+                <div class="col-lg-1"></div>
+
+                <div class="col-lg-11 showinweb" style="margin-bottom:10%">
+                    <div class="d-flex">
                         <form>
                             <div class="mb-3">
                                 <div class="input-group">
@@ -966,6 +980,7 @@
                 </div>
             </div>
         </div>
+
         <div class="showinmob">
             <div class="form-container">
                 <form>

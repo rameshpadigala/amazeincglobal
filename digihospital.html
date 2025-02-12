@@ -374,7 +374,18 @@
         .container-fluid {
             background-size: cover;
             background-image: url('img/digiproducts_services/digihospital background.png');
-            margin-top: -8%;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container-fluid {
+                background-image: none;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
         }
 
         .topdiv label {
@@ -952,21 +963,24 @@
 
     </script>
     <main style="margin-top: 50px;">
+        <div class="col-12 d-flex justify-content-md-end justify-content-center showinmob">
+            <img src="img/digiproducts_services/digihospital background.png" class="img-fluid">
+        </div>
         <div class="container-fluid">
-            <div class="row topdiv">
+            <div class="row">
                 <div class="col-lg-1"></div>
-                <div class="col-lg-5" style="margin-top:10%">
+                <div class="col-lg-11">
                     <label style="letter-spacing:2px">DIGITIZATION OF HOSPITAL ACTIVITIES</label>
-                    <h1 class="mt-2"><b>What is digiHospital?</b></h1> 
+                    <h1 class="mt-2"><b>What is digiHospital?</b></h1>
                     <label>
                         digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.
                         digiHospital also helps patients to book for medicines from near by Pharmacy, book for Lab Test from near by Diagnostics Centre.
                     </label>
                 </div>
-            </div>
-            <div class="showinweb">
-                <div class="container">
-                    <div class="form-container">
+                <div class="col-lg-1"></div>
+
+                <div class="col-lg-11 showinweb" style="margin-bottom:10%">
+                    <div class="d-flex">
                         <form>
                             <div class="mb-3">
                                 <div class="input-group">
@@ -1007,6 +1021,7 @@
                 </div>
             </div>
         </div>
+
 
         <div class="showinmob">
             <div class="form-container">
