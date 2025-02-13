@@ -147,6 +147,14 @@
             padding: 2%;
             height: 260px;
         }
+        @media only screen and (max-width: 768px) {
+            .framebg {
+                background-color: #2E3C4E;
+                padding: 2%;
+                height: 100%;
+            }
+        }
+
 
         .frmagebg-txt {
             color: #fff;
@@ -1551,22 +1559,22 @@
                 <img src="img/index/mainframe.png" class="responsive-img" />
             </div>
         </div>
-        <div class="row showinmob">
+        <div class="row showinmob" style="margin: 10px;">
 
             <div class="col-12 image-container">
                 <h3 style="text-align:center">News Feed</h3>
-                <div class="main-info-card">
+                <div class="main-info-card" onclick="window.location.href='digioffice.html'">
                     <img src="img/products/digiOffice.svg" alt="icon">
                     <p><strong>digiOffice: </strong> New security and UI enhancements are now live!</p>
                 </div>
 
                 <div class="card-grid-container">
 
-                    <div class="card-item">
+                    <div class="card-item" onclick="window.location.href='digioffice.html'">
                         <img src="img/products/digiOffice.svg" alt="icon">
                         <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
                     </div>
-                    <div class="card-item">
+                    <div class="card-item" onclick="window.location.href='digioffice.html'">
                         <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
                     </div>
 
@@ -1589,11 +1597,10 @@
             </div>
         </div>
 
-
         <div class="framebg row">
             <div class="col-12">
                 <b class="frmagebg-txt">
-                      <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
+                    <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
 
                 </b>
                 <!--<label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>-->
