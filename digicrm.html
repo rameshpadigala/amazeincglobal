@@ -27,6 +27,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
           rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
     <style>
         main {
             overflow-x: hidden;
@@ -601,6 +602,7 @@
             .showinmob {
                 display: block !important;
             }
+
             .col-lg-7 label {
                 text-align: center;
             }
@@ -627,6 +629,26 @@
 
             .showinmob {
                 display: none !important;
+            }
+        }
+        .contactbackground-frame {
+            background-image: url(img/common/contactusbackground.png);
+            background-position: center left;
+            background-repeat: no-repeat;
+            min-height: 300px;
+            background-position-x: left;
+            background-position-y: bottom;
+        }
+
+
+        @media (max-width: 768px) {
+
+            .contactbackground-frame {
+                background-image: url(img/common/contactusbackground.png);
+                background-size: cover;
+                background-position: center left;
+                background-repeat: no-repeat;
+                min-height: 300px;
             }
         }
     </style>
@@ -895,11 +917,11 @@
                             <li><a href="web-app-development.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing.html">digital Marketing</a></li>
-                            <!--<li><a href="seo-services.html">SEO</a></li>
+                            <li><a href="seo-services.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
                             <li><a href="app-store-optimization.html">ASO</a></li>
-                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>-->
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
                         </ul>
                     </li>
 
@@ -1236,24 +1258,23 @@
             </div>
         </div>
 
-        <div class="row align-items-center" style="background-color: #2c3e50;padding: 20px 0;">
-            <div class="row w-100">
-                <div class="col-12 col-lg-5">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
-                </div>
-                <div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
-                    <p style="color:#fff">CONNECT WITH US</p>
-                    <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
-                    <label class="mt-2" style="color:#fff">
-                        Book a personalized demo to see how Amaze One provides the visibility <br />
-                        you need to set the right goals - and the tools you need.
-                    </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
-                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
-                    </button>
-                </div>
+        <div class="row align-items-center contactbackground-frame">
+            <div class="col-12 col-lg-5 mt-0">
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" width: 80%;" />
+            </div>
+            <div class="col-12 col-lg-7 text-center text-lg-left">
+                <p style="color:#fff">CONNECT WITH US</p>
+                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <label class="mt-2" style="color:#fff">
+                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    you need to set the right goals - and the tools you need.
+                </label><br />
+                <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
+                    <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                </button>
             </div>
         </div>
+
     </main>
     <footer>
         <div class="footer-container">
