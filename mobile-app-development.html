@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
           rel="stylesheet">
-
+    <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
     <style>
         @media only screen and (max-width: 400px) {
             main {
@@ -77,6 +77,7 @@
             justify-content: space-between;
             padding: 0 15px;
         }
+
         @media (min-width: 992px) {
             .desktop-margin {
                 margin-top: 8rem !important;
@@ -88,6 +89,7 @@
                 margin-top: 0 !important;
             }
         }
+
         #logo {
             display: flex;
             align-items: center;
@@ -647,7 +649,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right:-55rem;
+            right: -55rem;
             background-color: #fff;
             min-width: 110rem;
             min-height: 17rem;
