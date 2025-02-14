@@ -1023,6 +1023,9 @@
             <div class="row" style="background-color: #2c3e50;">
                 <div class="col-lg-2 mt-4">
                     <div class="row">
+                        <div class="col-lg-12 mt-4 card" onclick="changeAddress('UAE',this)">
+                            <label>UAE <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-06.svg" /></label>
+                        </div>
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('Philippines',this)">
                             <label>PHILLIPINES<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-04.svg" /></label>
                         </div>
@@ -1039,9 +1042,7 @@
                         <div class="col-lg-12 mt-4 card" onclick="changeAddress('South Africa',this)">
                             <label>SOUTH AFRICA<img style="width: 13%; margin-left: auto;" src="img/about-us/flg-03.svg" /></label>
                         </div>
-                        <div class="col-lg-12 mt-4 card" onclick="changeAddress('UAE',this)">
-                            <label>UAE <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-06.svg" /></label>
-                        </div>
+
                     </div>
                 </div>
                 <div class="col-lg-1"></div>
@@ -1199,8 +1200,8 @@
     <script src="js/main.js"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            let defaultElement = document.querySelector(".card[onclick*='Philippines']");
-            changeAddress('Philippines', defaultElement);
+            let defaultElement = document.querySelector(".card[onclick*='UAE']");
+            changeAddress('UAE', defaultElement);
         });
 
         function changeAddress(country, element) {
