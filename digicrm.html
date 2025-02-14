@@ -631,26 +631,6 @@
                 display: none !important;
             }
         }
-        .contactbackground-frame {
-            background-image: url(img/common/contactusbackground.png);
-            background-position: center left;
-            background-repeat: no-repeat;
-            min-height: 300px;
-            background-position-x: left;
-            background-position-y: bottom;
-        }
-
-
-        @media (max-width: 768px) {
-
-            .contactbackground-frame {
-                background-image: url(img/common/contactusbackground.png);
-                background-size: cover;
-                background-position: center left;
-                background-repeat: no-repeat;
-                min-height: 300px;
-            }
-        }
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSEZWV53Q3"></script>
@@ -736,7 +716,7 @@
                                                     <img src="img/products/ic-digiLMP.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digilmp.html">digiLMS</a></h4>
+                                                    <h4><a href="digilms.html">digiLMS</a></h4>
                                                     <label>Learning Management System</label>
                                                 </div>
                                             </div>
@@ -896,7 +876,7 @@
                             <li><a href="digischool.html">digiSchool</a></li>
                             <li><a href="digihospital.html">digiHospital</a></li>
                             <li><a href="digiclinic.html">digiClinic</a></li>
-                            <li><a href="digilmp.html">digiLMS</a></li>
+                            <li><a href="digilms.html">digiLMS</a></li>
                             <li><a href="digicrm.html">digiCRM</a></li>
                         </ul>
                     </li>
@@ -1123,10 +1103,10 @@
             </div>
         </div>
 
-        <div class="secondmiddiv py-5">
+        <div class="thirdmiddiv py-5" style="background-color: #2E3C4E; color: #fff;">
             <div class="container">
                 <div class="text-center mb-4">
-                    <label class="text-secondary text-uppercase" style="letter-spacing: 2px; font-size: 14px;">CLOUD-BASED CRM SOLUTION</label>
+                    <label class="text-secondary text-uppercase" style="letter-spacing: 2px; font-size: 14px; color: #fff !important;">CLOUD-BASED CRM SOLUTION</label>
                     <h1><b>digiCRM Modules</b></h1>
                 </div>
                 <div class="row d-flex align-items-center text-center text-md-start ">
@@ -1191,7 +1171,7 @@
             </div>
         </div>
 
-        <div class="thirdmiddiv py-5" style="background-color: #2E3C4E; color: #fff;">
+        <div class="secondmiddiv py-5" >
             <div class="container">
                 <div class="row d-flex align-items-center text-center text-md-start">
                     <div class="col-lg-5 col-md-6 text-center">
@@ -1258,29 +1238,28 @@
             </div>
         </div>
 
-        <div class="row align-items-center contactbackground-frame">
+        <div class="row align-items-center" style="background-color: #2c3e50; display: flex; align-items: center;">
             <div class="col-12 col-lg-5 mt-0">
-                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" width: 80%;" />
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" margin-top: -15%;">
             </div>
             <div class="col-12 col-lg-7 text-center text-lg-left">
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    Book a personalized demo to see how Amaze One provides the visibility <br>
                     you need to set the right goals - and the tools you need.
-                </label><br />
+                </label><br>
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
-                    <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                    <img src="img/about-us/Send.png" alt="Send Enquiry">Send Enquiry
                 </button>
             </div>
         </div>
-
     </main>
     <footer>
         <div class="footer-container">
             <div class="footer-logo">
                 <img src="img/common/logo.png" alt="Amaze One Logo">
-                <p>Amaze One is the India's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+                <p>Amaze One is the Philippines's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
             </div>
 
             <div class="footer-links">
@@ -1309,7 +1288,7 @@
                     <li><a href="digicms.html">digiCMS</a></li>
                     <li><a href="digipm.html">digiPM</a></li>
                     <li><a href="digioffice.html">digiOffice</a></li>
-                    <li><a href="digilmp.html">digiLMS</a></li>
+                    <li><a href="digilms.html">digiLMS</a></li>
                     <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
@@ -1356,7 +1335,7 @@
                             "emailsubject": "ENQUIRY FROM WEBSITE",
                             "FromEmail": "mauly@amazeinc.in",
                             "ContentType": "text/html",
-                            "emailbody": 'The below has enquired on Amazeone India Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                            "emailbody": 'The below has enquired on Amazeone Philippines Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
                                 '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
                                 '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
                                 '<b>Message : </b>' + document.getElementById("MessageID").value

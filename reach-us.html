@@ -594,34 +594,14 @@
             }
 
         .content-overlay {
-            position: relative; /* Ensures text is ab
+            position: relative; /* Ensures text is above the overlay */
+            z-index: 1;
+        }
 
             .content-overlay h2,
             .content-overlay label {
                 display: block;
-            }ove the overlay */
-            z-index: 1;
-        }
-        .contactbackground-frame {
-            background-image: url(img/common/contactusbackground.png);
-            background-position: center left;
-            background-repeat: no-repeat;
-            min-height: 300px;
-            background-position-x: left;
-            background-position-y: bottom;
-        }
-
-
-        @media (max-width: 768px) {
-
-            .contactbackground-frame {
-                background-image: url(img/common/contactusbackground.png);
-                background-size: cover;
-                background-position: center left;
-                background-repeat: no-repeat;
-                min-height: 300px;
             }
-        }
     </style>
 
     <!-- Google tag (gtag.js) -->
@@ -709,7 +689,7 @@
                                                     <img src="img/products/ic-digiLMP.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digilmp.html">digiLMS</a></h4>
+                                                    <h4><a href="digilms.html">digiLMS</a></h4>
                                                     <label>Learning Management System</label>
                                                 </div>
                                             </div>
@@ -869,7 +849,7 @@
                             <li><a href="digischool.html">digiSchool</a></li>
                             <li><a href="digihospital.html">digiHospital</a></li>
                             <li><a href="digiclinic.html">digiClinic</a></li>
-                            <li><a href="digilmp.html">digiLMS</a></li>
+                            <li><a href="digilms.html">digiLMS</a></li>
                             <li><a href="digicrm.html">digiCRM</a></li>
                         </ul>
                     </li>
@@ -1001,7 +981,7 @@
                         </div>
                         <div class="col-lg-6">
                             <hr />
-                            <h2 style="color: #4173ae;"><b>Dubai <span style="font-size: 18px; color: #a1bf36;">India</span></b></h2>
+                            <h2 style="color: #4173ae;"><b>Dubai <span style="font-size: 18px; color: #a1bf36;">UAE</span></b></h2>
                             <label>
                                 SHURAA Gold Business Centre Empire Height A,
                                 9th Floor, Business Bay, Dubai
@@ -1090,9 +1070,9 @@
                 </div>
             </div>
         </div>
-        <div class="row align-items-center contactbackground-frame">
+        <div class="row align-items-center" style="background-color: #2c3e50; display: flex; align-items: center;">
             <div class="col-12 col-lg-5 mt-0">
-                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" width: 80%;" />
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" margin-top: -15%;" />
             </div>
             <div class="col-12 col-lg-7 text-center text-lg-left">
                 <p style="color:#fff">CONNECT WITH US</p>
@@ -1101,9 +1081,9 @@
                     Book a personalized demo to see how Amaze One provides the visibility <br />
                     you need to set the right goals - and the tools you need.
                 </label><br />
-                        <button class="mt-3" style="color: #fff; margin-bottom: 10px; background-color: #4173ae; padding: 1%; border-radius: 5px; ">
-                            <img src="img/about-us/Send.png" alt="Send Enquiry">Send Enquiry
-                        </button>
+                <button class="mt-3" style="color: #fff; margin-bottom: 10px; background-color: #4173ae; padding: 1%; border-radius: 5px; ">
+                    <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                </button>
             </div>
         </div>
     </main>
@@ -1111,7 +1091,7 @@
         <div class="footer-container">
             <div class="footer-logo">
                 <img src="img/common/logo.png" alt="Amaze One Logo">
-                <p>Amaze One is the India's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
             </div>
 
             <div class="footer-links">
@@ -1140,7 +1120,7 @@
                     <li><a href="digicms.html">digiCMS</a></li>
                     <li><a href="digipm.html">digiPM</a></li>
                     <li><a href="digioffice.html">digiOffice</a></li>
-                    <li><a href="digilmp.html">digiLMS</a></li>
+                    <li><a href="digilms.html">digiLMS</a></li>
                     <li><a href="digihospital.html">digiHospital</a></li>
                 </ul>
             </div>
@@ -1204,7 +1184,7 @@
                             "emailsubject": "ENQUIRY FROM WEBSITE",
                             "FromEmail": "mauly@amazeinc.in",
                             "ContentType": "text/html",
-                            "emailbody": 'The below has enquired on Amazeone India Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
+                            "emailbody": 'The below has enquired on Amazeone Philippines Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
                                 '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
                                 '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
                                 '<b>Message : </b>' + document.getElementById("MessageID").value
