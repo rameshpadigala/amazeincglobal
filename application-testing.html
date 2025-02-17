@@ -259,21 +259,39 @@
         @media (max-width: 768px) {
             .footer-container {
                 display: flex;
-                flex-direction: column;
-                justify-content: center;
+                flex-wrap: wrap;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: flex-start;
             }
 
             .footer-links {
-                width: 100%;
+                flex: 1 1 45%;
+                min-width: 150px;
+            }
+
+            .footer-logo {
+                flex: 1 1 100%;
+                margin-bottom: 20px;
             }
 
             .footer-bottom {
-                flex-direction: column;
+                flex-direction: row;
                 gap: 10px;
             }
 
-            .footer-links {
-                flex: 0 0 auto;
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: flex-start;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 45%;
+                min-width: 150px;
+                list-style: none;
             }
         }
 
@@ -1197,10 +1215,13 @@
             <div class="footer-links">
                 <h3>Popular Services</h3>
                 <ul>
-                    <li><a href="mobile-app-development.html">Mobile App Development</a></li>
-                    <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
-                    <li><a href="web-app-development.html">Web App Development</a></li>
-                    <li><a href="digital-marketing.html">Digital Marketing</a></li>
+                    <li><a href="digioffice.html">digiOffice</a></li>
+                    <li><a href="digiCRM.html">digiCRM</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digiclinic.html">digiClinic</a></li>
+                    <li><a href="digihospital.html">digiHospital</a></li>
+                    <li><a href="digiSchool.html">digiSchool</a></li>
                 </ul>
             </div>
 
