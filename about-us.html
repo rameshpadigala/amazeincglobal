@@ -101,14 +101,12 @@
         }
 
         .dropdown {
-            position: relative;
-            display: inline-block;
+            display: flex;
         }
 
             .dropdown a {
                 text-decoration: none;
                 color: #000;
-                padding: 10px;
                 cursor: pointer;
                 margin-bottom: 10px;
             }
@@ -122,8 +120,10 @@
         }
 
         .clicked {
-            /*color: darkkhaki;*/
+            color: darkkhaki;
             transform: rotate(180deg);
+            position: relative;
+            top: -20px;
         }
 
         #arrow-toggle:checked + .arrow {
@@ -133,7 +133,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -55rem;
+            right: -58rem; top:15px;
             background-color: #fff;
             min-width: 110rem;
             min-height: 17rem;
@@ -673,6 +673,19 @@
             background-color: #d3d3d3;
             outline: none;
         }
+        .nav-link {
+            color: black;
+            text-decoration: none;
+            padding: 1px 15px;
+            transition: 0.3s;
+        }
+
+            .nav-link.active {
+                color: #ff6600;
+                font-weight: bold;
+                border-bottom: 3px solid #ff6600;
+            }
+
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSEZWV53Q3"></script>
@@ -695,10 +708,10 @@
                     </a>
                 </div>
                 <div class="col-lg-7 mt-3" style="display:flex;justify-content:space-evenly">
-                    <a href="index.html">Home</a>
-                    <a href="about-us.html">About Us</a>
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a href="saas-products.html">Products</a>
+                        <a href="saas-products.html" class="nav-link">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -800,7 +813,7 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a href="services.html">Services</a>
+                        <a href="services.html" class="nav-link">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style=" right:-50rem; ">
@@ -872,9 +885,9 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
-                    <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="careers.html" class="nav-link">Careers</a>
+                    <a href="reach-us.html" class="nav-link">Reach us</a>
+                    <a href="blogs.html" class="nav-link">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
@@ -956,7 +969,6 @@
 
         </div>
     </header>
-
     <main style="margin-top: 60px;">
         <div class="container-fluid">
             <div class="row" style="background: linear-gradient(to bottom right,#fff,#f9fdd7);">
@@ -1315,6 +1327,19 @@
             }
         }
 
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            let currentPage = window.location.pathname.split("/").pop();
+            let navLinks = document.querySelectorAll(".nav-link");
+            navLinks.forEach(link => {
+                let linkPage = link.getAttribute("href");
+
+                if (linkPage === currentPage) {
+                    link.classList.add("active");
+                }
+            });
+        });
     </script>
 </body>
 </html>
