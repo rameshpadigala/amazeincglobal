@@ -30,6 +30,17 @@
           rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
     <style>
+        @media only screen and (max-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
+
+        @media only screen and (min-width: 400px) {
+            main {
+                overflow-x: hidden !important;
+            }
+        }
         @media only screen and (max-width: 600px) {
             .boximg {
                 width: 27rem !important;
@@ -360,7 +371,6 @@
             color: white;
             text-align: center;
             padding: 40px 20px;
-            margin-top: -10%;
         }
 
         .stats-container {
