@@ -267,8 +267,11 @@
             text-align: center;
         }
 
+        .digicardbutton:hover {
+            color: #76b947; 
+        }
         .digicardbutton {
-            color: #76b947;
+            color: #A1BF36;
             border-radius: 10px;
             padding: 10px 20px;
             text-align: center;
@@ -278,6 +281,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            font-weight: 600;
         }
 
             .digicardbutton img {
@@ -422,9 +426,15 @@
             justify-content: space-between;
             align-items: center;
             padding: 20px;
-            max-width: 1200px;
-            margin: auto;
+            width: auto;
+            max-width: auto;
+            margin: 10px;
+            border-radius: 20px;
+            border: 5px solid aliceblue;
+            background: aliceblue;
+            box-shadow: 1px 2px 8px 1px rgba(0, 0, 0, 0.08);
         }
+
 
 
         .text-section {
@@ -469,15 +479,20 @@
 
         .learn-more {
             padding: 10px 20px;
-            background-color: #476d9d;
-            color: #fff;
-            border: none;
+            background-color: aliceblue;
+            color: #A1BF36; 
             cursor: pointer;
             margin-top: 10px;
+            font-weight: 700;
             border-radius: 5px;
             transition: background 0.3s ease;
+            border: 2px solid #d4e78e;
         }
 
+            .learn-more:hover {
+                background-color: #d4e78e;
+                color: #fff;
+            }
 
 
         .image-section {
@@ -511,25 +526,30 @@
 
         .frame-card {
             display: flex;
-            flex-direction: column; /* Stack content vertically within each card */
-            justify-content: space-between; /* Distribute space evenly */
+            flex-direction: column; 
+            justify-content: space-between !important;
             background-color: #fff;
             color: #333;
-            border-radius: 10px;
+            border-radius: 15px;
             padding: 1%;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             transition: transform 0.2s, box-shadow 0.2s;
-            width: 100%;
-            max-width: 300px;
+          /*  width: 100%;
+            max-width: 300px;*/
             margin: 10px;
         }
 
         .link-container {
             display: flex;
-            justify-content: flex-start; /* Align the link and icon on the same line */
+            justify-content: center;
             align-items: center;
-            margin-top: auto;
+            margin-top: auto; 
+            border-radius: 10px;
+            border: 2px solid #d4e78e; 
+            color: white; 
+            cursor:pointer;
         }
+         
 
         .frame-background {
             background-color: #2E3C4E;
@@ -539,24 +559,16 @@
             justify-content: space-between;
             flex-wrap: wrap;
         }
-
-        /*.frame-card {
-            background-color: #fff;
-            color: #333;
-            border-radius: 10px;
-            padding: 1%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
-            width: 100%;
-            max-width: 300px;
-            margin: 10px;
-        }*/
-
-
+        @media (max-width: 768px) {
+            .frame-background {
+                display: flex;
+                justify-content: center;
+            }
+        }
         .frame-icon {
             width: 100%;
             height: auto;
-            border-radius: 2px;
+            border-radius: 15px;
         }
 
         .frame-section {
@@ -607,14 +619,7 @@
             }
         }
 
-        .framelink {
-            border: none;
-            outline: none;
-            background: none;
-            color: #A1BF36;
-            text-align: left;
-        }
-
+       
         .footer-container {
             display: flex;
             flex-wrap: wrap;
@@ -1009,13 +1014,7 @@
             }
         }
 
-        .carousel-container {
-            width: 80%;
-            margin: auto;
-            overflow: hidden;
-            position: relative;
-            padding: 10px;
-        }
+       
 
         .carousel-wrapper {
             display: flex;
@@ -1028,9 +1027,14 @@
             align-items: center;
             justify-content: center;
             position: relative;
-            max-width: 80%;
+            /*max-width: 80%;*/
             margin: auto;
+            width: auto;
+            margin: auto;
+            overflow: hidden; 
+            padding: 10px;
         }
+        
 
         .carousel {
             overflow: hidden;
@@ -1138,7 +1142,7 @@
 
 
         .highlight {
-            background-color: #1487E3;
+            background-color: #1487E3 !important;
         }
 
 
@@ -1152,7 +1156,7 @@
         }
 
         .main-info-card {
-            background-color: #A1BF36;
+            background-color: #5577FF;
             border-radius: 15px;
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
             padding: 15px;
@@ -1172,10 +1176,11 @@
 
             .main-info-card p {
                 color: white;
+                font-weight:500;
             }
 
         .card-item {
-            background-color: #4173AE;
+            background-color: #78C3FF;
             padding: 12%;
             display: flex;
             align-items: center;
@@ -1187,6 +1192,7 @@
 
             .card-item p {
                 color: white;
+                font-weight: 500;
             }
 
             .card-item img {
@@ -1202,7 +1208,7 @@
         }
 
         .highlight-item {
-            background-color: #A1BF36;
+            background-color: #1487E3;
         }
 
         .image-div {
@@ -1218,7 +1224,12 @@
         .learn-div {
             display: flex;
             justify-content: center;
-            align-items: baseline;
+            align-items: baseline; 
+            margin-top: auto; 
+            border-radius: 10px;
+            border: 2px solid #d4e78e;
+            color: white;
+            transition: background-color 0.3s ease-in-out;
         }
     </style>
 
@@ -1509,9 +1520,13 @@
 
 
     <main style="margin-top:70px">
-        <h4 style="text-align:center">
-            We are the bridge to success, our products seamlessly connect business and technology.
-        </h4>
+        <div  style="border: none; margin: 1%; padding: 3px;">
+
+            <h4 style="text-align: center; font-weight: 700; color: #5989c0">
+                We are the bridge to success, our products seamlessly connect business and technology.
+            </h4>
+        </div>
+
         <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important;background-image:url('img/index/background.png')">
             <div class="col-7">
                 <img src="img/index/mainframe.png" class="responsive-img" />
@@ -1520,7 +1535,7 @@
 
                 <div class="row grid-card">
                     <div class="col-12">
-                        <h4 style=" /* flex-flow: column; */ flex: 1; justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0; /* background: darkturquoise; */ text-align: center; /* border: 1px solid aliceblue; */ border-radius: 15px; margin: 1%; /* padding: 4px;">News Feed</h4>
+                        <h4 style=" /* flex-flow: column; */ flex: 1; justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0; /* background: darkturquoise; */ text-align: center; /* border: 1px solid aliceblue; */ border-radius: 15px; margin: 1%; /* padding: 4px;">Latest Stories</h4>
 
                     </div>
                     <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
@@ -1563,9 +1578,12 @@
             </div>
         </div>
         <div class="row showinmob" style="margin: 10px;">
+            <div class="col-12">
+                <h4 style="justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0;text-align: center; border-radius: 15px; margin: 1%;">Latest Stories</h4>
 
+            </div>
             <div class="col-12 image-container">
-                <h3 style="text-align:center">News Feed</h3>
+
                 <div class="main-info-card" onclick="window.location.href='digioffice.html'">
                     <img src="img/products/digiOffice.svg" alt="icon">
                     <p><strong>digiOffice: </strong> New security and UI enhancements are now live!</p>
@@ -1985,7 +2003,7 @@
                 </div>
             </div>
         </div>
-        <div class="main-wrapper">
+        <div class="main-wrapper"> 
             <div class="text-section">
                 <label style="color: #000; font-size: 30px; "><b>Service Catalog</b></label>
                 <h2 style="font-size: 25px;"><b>Unleashing Innovation and Efficiency</b></h2>
@@ -2026,7 +2044,7 @@
 
 
 
-        <div class="row frame-background" style="display: flex; justify-content: center;">
+        <div class="row frame-background" >
             <div class="col-3 frame-card">
                 <img src="img/index/digimartframe.png" class="frame-icon" />
 
@@ -2034,10 +2052,15 @@
 
                 <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
 
-                <div class="link-container">
+                <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
                     <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+                </div>-->
+                <div class="link-container" onclick="window.location.href='digital-marketing.html'">
+                    <button class="digicardbutton">
+                        Learn More
+                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                    </button>
                 </div>
-
             </div>
 
             <div class="col-3 frame-card">
@@ -2046,8 +2069,12 @@
                 <h6 class="frame-section">Search Engine Optimization</h6>
                 <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
 
-                <div class="link-container">
-                    <a class="framelink" href="seo-services.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+                 
+                <div class="link-container" onclick="window.location.href='seo-services.html'">
+                    <button class="digicardbutton">
+                        Learn More
+                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                    </button>
                 </div>
             </div>
 
@@ -2056,12 +2083,12 @@
 
                 <h6 class="frame-section">Amaze Starter Kit</h6>
                 <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
-
-                <div class="link-container">
-                    <a class="framelink" href="amaze-starter-kit.html">Learn More<img src="img/icons/Icon Right.svg"></a>
-
-
-                </div>
+                <div class="link-container" onclick="window.location.href='amaze-starter-kit.html'">
+                    <button class="digicardbutton">
+                        Learn More
+                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
+                    </button>
+                </div> 
             </div>
         </div>
 
