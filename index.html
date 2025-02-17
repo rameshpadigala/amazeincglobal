@@ -295,6 +295,15 @@
 
 
         @media (max-width: 768px) {
+            .crdimage {
+                height: 50px;
+                width: 50px;
+                margin-bottom: 20px;
+                display: block;
+                padding: 5px;
+                border-radius: 50%;
+                background-color: #23374d;
+            }
             .mobile-view-container {
                 display: block;
             }
@@ -1109,7 +1118,7 @@
 
 
         .grid-card {
-            max-width: 95%;
+            width: 75%;
             height: auto;
             overflow: hidden;
             border-radius: 20px;
@@ -1141,6 +1150,7 @@
             align-items: center;
             gap: 15px;
             width: 95%;
+            margin: 5px;
         }
 
             .info-card img {
@@ -1151,21 +1161,21 @@
 
         .infoone-card {
             background-color: #3788CC;
-            padding: 5px;
+            /* padding: 5px; */
             display: flex;
             align-items: center;
             flex-direction: column;
             border-radius: 17px;
             text-align: center;
-            /*margin-top: 10px;*/
-            margin-bottom: 5px;
+            /* margin-top: 10px; */ 
             height: auto;
-            min-height: 120px;
+            min-height: 100px;
+            max-width: 95%;
             flex-shrink: 0;
         }
 
             .infoone-card img {
-                width: 70px;
+                width: 45px;
                 height: auto;
                 object-fit: cover;
             }
@@ -1201,18 +1211,18 @@
             background-color: #3788CC;
             border-radius: 15px;
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
-            padding: 15px;
+            padding: 5%;
             text-align: left;
             display: flex;
             align-items: center;
             gap: 15px;
-            margin-bottom: 20px;
+            margin-bottom: 10px;
             height: auto;
-            /*min-height: 120px;*/
+            /* min-height: 120px;*/
         }
 
             .main-info-card img {
-                width: 100px;
+                width: 70px;
                 height: 100px;
             }
 
@@ -1223,13 +1233,13 @@
 
         .card-item {
             background-color: #3788CC;
-            padding: 12%;
+            padding: 5%;
             display: flex;
             align-items: center;
             flex-direction: column;
             border-radius: 17px;
             text-align: center;
-            margin-top: 10px;
+            /*margin-top: 10px;*/
         }
 
             .card-item p {
@@ -1238,13 +1248,14 @@
             }
 
             .card-item img {
-                width: 100px;
+                width: 60px;
                 height: 100px;
             }
 
         .card-grid-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            display: flex; 
+            flex-direction: column;
+            flex-wrap: wrap;
             gap: 10px;
             width: 100%;
         }
@@ -1575,58 +1586,50 @@
 
 
     <main style="margin-top:70px">
-        <div style="border: none; margin: 1%; padding: 3px;">
 
-            <h4 style="text-align: center; font-weight: 700; color: #5989c0">
-                We are the bridge to success, our products seamlessly connect business and technology.
-            </h4>
-        </div>
 
-        <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important;background-image:url('img/index/background.png')">
-            <div class="col-7">
-                <img src="img/index/mainframe.png" class="responsive-img" />
+        <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important; background-image: url('img/index/Group.svg'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+            <div class="col-8">
+                <div style="border: none; margin: 1%; padding: 3px;">
+
+                    <h2 style="text-align: center; font-weight: 700; color: #5989c0">
+                        We are the bridge to success, our products seamlessly connect business and technology.
+                    </h2>
+                </div>
             </div>
-            <div class="col-5">
+            <div class="col-4">
 
-                <div class="row grid-card">
-                    <div class="col-12">
-                        <h4 style=" /* flex-flow: column; */ flex: 1; justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0; /* background: darkturquoise; */ text-align: center; /* border: 1px solid aliceblue; */ border-radius: 15px; margin: 1%; /* padding: 4px;">Latest Stories</h4>
-
+                <div class="row grid-card" style="margin-left:20%">
+                    <div class="col-12" style="margin-top: 10px;">
+                        <h4 style="flex: 1; justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0; text-align: center; border-radius: 15px; margin: 1%;">Latest Stories</h4>
                     </div>
                     <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
-                        <img src="img/products/digiOffice.svg" alt="icon">
+                        <img src="img/index/digioffice.svg" alt="icon">
                         <p><strong>digiOffice: </strong><br /> New security and UI enhancements are now live!</p>
                     </div>
-                    <div class="col-6 mt-2 mb-2">
 
-                        <div class="infoone-card" onclick="window.location.href='digioffice.html'">
-                            <img src="img/products/digiOffice.svg" alt="icon">
-                            <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
-                        </div>
-                        <div class="infoone-card justify-content-center" style="height:50%;">
-                            <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
-                        </div>
+                    <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
+                        <img src="img/index/digioffice.svg" alt="icon">
+                        <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
+                    </div>
+
+                    <div class="col-12 infoone-card" onclick="window.location.href='digioffice.html'">
+                        <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
 
                     </div>
-                    <div class="col-6 mt-2 mb-2">
 
-                        <div class="infoone-card" onclick="window.location.href='digicrm.html'">
-                            <img src="img/products/digiCRM.svg" alt="icon">
-                            <p>
-                                CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
-                            </p>
-                        </div>
-                        <div class="infoone-card highlight justify-content-center" onclick="window.location.href='digipm.html'">
-                            <p>
-                                Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.
-                            </p>
-                        </div>
-
+                    <div class="col-12 info-card" onclick="window.location.href='https://digicrmapp.com/'">
+                        <img src="img/index/digicrm.svg" alt="icon">
+                        <p>CRM Trends to Watch in 2025....Read full article on digicrmapp.com</p>
+                    </div>
+                    <div class="col-12 infoone-card  highlight justify-content-center" onclick="window.location.href='digipm.html'" style=" margin-bottom: 10px;">
+                        <p>Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.</p>
                     </div>
                 </div>
-
             </div>
-        </div>
+
+        </div> 
+
         <div class="row showinmob" style="background-image:url('img/index/background.png')">
             <div class="col-12">
                 <img src="img/index/mainframe.png" class="responsive-img" />
@@ -1640,14 +1643,14 @@
             <div class="col-12 image-container">
 
                 <div class="main-info-card" onclick="window.location.href='digioffice.html'">
-                    <img src="img/products/digiOffice.svg" alt="icon">
+                    <img src="img/index/digioffice.svg" alt="icon">
                     <p><strong>digiOffice: </strong> New security and UI enhancements are now live!</p>
                 </div>
 
                 <div class="card-grid-container">
 
-                    <div class="card-item" onclick="window.location.href='digioffice.html'">
-                        <img src="img/products/digiOffice.svg" alt="icon">
+                    <div class="main-info-card" onclick="window.location.href='digioffice.html'">
+                        <img src="img/index/digioffice.svg" alt="icon">
                         <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
                     </div>
                     <div class="card-item" onclick="window.location.href='digioffice.html'">
@@ -1657,8 +1660,8 @@
 
 
 
-                    <div class="card-item" onclick="window.location.href='digicrm.html'">
-                        <img src="img/products/digiCRM.svg" alt="icon">
+                    <div class="main-info-card" onclick="window.location.href='digicrm.html'">
+                        <img src="img/index/digicrm.svg" alt="icon">
                         <p>
                             CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
                         </p>
@@ -1679,7 +1682,6 @@
                     <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
 
                 </b>
-                <!--<label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>-->
             </div>
         </div>
         <div class="webview-container">
@@ -1873,6 +1875,9 @@
 
                 let autoSlide;
 
+                // Apply smooth transition
+                track.style.transition = "transform 0.8s ease-in-out";
+
                 function updateArrows() {
                     prevBtn.style.opacity = index === 0 ? "0.5" : "1";
                     prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
@@ -1900,7 +1905,7 @@
                         if (index >= totalCards - visibleCards) {
                             index = -1;
                         }
-                    }, 10000); // Auto-slide every 10 seconds
+                    }, 15000); // Auto-slide every 15 seconds
                 }
 
                 function stopAutoSlide() {
@@ -1911,13 +1916,13 @@
                     stopAutoSlide();
                     setTimeout(() => {
                         startAutoSlide();
-                    }, 15000); // Pause for 15 seconds before restarting auto-slide
+                    }, 20000); // Pause for 20 seconds before restarting auto-slide
                 }
 
-                // Delay auto-sliding for 5 seconds
+                // Delay auto-sliding for 5 seconds initially
                 setTimeout(() => {
                     startAutoSlide();
-                }, 10000);
+                }, 15000);
 
                 nextBtn.addEventListener("click", () => {
                     stopAutoSlide();
@@ -2108,8 +2113,8 @@
                 <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
 
                 <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
-                    <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
-                </div>-->
+                <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+            </div>-->
                 <div class="link-container" onclick="window.location.href='digital-marketing.html'">
                     <button class="digicardbutton">
                         Learn More
