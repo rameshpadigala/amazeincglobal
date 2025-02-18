@@ -267,13 +267,10 @@
             text-align: center;
         }
 
-        .digicardbutton:hover {
-            color: #76b947; 
-        }
         .digicardbutton {
             color: #A1BF36;
-            border-radius: 10px;
-            padding: 10px;
+            border-radius: 5px;
+            padding: 10px 20px;
             font-size: 12px;
             text-align: center;
             letter-spacing: 0.75px;
@@ -281,9 +278,17 @@
             border: none;
             display: flex;
             justify-content: center;
+            transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
             align-items: center;
-            font-weight: 600;
+            font-weight: 700;
         }
+
+            .digicardbutton:hover {
+                background-color: #d4e78e;
+                color: #fff;
+                border: none;
+            }
+
 
             .digicardbutton img {
                 margin-left: 10px;
@@ -558,9 +563,14 @@
             margin-top: auto; 
             border-radius: 10px;
             border: 2px solid #d4e78e; 
-            color: white; 
+            color: white !important; 
             cursor:pointer;
         }
+            .link-container:hover {
+                background-color: #d4e78e;
+                /*color: #fff !important;*/
+                border: none !important;
+            }
          
 
         .frame-background {
@@ -1295,10 +1305,7 @@
             padding: 1px 15px;
             transition: 0.3s;
         }
-            .nav-link:hover {
-                color: #ff6600;
-                font-weight: bold;
-            }
+
             .nav-link.active {
                 color: #ff6600;
                 font-weight: bold;
