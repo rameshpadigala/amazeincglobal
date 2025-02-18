@@ -491,7 +491,6 @@
             letter-spacing: 0.25px;
         }
 
-
         .testing-container {
             display: flex;
             flex-wrap: wrap;
@@ -513,53 +512,71 @@
             border-radius: 20px;
             background: #2E3C4E;
             border-radius: 2rem;
-            height: 357px;
-            margin-top: 17px;
+            height: auto;
+            /*margin-top: 17px;*/
+        }
+
+        .image-div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .subdiv {
+            margin-bottom: auto;
+        }
+
+        .learn-div {
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+        }
+
+        .testing-card img {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 10px;
+        }
+
+        .testing-card h6 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: white;
+            text-align: center;
+        }
+
+        .testing-card p {
+            margin-top: 4%;
+            font-size: 14px;
+            color: white;
+            text-align: center;
+        }
+
+        .testing-card button {
+            width: 140px;
+            border: none;
+            padding: 7px;
+            color: white;
+            background-color: #A1BF36;
+            border-radius: 8px;
         }
 
 
-            .testing-card img {
-                width: 100px;
-                height: 100px;
-                margin-bottom: 10px;
-            }
-
-            .testing-card h6 {
-                font-size: 20px;
-                font-weight: bold;
-                margin-bottom: 10px;
-                color: white;
-                text-align: center;
-            }
-
-            .testing-card p {
-                margin-top: 4%;
-                font-size: 14px;
-                color: white;
-                text-align: center;
-            }
-
-            .testing-card button {
-                width: 140px;
-                border: none;
-                padding: 7px;
-                color: white;
-                background-color: #A1BF36;
-                border-radius: 8px;
-            }
-
-
         @media (max-width: 1024px) {
+
             .testing-card {
                 flex: 1 1 calc(50% - 20px);
             }
         }
 
         @media (max-width: 768px) {
+
             .testing-card {
                 flex: 1 1 100%;
             }
         }
+ 
 
         #dropdownMenu {
             display: none;
@@ -1111,38 +1128,81 @@
             </div>
             <div class="col-10 testing-container">
                 <div class="testing-card">
-                    <img src="img/digital-marketing/seo.svg" alt="Web Design and Development">
-                    <h6>SEO</h6>
-                    <p>We optimize organic traffic, SEO best practices, and SEM for businesses, ensuring desired visibility through matching major algorithms & staying updated.</p>
-                    <button onclick="window.location.href='seo-services.html'">Know More</button>
+                    <div class="image-div">
+                        <img src="img/digital-marketing/seo.svg" alt="Web Design and Development">
+
+                    </div>
+                    <div class="subdiv">
+                        <h6>SEO</h6>
+                        <p>We optimize organic traffic, SEO best practices, and SEM for businesses, ensuring desired visibility through matching major algorithms & staying updated.</p>
+                    </div>
+                    <div class="learn-div">
+                        <button onclick="window.location.href='seo-services.html'">Know More</button>
+
+                    </div>
+
+                </div>
+
+                <div class="testing-card">
+                    <div class="image-div">
+                        <img src="img/digital-marketing/smm.svg" alt="Logo and Branding Kit">
+
+
+                    </div>
+                    <div class="subdiv">
+                        <h6>SMM</h6>
+                        <p>SMM agency USA. We take a unique approach to grabbing the audience's attention by running creative ads to propel sales through our various strategies.</p>
+                    </div>
+                    <div class="learn-div">
+                        <button onclick="window.location.href='social-media-marketing.html'">Know More</button>
+
+
+                    </div>
+
+                </div>
+
+                <div class="testing-card">
+                    <div class="image-div">
+                        <img src="img/digital-marketing/smo.svg" alt="Digital Marketing">
+                    </div>
+                    <div class="subdiv">
+                        <h6>SMO</h6>
+                        <p>We assist social media optimization of your brand's media presence by providing the right information to reach the right audience and drive traffic.</p>
+                    </div>
+                    <div class="learn-div">
+                        <button onclick="window.location.href='social-media-optimization.html'">Know More</button>
+                    </div>
                 </div>
                 <div class="testing-card">
-                    <img src="img/digital-marketing/smm.svg" alt="Logo and Branding Kit">
-                    <h6>SMM</h6>
-                    <p>SMM agency USA. We take a unique approach to grabbing the audience's attention by running creative ads to propel sales through our various strategies.</p>
-                    <button onclick="window.location.href='social-media-marketing.html'">Know More</button>
+                    <div class="image-div">
+
+                        <img src="img/digital-marketing/aso.svg" alt="SMS and Email Marketing">
+                    </div>
+                    <div class="subdiv">
+                        <h6>ASO</h6>
+                        <p>We create a distinctive mobile application optimization to define app metrics, aiming to boost conversion rates and user retention, to drive higher downloads.</p>
+                    </div>
+                    <div class="learn-div">
+                        <button onclick="window.location.href='app-store-optimization.html'">Know More</button>
+                    </div>
                 </div>
                 <div class="testing-card">
-                    <img src="img/digital-marketing/smo.svg" alt="Digital Marketing">
-                    <h6>SMO</h6>
-                    <p>We assist social media optimization of your brand's media presence by providing the right information to reach the right audience and drive traffic.</p>
-                    <button onclick="window.location.href='social-media-optimization.html'">Know More</button>
-                </div>
-                <div class="testing-card">
-                    <img src="img/digital-marketing/aso.svg" alt="SMS and Email Marketing">
-                    <h6>ASO</h6>
-                    <p>We create a distinctive mobile application optimization to define app metrics, aiming to boost conversion rates and user retention, to drive higher downloads.</p>
-                    <button onclick="window.location.href='app-store-optimization.html'">Know More</button>
-                </div>
-                <div class="testing-card">
-                    <img src="img/digital-marketing/e-commseo.svg" alt="Search Engine Optimization">
-                    <h6>E-commerce SEO</h6>
-                    <p>Elevate your E-commerce SEO game and outshine your competitors. With our specialised services, we boost product visibility and drive sales in the thriving E-commerce landscape.</p>
-                    <button onclick="window.location.href='ecommerce-seo-services.html'">Know More</button>
+                    <div class="image-div">
+
+                        <img src="img/digital-marketing/e-commseo.svg" alt="Search Engine Optimization">
+                    </div>
+                    <div class="subdiv">
+                        <h6>E-commerce SEO</h6>
+                        <p>Elevate your E-commerce SEO game and outshine your competitors. With our specialised services, we boost product visibility and drive sales in the thriving E-commerce landscape.</p>
+                    </div>
+                    <div class="learn-div">
+                        <button onclick="window.location.href='ecommerce-seo-services.html'">Know More</button>
+                    </div>
                 </div>
 
 
             </div>
+
 
             <div class="col-1 d-none d-md-block" style="margin-top:15%">
                 <img src="img/common/right-frame.png" />
