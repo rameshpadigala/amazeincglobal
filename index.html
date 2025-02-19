@@ -22,7 +22,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
@@ -64,6 +65,7 @@
             /*height: 100px;*/
             padding: 0 15px;
         }
+
         @media (min-width: 992px) {
             .desktop-margin {
                 display: flex;
@@ -78,6 +80,7 @@
                 margin-top: 0 !important;
             }
         }
+
         .enquire-now {
             background: #336699;
             color: white;
@@ -150,6 +153,7 @@
             padding: 2%;
             height: 260px;
         }
+
         @media only screen and (max-width: 768px) {
             .framebg {
                 background-color: #2E3C4E;
@@ -182,7 +186,7 @@
             width: 100%;
             z-index: 1000 !important;
             /*  display: flex;
-            justify-content: center;*/
+                justify-content: center;*/
         }
 
         .headerdiv a {
@@ -267,17 +271,26 @@
         }
 
         .digicardbutton {
-            color: #76b947;
-            border-radius: 10px;
+            color: #A1BF36;
+            border-radius: 5px;
             padding: 10px 20px;
+            font-size: 12px;
             text-align: center;
             letter-spacing: 0.75px;
             background: none;
             border: none;
             display: flex;
             justify-content: center;
+            transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
             align-items: center;
+            font-weight: 700;
         }
+
+            .digicardbutton:hover {
+                background-color: #d4e78e;
+                color: #fff;
+                border: none;
+            }
 
             .digicardbutton img {
                 margin-left: 10px;
@@ -540,16 +553,16 @@
         }
 
         /*.frame-card {
-            background-color: #fff;
-            color: #333;
-            border-radius: 10px;
-            padding: 1%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
-            width: 100%;
-            max-width: 300px;
-            margin: 10px;
-        }*/
+                background-color: #fff;
+                color: #333;
+                border-radius: 10px;
+                padding: 1%;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                transition: transform 0.2s, box-shadow 0.2s;
+                width: 100%;
+                max-width: 300px;
+                margin: 10px;
+            }*/
 
 
         .frame-icon {
@@ -831,7 +844,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right:-55rem;
+            right: -55rem;
             background-color: #fff;
             min-width: 110rem;
             min-height: 17rem;
@@ -1008,14 +1021,6 @@
             }
         }
 
-        .carousel-container {
-            width: 80%;
-            margin: auto;
-            overflow: hidden;
-            position: relative;
-            padding: 10px;
-        }
-
         .carousel-wrapper {
             display: flex;
             transition: transform 0.5s ease-in-out;
@@ -1027,9 +1032,12 @@
             align-items: center;
             justify-content: center;
             position: relative;
-            max-width: 80%;
+            max-width: 85%;
             margin: auto;
+            overflow: hidden;
+            padding: 10px;
         }
+
 
         .carousel {
             overflow: hidden;
@@ -1063,7 +1071,7 @@
 
 
         .grid-card {
-            max-width: 95%;
+            width: 75%;
             height: auto;
             overflow: hidden;
             border-radius: 20px;
@@ -1072,8 +1080,8 @@
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
             margin: 3%;
             /*    margin-top: 5%;
-            margin-left: 1%;
-            margin-bottom: 1%;*/
+        margin-left: 1%;
+        margin-bottom: 1%;*/
             display: flex;
             justify-content: center;
         }
@@ -1086,7 +1094,7 @@
         }
 
         .info-card {
-            background-color: #A1BF36;
+            background-color: #3788CC;
             border-radius: 15px;
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
             height: 100px;
@@ -1095,6 +1103,7 @@
             align-items: center;
             gap: 15px;
             width: 95%;
+            margin: 5px;
         }
 
             .info-card img {
@@ -1104,39 +1113,41 @@
             }
 
         .infoone-card {
-            background-color: #4173AE;
-            padding: 5px;
+            background-color: #3788CC;
+            /* padding: 5px; */
             display: flex;
             align-items: center;
             flex-direction: column;
             border-radius: 17px;
             text-align: center;
-            /*margin-top: 10px;*/
-            margin-bottom: 5px;
+            /* margin-top: 10px; */
             height: auto;
-            min-height: 120px;
+            min-height: 100px;
+            max-width: 95%;
             flex-shrink: 0;
         }
 
             .infoone-card img {
-                width: 70px;
+                width: 45px;
                 height: auto;
                 object-fit: cover;
             }
 
             .infoone-card p {
                 color: white;
-                font-size: 12px;
+                font-size: 14px;
+                font-weight: 500;
             }
 
         .info-card p {
             color: white;
             font-size: 14px;
+            font-weight: 500;
         }
 
 
         .highlight {
-            background-color: #A1BF36;
+            /* background-color: #5577FF !important;*/
         }
 
 
@@ -1150,57 +1161,62 @@
         }
 
         .main-info-card {
-            background-color: #A1BF36;
+            background-color: #3788CC;
             border-radius: 15px;
             box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
-            padding: 15px;
+            padding: 5%;
             text-align: left;
             display: flex;
             align-items: center;
             gap: 15px;
-            margin-bottom: 20px;
+            margin-bottom: 10px;
             height: auto;
-            /*min-height: 120px;*/
+            /* min-height: 120px;*/
         }
 
             .main-info-card img {
-                width: 100px;
+                width: 70px;
                 height: 100px;
             }
 
             .main-info-card p {
                 color: white;
+                font-size: 14px;
+                font-weight: 500;
             }
 
         .card-item {
-            background-color: #4173AE;
-            padding: 12%;
+            background-color: #3788CC;
+            padding: 5%;
             display: flex;
             align-items: center;
             flex-direction: column;
             border-radius: 17px;
             text-align: center;
-            margin-top: 10px;
+            /*margin-top: 10px;*/
         }
 
             .card-item p {
                 color: white;
+                font-weight: 500;
             }
 
             .card-item img {
-                width: 100px;
+                width: 60px;
+                font-size: 14px;
                 height: 100px;
             }
 
         .card-grid-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
             gap: 10px;
             width: 100%;
         }
 
         .highlight-item {
-            background-color: #A1BF36;
+            /*background-color: #5577FF;*/
         }
 
         .image-div {
@@ -1211,12 +1227,18 @@
 
         .subdiv {
             margin-bottom: auto;
+            font-size: 12px;
         }
 
         .learn-div {
             display: flex;
             justify-content: center;
             align-items: baseline;
+            margin-top: auto;
+            border-radius: 10px;
+            border: 2px solid #d4e78e;
+            color: white;
+            transition: background-color 0.3s ease-in-out;
         }
     </style>
 
@@ -1487,7 +1509,7 @@
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
-                           <li><a href="seo-services-usa.html">SEO</a></li>
+                            <li><a href="seo-services-usa.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
                             <li><a href="app-store-optimization.html">ASO</a></li>
@@ -1507,72 +1529,80 @@
 
 
     <main style="margin-top:70px">
-        <h3 style="text-align:center">
-            We are the bridge to success, our products seamlessly connect business and technology.
-        </h3>
-        <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important;">
-            <div class="col-7">
-                <img src="img/index/mainframe.png" class="responsive-img" />
-            </div>
-            <div class="col-5">
+        <!--<h3 style="text-align:center">
+        We are the bridge to success, our products seamlessly connect business and technology.
+    </h3>-->
+        <div style=" background: linear-gradient(#0d6efd54, white);">
 
-                <div class="row grid-card">
-                    <div class="col-12">
-                        <h3 style="text-align:center">News Feed</h3>
 
+            <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important; background-image: url('img/index/homepageframe.png'); background-size: contain; background-repeat: no-repeat; background-position: center;">
+                <div class="col-8">
+                    <div style="border: none; margin: 1%; padding: 3px;">
+
+                        <h2 style="text-align: center; font-weight: 500; color: #5989c0; margin-top: 30px; font-size:20px; ">
+                            We are the bridge to success, our products seamlessly connect business and technology.
+                        </h2>
                     </div>
-                    <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
-                        <img src="img/products/digiOffice.svg" alt="icon">
-                        <p><strong>digiOffice: </strong><br /> New security and UI enhancements are now live!</p>
-                    </div>
-                    <div class="col-6 mt-2 mb-2">
+                </div>
+                <div class="col-4">
 
-                        <div class="infoone-card" onclick="window.location.href='digioffice.html'">
-                            <img src="img/products/digiOffice.svg" alt="icon">
+                    <div class="row grid-card" style="margin-left:20%">
+                        <div class="col-12" style="margin-top: 10px;">
+                            <h4 style="flex: 1; justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0; text-align: center; border-radius: 15px; margin: 1%;">Latest Stories</h4>
+                        </div>
+                        <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
+                            <img src="img/index/digioffice.svg" alt="icon">
+                            <p><strong>digiOffice: </strong><br /> New security and UI enhancements are now live!</p>
+                        </div>
+
+                        <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
+
                             <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
                         </div>
-                        <div class="infoone-card justify-content-center" style="height:50%;" onclick="window.location.href='digioffice.html'">
+
+                        <div class="col-12 infoone-card" onclick="window.location.href='digioffice.html'">
                             <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
+
                         </div>
 
-                    </div>
-                    <div class="col-6 mt-2 mb-2">
-
-                        <div class="infoone-card" onclick="window.location.href='digicrm.html'">
-                            <img src="img/products/digiCRM.svg" alt="icon">
-                            <p>
-                                CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
-                            </p>
+                        <div class="col-12 info-card" onclick="window.location.href='digicrm.html'">
+                            <img src="img/index/digicrm.svg" alt="icon">
+                            <p>CRM Trends to Watch in 2025....Read full article on digicrmapp.com</p>
                         </div>
-                        <div class="infoone-card highlight justify-content-center" onclick="window.location.href='digipm.html'">
-                            <p>
-                                Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.
-                            </p>
+                        <div class="col-12 infoone-card  highlight justify-content-center" onclick="window.location.href='digipm.html'" style=" margin-bottom: 10px;">
+                            <p>Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.</p>
                         </div>
-
                     </div>
                 </div>
 
             </div>
         </div>
-        <div class="row showinmob">
+        <div class="row showinmob" style="background: linear-gradient(#0d6efd54, white);">
             <div class="col-12">
+                <div style="border: none; margin: 1%; padding: 3px;">
+
+                    <h2 style="text-align: center; font-weight: 700; color: #4173AE; margin-top: 30px; font-size: 20px; ">
+                        We are the bridge to success, our products seamlessly connect business and technology.
+                    </h2>
+                </div>
                 <img src="img/index/mainframe.png" class="responsive-img" />
             </div>
         </div>
         <div class="row showinmob" style="margin: 10px;">
+            <div class="col-12">
+                <h4 style="justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0;text-align: center; border-radius: 15px; margin: 1%;">Latest Stories</h4>
 
+            </div>
             <div class="col-12 image-container">
-                <h3 style="text-align:center">News Feed</h3>
+
                 <div class="main-info-card" onclick="window.location.href='digioffice.html'">
-                    <img src="img/products/digiOffice.svg" alt="icon">
+                    <img src="img/index/digioffice.svg" alt="icon">
                     <p><strong>digiOffice: </strong> New security and UI enhancements are now live!</p>
                 </div>
 
                 <div class="card-grid-container">
 
-                    <div class="card-item" onclick="window.location.href='digioffice.html'">
-                        <img src="img/products/digiOffice.svg" alt="icon">
+                    <div class="main-info-card" onclick="window.location.href='digioffice.html'">
                         <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
                     </div>
                     <div class="card-item" onclick="window.location.href='digioffice.html'">
@@ -1582,8 +1612,8 @@
 
 
 
-                    <div class="card-item" onclick="window.location.href='digicrm.html'">
-                        <img src="img/products/digiCRM.svg" alt="icon">
+                    <div class="main-info-card" onclick="window.location.href='digicrm.html'">
+                        <img src="img/index/digicrm.svg" alt="icon">
                         <p>
                             CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
                         </p>
@@ -1733,7 +1763,7 @@
                                 <label>The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process, from training management through online learning platforms.</label>
                             </div>
                             <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digilmp.html'">
+                                <button class="digicardbutton" onclick="window.location.href='digilms.html'">
                                     Learn More
                                     <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                                 </button>
@@ -1798,6 +1828,9 @@
 
                 let autoSlide;
 
+                // Apply smooth transition
+                track.style.transition = "transform 0.8s ease-in-out";
+
                 function updateArrows() {
                     prevBtn.style.opacity = index === 0 ? "0.5" : "1";
                     prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
@@ -1825,7 +1858,7 @@
                         if (index >= totalCards - visibleCards) {
                             index = -1;
                         }
-                    }, 10000); // Auto-slide every 10 seconds
+                    }, 15000); // Auto-slide every 15 seconds
                 }
 
                 function stopAutoSlide() {
@@ -1836,13 +1869,13 @@
                     stopAutoSlide();
                     setTimeout(() => {
                         startAutoSlide();
-                    }, 15000); // Pause for 15 seconds before restarting auto-slide
+                    }, 20000); // Pause for 20 seconds before restarting auto-slide
                 }
 
-                // Delay auto-sliding for 5 seconds
+                // Delay auto-sliding for 5 seconds initially
                 setTimeout(() => {
                     startAutoSlide();
-                }, 10000);
+                }, 15000);
 
                 nextBtn.addEventListener("click", () => {
                     stopAutoSlide();
@@ -1863,6 +1896,7 @@
                 updateArrows();
             });
         </script>
+
 
 
 
@@ -2091,14 +2125,14 @@
         </div>
         <div class="row align-items-center" style="background-color: #2c3e50;padding: 20px 0;">
             <div class="row w-100">
-                <div class="col-12 col-lg-5" >
+                <div class="col-12 col-lg-5">
                     <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-<div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
+                <div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
-                        Book a personalized demo to see how Amaze One provides the visibility 
+                        Book a personalized demo to see how Amaze One provides the visibility
                         you need to set the right goals - and the tools you need.
                     </label><br />
                     <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
@@ -2161,7 +2195,7 @@
             </div>
             <div>
                 <a href="termsofservice.html" class="footer-txt">Terms of Service</a> |
-                               <a href="privacypolicy.html" class="footer-txt">Privacy Policy</a>
+                <a href="privacypolicy.html" class="footer-txt">Privacy Policy</a>
             </div>
             <span class="footer-txt">© <span id="year"></span> Amaze One All rights reserved.</span>
         </div>
