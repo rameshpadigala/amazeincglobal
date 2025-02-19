@@ -109,7 +109,23 @@
                     color: #000;
                     transition: color 0.3s;
                 }
+        .nav-link {
+            color: black;
+            text-decoration: none;
+            padding: 1px 15px;
+            transition: 0.3s;
+        }
 
+            .nav-link.active {
+                color: #ff6600;
+                font-weight: bold;
+                border-bottom: 3px solid #ff6600;
+            }
+
+            .nav-link:hover {
+                color: #ff6600;
+                font-weight: bold;
+            }
         .enquire-now {
             background: #336699;
             color: white;
@@ -620,16 +636,13 @@
             margin: 0;
             padding: 0;
         }
-
         .dropdown {
-            position: relative;
-            display: inline-block;
+            display: flex;
         }
 
             .dropdown a {
                 text-decoration: none;
                 color: #000;
-                padding: 10px;
                 cursor: pointer;
                 margin-bottom: 10px;
             }
@@ -643,7 +656,10 @@
         }
 
         .clicked {
+            color: darkkhaki;
             transform: rotate(180deg);
+            position: relative;
+            top: -20px;
         }
 
         #arrow-toggle:checked + .arrow {
@@ -653,7 +669,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right:-55rem;
+            right: -58rem; top:33px;
             background-color: #fff;
             min-width: 110rem;
             min-height: 17rem;
@@ -731,10 +747,10 @@
                     </a>
                 </div>
                 <div class="col-lg-7 mt-3" style="display:flex;justify-content:space-evenly">
-                    <a href="index.html">Home</a>
-                    <a href="about-us.html">About Us</a>
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a href="saas-products.html">Products</a>
+                        <a href="saas-products.html" class="nav-link">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -836,7 +852,7 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a href="services.html">Services</a>
+                        <a href="services.html" class="nav-link">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style=" right:-50rem; ">
@@ -908,9 +924,9 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
-                    <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="careers.html" class="nav-link">Careers</a>
+                    <a href="reach-us.html" class="nav-link">Reach us</a>
+                    <a href="blogs.html" class="nav-link">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
@@ -976,7 +992,7 @@
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
-                           <li><a href="seo-services-usa.html">SEO</a></li>
+                            <li><a href="seo-services-usa.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
                             <li><a href="app-store-optimization.html">ASO</a></li>
@@ -1151,14 +1167,14 @@
         </div>
         <div class="row align-items-center" style="background-color: #2c3e50;padding: 20px 0;">
             <div class="row w-100">
-                <div class="col-12 col-lg-5" >
+                <div class="col-12 col-lg-5">
                     <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
                 </div>
-<div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
+                <div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
                     <p style="color:#fff">CONNECT WITH US</p>
                     <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                     <label class="mt-2" style="color:#fff">
-                        Book a personalized demo to see how Amaze One provides the visibility 
+                        Book a personalized demo to see how Amaze One provides the visibility
                         you need to set the right goals - and the tools you need.
                     </label><br />
                     <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
@@ -1217,7 +1233,7 @@
             </div>
             <div>
                 <a href="termsofservice.html" class="footer-txt">Terms of Service</a> |
-                               <a href="privacypolicy.html" class="footer-txt">Privacy Policy</a>
+                <a href="privacypolicy.html" class="footer-txt">Privacy Policy</a>
             </div>
             <span class="footer-txt">© <span id="year"></span> Amaze One All rights reserved.</span>
         </div>
@@ -1260,6 +1276,18 @@
         }
 
     </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            let currentPage = window.location.pathname.split("/").pop();
+            let navLinks = document.querySelectorAll(".nav-link");
+            navLinks.forEach(link => {
+                let linkPage = link.getAttribute("href");
 
+                if (linkPage === currentPage) {
+                    link.classList.add("active");
+                }
+            });
+        });
+    </script>
 </body>
 </html>

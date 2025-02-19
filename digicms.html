@@ -22,7 +22,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
@@ -40,6 +41,7 @@
                 overflow-x: hidden !important;
             }
         }
+
         main {
             overflow-x: hidden;
         }
@@ -63,6 +65,7 @@
                 align-items: center;
                 text-align: center
             }
+
             .col-lg-7 label {
                 text-align: center;
                 display: flex;
@@ -164,6 +167,24 @@
                     color: #000;
                     transition: color 0.3s;
                 }
+
+        .nav-link {
+            color: black;
+            text-decoration: none;
+            padding: 1px 15px;
+            transition: 0.3s;
+        }
+
+            .nav-link.active {
+                color: #ff6600;
+                font-weight: bold;
+                border-bottom: 3px solid #ff6600;
+            }
+
+            .nav-link:hover {
+                color: #ff6600;
+                font-weight: bold;
+            }
         /*body*/
         ul {
             /*list-style: none;*/
@@ -172,14 +193,12 @@
         }
 
         .dropdown {
-            position: relative;
-            display: inline-block;
+            display: flex;
         }
 
             .dropdown a {
                 text-decoration: none;
                 color: #000;
-                padding: 10px;
                 cursor: pointer;
                 margin-bottom: 10px;
             }
@@ -193,7 +212,10 @@
         }
 
         .clicked {
+            color: darkkhaki;
             transform: rotate(180deg);
+            position: relative;
+            top: -20px;
         }
 
         #arrow-toggle:checked + .arrow {
@@ -203,7 +225,8 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -55rem;
+            right: -58rem;
+            top: 33px;
             background-color: #fff;
             min-width: 110rem;
             min-height: 17rem;
@@ -411,7 +434,7 @@
             letter-spacing: 1px;
         }
 
-       
+
         .container-fluid {
             background-size: cover;
             background-image: url('img/Digiproducts_services/digiCMS background.png');
@@ -428,6 +451,7 @@
                 justify-content: center;
                 align-items: center;
             }
+
             .checkbtn {
                 color: #fff;
                 margin-bottom: 10px;
@@ -727,10 +751,10 @@
                     </a>
                 </div>
                 <div class="col-lg-7 mt-3" style="display:flex;justify-content:space-evenly">
-                    <a href="index.html">Home</a>
-                    <a href="about-us.html">About Us</a>
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a href="saas-products.html">Products</a>
+                        <a href="saas-products.html" class="nav-link">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -832,7 +856,7 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a href="services.html">Services</a>
+                        <a href="services.html" class="nav-link">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style=" right:-50rem; ">
@@ -904,9 +928,9 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
-                    <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                    <a href="careers.html" class="nav-link">Careers</a>
+                    <a href="reach-us.html" class="nav-link">Reach us</a>
+                    <a href="blogs.html" class="nav-link">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
@@ -972,11 +996,11 @@
                             <li><a href="web-app-development-usa.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
                             <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
-                           <li><a href="seo-services-usa.html">SEO</a></li>
-                        <li><a href="social-media-optimization.html">SMO</a></li>
-                        <li><a href="social-media-marketing.html">SMM</a></li>
-                        <li><a href="app-store-optimization.html">ASO</a></li>
-                        <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
+                            <li><a href="seo-services-usa.html">SEO</a></li>
+                            <li><a href="social-media-optimization.html">SMO</a></li>
+                            <li><a href="social-media-marketing.html">SMM</a></li>
+                            <li><a href="app-store-optimization.html">ASO</a></li>
+                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
                         </ul>
                     </li>
 
@@ -1153,14 +1177,11 @@
                     </div>
                     <div class="col-lg-1"></div>
                     <div class="col-lg-7">
-                        <h2><b>Experience Exponential Growth with digiOffice HRMS software.</b></h2>
+                        <h2><b>Build Better, Faster, and Smarter with digiCMS Construction Software.</b></h2>
                         <label class="mt-4" style="color:#fff">
-                            <b>
-                                digiOffice Core HR software streamlines employee data management, payroll, time tracking, and attendance with efficiency.
-                                It enhances learning and development through tailored courses, measurable performance improvements, and structured performance management
-                                for growth and value creation. Additionally, its online assessment platform revolutionizes recruitment with competency-based talent hiring.
-
-                            </b>
+                            digiCMS is a construction management software designed for real estate companies to streamline
+                            and optimize the construction process It allows developers to create contractors, assign them to projects, track progress in real-time, manage staff,
+                            communicate with contractors, clients, and Digitally manage the construction process.
                         </label>
                         <button class="checkbtn mt-3" type="button" onclick="window.location.href='reach-us.html'">Know more</button>
                     </div>
@@ -1494,7 +1515,7 @@
             </div>
             <div>
                 <a href="termsofservice.html" class="footer-txt">Terms of Service</a> |
-                               <a href="privacypolicy.html" class="footer-txt">Privacy Policy</a>
+                <a href="privacypolicy.html" class="footer-txt">Privacy Policy</a>
             </div>
             <span class="footer-txt">© <span id="year"></span> Amaze One All rights reserved.</span>
         </div>
@@ -1551,7 +1572,19 @@
             document.getElementById("year").textContent = year;
         });
     </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            let currentPage = window.location.pathname.split("/").pop();
+            let navLinks = document.querySelectorAll(".nav-link");
+            navLinks.forEach(link => {
+                let linkPage = link.getAttribute("href");
 
+                if (linkPage === currentPage) {
+                    link.classList.add("active");
+                }
+            });
+        });
+    </script>
     <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
 
     <div id="preloader"></div>
