@@ -274,25 +274,42 @@
             }
         }
 
-
         @media (max-width: 768px) {
             .footer-container {
                 display: flex;
-                flex-direction: column;
-                justify-content: center;
+                flex-wrap: wrap;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: flex-start;
             }
 
             .footer-links {
-                width: 100%;
+                flex: 1 1 45%;
+                min-width: 150px;
+            }
+
+            .footer-logo {
+                flex: 1 1 100%;
+                margin-bottom: 20px;
             }
 
             .footer-bottom {
-                flex-direction: column;
+                flex-direction: row;
                 gap: 10px;
             }
 
-            .footer-links {
-                flex: 0 0 auto;
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: flex-start;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 45%;
+                min-width: 150px;
+                list-style: none;
             }
         }
 
