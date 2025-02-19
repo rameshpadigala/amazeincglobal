@@ -90,7 +90,23 @@
                     color: #000;
                     transition: color 0.3s;
                 }
+        .nav-link {
+            color: black;
+            text-decoration: none;
+            padding: 1px 15px;
+            transition: 0.3s;
+        }
 
+            .nav-link.active {
+                color: #ff6600;
+                font-weight: bold;
+                border-bottom: 3px solid #ff6600;
+            }
+
+            .nav-link:hover {
+                color: #ff6600;
+                font-weight: bold;
+            }
         .enquire-now {
             background: #336699;
             color: white;
@@ -742,10 +758,10 @@
                     </a>
                 </div>
                 <div class="col-lg-7 mt-3" style="display:flex;justify-content:space-evenly">
-                    <a href="index.html">Home</a>
-                    <a href="about-us.html">About Us</a>
+                   <a href="index.html" class="nav-link">Home</a>
+                   <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a href="saas-products.html">Products</a>
+                       <a href="saas-products.html" class="nav-link">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -847,7 +863,7 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a href="services.html">Services</a>
+                        <a href="services.html" class="nav-link">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style=" right:-50rem; ">
@@ -919,9 +935,9 @@
                             </div>
                         </div>
                     </div>
-                    <a href="careers.html">Careers</a>
-                    <a href="reach-us.html">Reach us</a>
-                    <a href="blogs.html">Blogs</a>
+                   <a href="careers.html" class="nav-link">Careers</a>
+                   <a href="reach-us.html" class="nav-link">Reach us</a>
+                   <a href="blogs.html" class="nav-link">Blogs</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
