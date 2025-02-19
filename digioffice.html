@@ -22,7 +22,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
@@ -96,6 +97,7 @@
             .checkbtn {
                 float: none !important;
             }
+
             .boxcontainer {
                 text-align: center;
                 display: flex;
@@ -194,6 +196,7 @@
                     color: #000;
                     transition: color 0.3s;
                 }
+
         .nav-link {
             color: black;
             text-decoration: none;
@@ -242,6 +245,8 @@
         .clicked {
             color: darkkhaki;
             transform: rotate(180deg);
+            position: relative;
+            top: -20px;
         }
 
         #arrow-toggle:checked + .arrow {
@@ -251,7 +256,8 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            right: -58rem; top:33px;
+            right: -58rem;
+            top: 33px;
             background-color: #fff;
             min-width: 110rem;
             min-height: 17rem;
