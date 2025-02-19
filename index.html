@@ -279,6 +279,12 @@
             justify-content: space-between;
             align-items: center;
         }
+            .webdigicard:hover {
+                box-shadow: 3px 4px 12px 2px rgba(0, 0, 0, 0.15);
+                transform: translateY(-5px);
+                transition: all 0.3s ease-in-out;
+                border-color: #B2CA58;
+            }
 
 
         .crdimage {
@@ -373,6 +379,12 @@
                     flex-direction: column;
                     justify-content: center;
                 }
+                    .mobile-view-container .digicard:hover {
+                        box-shadow: 3px 4px 12px 2px rgba(0, 0, 0, 0.15);
+                        transform: translateY(-5px);
+                        transition: all 0.3s ease-in-out;
+                        border-color: #B2CA58;
+                    }
 
                     .mobile-view-container .digicard label {
                         font-size: 14px;
@@ -1193,12 +1205,13 @@
             width: 95%;
             margin: 5px;
         }
+           
 
-            .info-card img {
-                width: 70px;
-                height: auto;
-                object-fit: cover;
-            }
+        .info-card img {
+            width: 70px;
+            height: auto;
+            object-fit: cover;
+        }
 
         .infoone-card {
             background-color: #3788CC;
