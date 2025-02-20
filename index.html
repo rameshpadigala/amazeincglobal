@@ -192,7 +192,6 @@
             color: #000;
             letter-spacing: 1px;
         }
-
         .container {
             width: 100%;
             padding-right: 15px;
@@ -200,6 +199,7 @@
             margin-right: auto;
             margin-left: auto;
         }
+       
 
         .cardsrow {
             margin-top: 20px;
@@ -228,192 +228,47 @@
             }
         }
 
-
-        .webdigicard {
-            flex: 0 0 25%;
-            height: auto;
-            max-width: 295px;
+        .frame-card {
+            width: 30%;
+            position: relative; /* Ensures absolute positioning works inside */
             padding: 20px;
-            margin: 0px 20px;
-            text-align: center;
-            border: 1px solid #ddd;
-            border-radius: 25px;
-            box-shadow: 1px 2px 8px 1px rgba(0, 0, 0, 0.08);
-            background-color: #fff;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-
-        .crdimage {
-            height: 35px;
-            width: 35px;
-            margin-bottom: 20px;
-            display: block;
-            padding: 5px;
-            border-radius: 50%;
-            background-color: #23374d;
-        }
-
-        .cardlabel {
-            color: #476D9D;
-            font-size: 14px;
-            font-weight: 700;
-            line-height: normal;
-            letter-spacing: 0.15px;
-            /*margin-top: 10px;*/
-            text-align: center;
         }
 
         .digicardbutton {
-            color: #A1BF36;
-            border-radius: 5px;
-            padding: 10px 20px;
-            font-size: 12px;
-            text-align: center;
-            letter-spacing: 0.75px;
-            background: none;
-            border: none;
+            background: transparent;
+            border: 2px solid #d4e78e;
+            cursor: pointer;
             display: flex;
             justify-content: center;
-            transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
             align-items: center;
-            font-weight: 700;
+            color: #fff;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 10px; /* Adjusts position to bottom-right */
+            right: 10px;
+            transition: background-color 0.3s ease-in-out, border-radius 0.3s ease-in-out;
         }
 
-            .digicardbutton:hover {
-                background-color: #d4e78e;
-                color: #fff;
-                border: none;
-            }
-
-
-            .digicardbutton img {
-                margin-left: 10px;
-            }
-
-        .mobile-view-container {
-            display: none;
+        .cardbtmimg {
+            width: 24px; /* Adjust size as needed */
+            height: auto;
         }
 
-
-        @media (max-width: 768px) {
-            .crdimage {
-                height: 50px;
-                width: 50px;
-                margin-bottom: 20px;
-                display: block;
-                padding: 5px;
-                border-radius: 50%;
-                background-color: #23374d;
-            }
-            .mobile-view-container {
-                display: block;
-            }
-
-                .mobile-view-container .container {
-                    width: 100%;
-                    overflow: hidden;
-                    position: relative;
-                }
-
-                .mobile-view-container .cardsrow {
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    margin: 20px auto;
-                    position: relative;
-                }
-
-                .mobile-view-container .cards-wrapper {
-                    display: flex;
-                    transition: transform 0.5s ease-in-out;
-                    width: 100%;
-                }
-
-                .mobile-view-container .digicard {
-                    flex: 0 0 100%;
-                    padding: 20px;
-                    margin: 10px 0;
-                    max-width: 100%;
-                    height: 290px;
-                    text-align: center;
-                    border: 1px solid #ddd;
-                    border-radius: 25px;
-                    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-                    background-color: #fff;
-                    overflow: hidden;
-                    display: flex;
-                    flex-direction: column;
-                    justify-content: center;
-                }
-
-                    .mobile-view-container .digicard label {
-                        font-size: 14px;
-                        margin: 5px 0;
-                        color: #333;
-                    }
-
-                .mobile-view-container .crdimage {
-                    height: 50px;
-                    margin: 10px auto 0;
-                }
-
-                .mobile-view-container .cardlabel {
-                    color: #476D9D;
-                    font-size: 20px;
-                    font-weight: 700;
-                    margin-top: 20px;
-                }
-
-                .mobile-view-container .digicardbutton {
-                    color: #76b947;
-                    border: none;
-                    background: none;
-                    border-radius: 10px;
-                    cursor: pointer;
-                    margin-top: 10px;
-                }
-
-
-                .mobile-view-container .nav-buttons {
-                    display: flex;
-                    position: absolute;
-                    width: 100%;
-                    top: 60%;
-                    transform: translateY(-50%);
-                    justify-content: space-between;
-                    padding: 0 15px;
-                }
-
-                    .mobile-view-container .nav-buttons button {
-                        background-color: #76b947;
-                        color: #fff;
-                        border: none;
-                        border-radius: 50%;
-                        width: 40px;
-                        height: 40px;
-                        cursor: pointer;
-                        font-size: 20px;
-                        display: flex;
-                        justify-content: center;
-                        align-items: center;
-                    }
-
-                        .mobile-view-container .nav-buttons button:hover {
-                            background-color: #5a9339;
-                        }
+        /* Hover Effect */
+        .digicardbutton:hover {
+            background-color: #d4e78e;
+            color: #fff;
         }
 
+            /* Optional: Add a subtle transition effect */
+            .digicardbutton:hover .cardbtmimg {
+                transform: scale(1.1);
+                transition: transform 0.3s ease-in-out;
+            }
 
-        .webview-container {
-            display: block;
-        }
-
-
-
+         
 
         @media (max-width: 768px) {
             .webview-container {
@@ -571,7 +426,7 @@
                 /*color: #fff !important;*/
                 border: none !important;
             }
-         
+
 
         .frame-background {
             background-color: #2E3C4E;
@@ -580,6 +435,7 @@
             display: flex;
             justify-content: space-between;
             flex-wrap: wrap;
+            text-align: center;
         }
         @media (max-width: 768px) {
             .frame-background {
@@ -607,6 +463,7 @@
             font-weight: 400;
             line-height: 24px;
             letter-spacing: 0.5px;
+            margin-bottom: 15%;
         }
 
 
@@ -1086,47 +943,202 @@
             gap: 10px;
         }
 
+        .webcontainer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            gap: 30px;
+        }
+       
         .carousel-container {
             display: flex;
             align-items: center;
             justify-content: center;
             position: relative;
-            max-width: 85%;
-            margin: auto; 
+            max-width: 900px;
+            margin: auto;
             overflow: hidden;
-            padding: 10px;
+            flex-direction: column;
+            padding: 15px;
         }
-        
+        .webdigicard {
+            display: flex;
+            align-items: center;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            overflow: hidden;
+            flex: 0 0 48%;
+            max-width: 100%;
+            margin: 10px;
+        }
+
+            .webdigicard:hover {
+                transform: translateY(-3px);
+                box-shadow: 3px 6px 10px rgba(0, 0, 0, 0.15);
+            }
+
+        .webdigicard-content {
+            display: flex;
+            width: 100%;
+        }
+
+        .webdigicard img {
+            width: 35%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px 0 0 10px;
+        }
+
+        .webdigicard-text {
+            width: 65%;
+            padding: 10px;
+            font-size: 14px;
+            color: #333;
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            background-color: #f8f8f8;
+            border-radius: 0 10px 10px 0;
+        }
+
+        @media (max-width: 600px) {
+            .webdigicard {
+                flex-direction: column;
+            }
+
+                .webdigicard img, .webdigicard-text {
+                    width: 100%;
+                }
+        }
 
         .carousel {
             overflow: hidden;
             width: 100%;
-            max-width: 1000px;
+            max-width: 900px;
+            margin: auto;
         }
 
         .carousel-track {
             display: flex;
             transition: transform 0.5s ease-in-out;
-            width: 200%;
+            width: fit-content;
+        } 
+         
+        .mobile-webcontainer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 100%;
+            margin: auto;
+            padding: 15px;
+            gap: 20px;
         }
 
 
+        .mobile-webdigicard {
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+            transition: width 0.2s ease-in-out, height 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            width: 100px;
+            height: 100px;
+            margin: 10px auto;
+            overflow: hidden;
+            text-align: center;
+            animation: pop 3s ease-out forwards; /* Run once and stay expanded */
+        }
+       
+        @keyframes pop {
+            0% {
+                width: 100px;
+                height: 100px;
+            }
 
-        .scroll-left, .scroll-right {
+            50% {
+                width: 200px;
+                height: 250px;
+            }
+
+            100% {
+                width: 200px;
+                height: 250px;
+            }
+        }
+
+        .mobile-webdigicard:hover {
+            transform: translateY(-3px);
+            box-shadow: 3px 6px 10px rgba(0, 0, 0, 0.15);
             cursor: pointer;
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            z-index: 100;
         }
 
-        .scroll-left {
-            left: 0;
+
+        .mobile-webdigicard-content {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
         }
 
-        .scroll-right {
-            right: 0;
+        .mobile-webdigicard img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
         }
+
+        .mobile-webdigicard-text {
+            width: 100%;
+            padding: 12px;
+            font-size: 14px;
+            color: #333;
+            background-color: #f8f8f8;
+            border-radius: 0 0 10px 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .mobile-carousel {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .mobile-carousel-track {
+            display: flex;
+            /* transition: transform 0.5sease-in-out; */
+            /* width: fit-content; */
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 15px;
+        }
+        @media (max-width: 767px) {
+            .mobile-webcontainer {
+                padding: 10px;
+            }
+
+            .mobile-webdigicard {
+                width: 95%;
+            }
+
+            .mobile-carousel-track {
+                gap: 10px;
+            }
+
+            .mobile-carousel-track {
+                display: flex;
+                 transition: transform 0.5s ease-in-out; 
+                /* width: fit-content; */
+                flex-direction: column;
+                flex-wrap: nowrap;
+                gap: 15px;
+            }
+        }
+       
 
 
         .grid-card {
@@ -1210,14 +1222,7 @@
         }
 
 
-        .image-container {
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px 0;
-        }
+       
 
         .main-info-card {
             background-color: #3788CC;
@@ -1311,6 +1316,263 @@
                 font-weight: bold;
                 border-bottom: 3px solid #ff6600;
             }
+            .nav-link:hover {
+                color: #ff6600;
+                font-weight: bold;
+            }
+
+        .middiv {
+            display: flex;
+            padding: 30px;
+        }
+
+        .containercard {
+            color: black;
+            flex: 1;
+            font-size:20px;
+        }
+
+            .containercard h3 {
+                font-size: 2rem;
+                font-weight: bold;
+            }
+
+
+        .maincontainer {
+            /* background-color: #2E3C4E; */
+            border-radius: 30px;
+            width: 100%;
+            height: 70vh;
+            margin: 2% auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            overflow: hidden;
+        }
+        .image-container {
+            flex: 1;
+            max-width: 400px;
+            border-radius: 15px !important;
+            overflow: hidden;
+        }
+       /* .image-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+        }*/
+
+            .image-container img {
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+                border-radius: 15px; /* Apply border-radius to the image */
+            }
+
+        @media screen and (max-width: 768px) {
+            .maincontainer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image-container {
+                max-width: 100%;
+            }
+
+            .containercard {
+                text-align: center;
+            }
+        }
+
+        .marquee-container {
+            width: 100%;
+            max-width: 250px;
+            height: 70vh;
+            overflow: hidden;
+            /* background-color: #2E3C4E; */
+            /* border-radius: 0px; */
+            /* padding: 10px; */
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .marquee-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            height: auto;
+        }
+
+        .marquee-content {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            animation: scrollMarquee 10s linear infinite;
+            align-items: center;
+        }
+
+        .marquee-container:hover .marquee-content {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollMarquee {
+            0% {
+                transform: translateY(0%);
+            }
+
+            100% {
+                transform: translateY(-50%);
+            }
+        }
+
+        .card {
+            display: flex;
+            width: 100%;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            background-color: white;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+            .card:hover {
+                box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+                transform: translateY(-5px); 
+                cursor:pointer;
+            }
+
+
+            .card img {
+                max-width: 50px;
+                height: auto;
+            }
+
+        .cardbox {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* background-color: #2E3C4E; */
+            /* border-radius: 30px; */
+            width: 20%;
+            min-width: 200px;
+            /* padding: 2%; */
+            /* margin: 2%; */
+        }
+
+        @media (min-width: 992px) {
+            .desktop-margin {
+                margin-top: 8rem !important;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .desktop-margin {
+                margin-top: 0 !important;
+            }
+        }
+
+
+        @media screen and (max-width: 1024px) {
+            .maincontainer {
+                width: 80%;
+                padding: 20px;
+            }
+
+            .cardbox {
+                width: 40%;
+                min-width: 180px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .middiv {
+                padding: 5px;
+                display: block;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .marquee-container:hover:not(:active) .marquee-content {
+                animation-play-state: paused;
+            }
+
+            .marquee-container {
+                width: 100%;
+                max-width: 250px;
+                height: 40vh;
+                overflow: hidden;
+                /*background-color: #2E3C4E;*/
+                border-radius: 30px;
+                padding: 10px;
+                display: flex;
+                justify-content: center;
+                position: relative;
+            }
+
+            .middiv .row {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .middiv {
+                padding: 5px;
+                display: block;
+            }
+
+            .maincontainer {
+                width: 90%;
+                padding: 15px;
+                text-align: center;
+            }
+
+            .containercard img {
+                max-width: 80px;
+            }
+
+            .cardbox {
+                width: 90%;
+                min-width: 160px;
+                margin-left: 20px;
+            }
+
+            .card {
+                flex-direction: row;
+                width: 100%;
+                gap: 40px;
+                display: flex;
+                margin-left: 0px !important;
+            }
+        }
+
+        .iconlearn-more {
+            width: 50px;
+            height: 50px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+            .iconlearn-more:hover {
+                cursor: pointer;
+                transform: translateX(5px); /* Moves the arrow slightly right on hover */
+            }
+
+
+
+
+        .icon-container {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 20px;
+        }
+
     </style>
 
     <!-- Google tag (gtag.js) -->
@@ -1602,486 +1864,203 @@
     <main style="margin-top:70px">
 
 
-        <div class="row onlyweb no-gutters" style="margin-right: 0 !important; margin-left: 0 !important; background-image: url('img/index/Group.svg'); background-size: cover; background-repeat: no-repeat; background-position: center;">
-            <div class="col-8">
-                <div style="border: none; margin: 1%; padding: 3px;">
-
-                    <h2 style="text-align: center; font-weight: 500; color: #5989c0; margin-top: 30px; font-size:20px; ">
-                        We are the bridge to success, our products seamlessly connect business and technology.
-                    </h2>
+        <div class="middiv">
+            <div class="maincontainer">
+                <div class="image-container">
+                    <img id="descImg" src="img/products/officeimg.svg" alt="digiOffice" />
                 </div>
-            </div>
-            <div class="col-4">
-
-                <div class="row grid-card" style="margin-left:20%">
-                    <div class="col-12" style="margin-top: 10px;">
-                        <h4 style="flex: 1; justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0; text-align: center; border-radius: 15px; margin: 1%;">Latest Stories</h4>
-                    </div>
-                    <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
-                        <img src="img/index/digioffice.svg" alt="icon">
-                        <p><strong>digiOffice: </strong><br /> New security and UI enhancements are now live!</p>
-                    </div>
-
-                    <div class="col-12 info-card" onclick="window.location.href='digioffice.html'">
-                     
-                        <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
-                    </div>
-
-                    <div class="col-12 infoone-card" onclick="window.location.href='digioffice.html'">
-                        <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
-
-                    </div>
-
-                    <div class="col-12 info-card" onclick="window.location.href='digicrm.html'">
-                        <img src="img/index/digicrm.svg" alt="icon">
-                        <p>CRM Trends to Watch in 2025....Read full article on digicrmapp.com</p>
-                    </div>
-                    <div class="col-12 infoone-card  highlight justify-content-center" onclick="window.location.href='digipm.html'" style=" margin-bottom: 10px;">
-                        <p>Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.</p>
+                <div class="containercard" id="descriptionBox">
+                    <h3 id="descTitle">digiOffice</h3>
+                    <label class="mt-4" id="descText">
+                        A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform.
+                    </label>
+                    <div class="icon-container">
+                        <a href="https://digiofficeapp.com/" target="_blank" id="link">
+                            <img class="iconlearn-more mt-5 me-5" src="img/common/arrow-right.svg" style="width:50px;height:50px">
+                        </a>
                     </div>
                 </div>
             </div>
 
-        </div> 
+            <div class="cardbox">
+                <p style="color:black">click here to View Detaills</p>
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <div class="card mt-4"
+                             data-title="digiClinic"
+                             data-img="img/products/clinicimg.svg"
+                             data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
+                             data-link="https://digiclinicapp.com/">
+                            <img src="img/products/digiClinic.svg" />
+                            <label>digiClinic</label>
+                        </div>
 
-        <div class="row showinmob" style="background-image:url('img/index/background.png')">
-            <div class="col-12">
-                <div style="border: none; margin: 1%; padding: 3px;">
+                        <div class="card"
+                             data-title="digiOffice"
+                             data-img="img/products/officeimg.svg"
+                             data-description="A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform."
+                             data-link="https://digiofficeapp.com/">
+                            <img src="img/products/digiOffice.svg" />
+                            <label>digiOffice</label>
+                        </div>
 
-                    <h2 style="text-align: center; font-weight: 500; color: #5989c0; margin-top: 30px; font-size: 20px; ">
-                        We are the bridge to success, our products seamlessly connect business and technology.
-                    </h2>
+                        <div class="card"
+                             data-title="digiFMS"
+                             data-img="img/products/fmsimg.svg"
+                             data-description="Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory,assets and maintenance work orders"
+                             data-link="digifms.html">
+                            <img src="img/products/digiFMS.svg" />
+                            <label>digiFMS</label>
+                        </div>
+
+                        <div class="card"
+                             data-title="digiCMS"
+                             data-img="img/products/cmsimg.svg"
+                             data-description="digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management"
+                             data-link="digicms.html">
+                            <img src="img/products/digiCMS.svg" />
+                            <label>digiCMS</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiCRM"
+                             data-img="img/products/crmimg.svg"
+                             data-description="digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support.Boost sales and streamline interactions with a seamless CRM experience."
+                             data-link="digicrm.html">
+                            <img src="img/products/digiCRM.svg" />
+                            <label>digiCRM</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiHospital"
+                             data-img="img/products/hospitalimg.svg"
+                             data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
+                             data-link="digihospital.html">
+                            <img src="img/products/digiHospital.svg" class="ms-4" />
+                            <label>digiHospital</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiLMS"
+                             data-img="img/products/lmpimg.svg"
+                             data-description="The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process,from training management through online learning platforms."
+                             data-link="digilms.html">
+                            <img src="img/products/digiLMP.svg" />
+                            <label>digiLMS</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiPM"
+                             data-img="img/products/pmimg.svg"
+                             data-description="digital Property Management Software for Real Estate companies to digitally market their properties."
+                             data-link="digipm.html">
+                            <img src="img/products/digiPM.svg" />
+                            <label>digiPM</label>
+                        </div>
+                        <div class="card"
+                             data-title="digiSchool"
+                             data-img="img/products/schoolimg.svg"
+                             data-description="digiSchool is a school ERP platform that helps school management manage multiple branches of the school."
+                             data-link="digischool.html">
+                            <img src="img/products/digiSchool.svg" />
+                            <label>digiSchool</label>
+                        </div>
+                    </div>
                 </div>
-                <img src="img/index/mainframe.png" class="responsive-img" />
             </div>
         </div>
-        <div class="row showinmob" style="margin: 10px;">
-            <div class="col-12">
-                <h4 style="justify-content: center; align-items: center; padding: 0.5rem; font-weight: 600; display: flex; background-color: #dae7f6; opacity: 1; color: #5989c0;text-align: center; border-radius: 15px; margin: 1%;">Latest Stories</h4>
-
-            </div>
-            <div class="col-12 image-container">
-
-                <div class="main-info-card" onclick="window.location.href='digioffice.html'">
-                    <img src="img/index/digioffice.svg" alt="icon">
-                    <p><strong>digiOffice: </strong> New security and UI enhancements are now live!</p>
-                </div>
-
-                <div class="card-grid-container">
-
-                    <div class="main-info-card" onclick="window.location.href='digioffice.html'"> 
-                        <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users</p>
-                    </div>
-                    <div class="card-item" onclick="window.location.href='digioffice.html'">
-                        <p>In 2025, we see AI and Gen AI having a major impact on companies’ priorities and also on many adjacent technology domains, such as robotics, supply chains, or tomorrow’s energy mix.</p>
-                    </div>
 
 
-
-
-                    <div class="main-info-card" onclick="window.location.href='digicrm.html'">
-                        <img src="img/index/digicrm.svg" alt="icon">
-                        <p>
-                            CRM Trends to Watch in 2025…<br />Read full article on digicrmapp.com
-                        </p>
-                    </div>
-                    <div class="card-item highlight" onclick="window.location.href='digipm.html'">
-                        <p>
-                            Electronic Data Capture (EDC) is a digital technology that has changed data collection in clinical trials and medical research. <br />EDC replaces traditional paper-based methods, allowing researchers to gather, manage, and monitor patient data electronically.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="framebg row">
-            <div class="col-12">
-                <b class="frmagebg-txt">
-                    <label class="frame-label"> Fulfilling the next level of a sustainable future: AI-driven innovation.</label>
-
-                </b>
-            </div>
-        </div>
-        <div class="webview-container">
-            <div class="carousel-container" style=" margin-top: -10%;">
-                <img class="scroll-left" src="img/icons/prvtn.svg" style="width: 50px; z-index: 1;" onclick="moveCarousel(-1)">
-
-                <div class="carousel">
-                    <div class="carousel-track">
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiOffice.svg" class="crdimage" />
-                                <label class="cardlabel">digiOffice</label>
-
-                            </div>
-
-                            <div class="subdiv">
-
-                                <label>A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more. Empower your workforce with automation and efficiency, all in one platform.</label>
-                            </div>
-                            <div class="learn-div">
-
-                                <button class="digicardbutton" onclick="window.location.href='digioffice.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-
-                        </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiCRM.svg" class="crdimage" />
-                                <label class="cardlabel">digiCRM</label>
-
-                            </div>
-
-                            <div class="subdiv">
-                                <label>digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support. Boost sales and streamline interactions with a seamless CRM experience.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-
-                        </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiClinic.svg" class="crdimage" />
-                                <label class="cardlabel">digiClinic</label>
-
-                            </div>
-
-                            <div class="subdiv">
-                                <label>A smart healthcare platform that simplifies doctor appointment booking and homecare services. Connect with local clinics, nurses, physiotherapists, and midwives effortlessly.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digiclinic.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-
-                        </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiCMS.svg" class="crdimage" />
-                                <label class="cardlabel">digiCMS</label>
-
-                            </div>
-
-                            <div class="subdiv">
-                                <label> digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digicms.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-                        </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiFMS.svg" class="crdimage" />
-                                <label class="cardlabel">digiFMS</label>
-
-                            </div>
-
-                            <div class="subdiv">
-                                <label>Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory, assets and maintenance work orders.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digifms.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-                        </div>
-
-
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiHospital.svg" class="crdimage" />
-                                <label class="cardlabel">digiHospital</label>
-
-                            </div>
-
-                            <div class="subdiv">
-                                <label> digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics. digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digihospital.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-                        </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiLMP.svg" class="crdimage" />
-                                <label class="cardlabel">digiLMS</label>
-
-                            </div>
-                            <div class="subdiv">
-
-                                <label>The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process, from training management through online learning platforms.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digilms.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiPM.svg" class="crdimage" />
-                                <label class="cardlabel">digiPM</label>
-
-                            </div>
-
-                            <div class="subdiv">
-
-
-
-                                <label>Digital Property Management Software for Real Estate companies to digitally market their properties.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digipm.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-                        </div>
-                        <div class="webdigicard">
-                            <div class="image-div">
-                                <img src="img/products/ic-digiSchool.svg" class="crdimage" />
-                                <label class="cardlabel">digiSchool</label>
-
-                            </div>
-
-                            <div class="subdiv">
-                                <label>digiSchool is a school ERP platform that helps school management manage multiple branches of the school.</label>
-                            </div>
-                            <div class="learn-div">
-                                <button class="digicardbutton" onclick="window.location.href='digischool.html'">
-                                    Learn More
-                                    <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                                </button>
-                            </div>
-                        </div>
-
-
-
-                    </div>
-                </div>
-                <img class="scroll-right" src="img/icons/nextbtn.svg" style="width: 50px; z-index: 1;" onclick="moveCarousel(1)">
-
-            </div>
-        </div>
         <script>
             document.addEventListener("DOMContentLoaded", function () {
-                let index = 0;
-                const visibleCards = 2;
-                const cards = document.querySelectorAll(".webdigicard");
-                const totalCards = 4;
-                const track = document.querySelector(".carousel-track");
-                const nextBtn = document.querySelector(".scroll-right");
-                const prevBtn = document.querySelector(".scroll-left");
+                const marqueeContent = document.querySelector(".marquee-content");
+                const marqueeWrapper = document.createElement("div");
+                marqueeWrapper.classList.add("marquee-wrapper");
+                const clone = marqueeContent.cloneNode(true);
+                marqueeWrapper.appendChild(marqueeContent);
+                marqueeWrapper.appendChild(clone);
 
-                let autoSlide;
-
-                // Apply smooth transition
-                track.style.transition = "transform 0.8s ease-in-out";
-
-                function updateArrows() {
-                    prevBtn.style.opacity = index === 0 ? "0.5" : "1";
-                    prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
-                    let maxIndex = totalCards - visibleCards;
-                    nextBtn.style.opacity = index >= maxIndex ? "0.5" : "1";
-                    nextBtn.style.pointerEvents = index >= maxIndex ? "none" : "auto";
-                }
-
-                function moveCarousel(direction) {
-                    const maxIndex = totalCards - visibleCards;
-
-                    if (direction === 1 && index < maxIndex) {
-                        index++;
-                    } else if (direction === -1 && index > 0) {
-                        index--;
-                    }
-
-                    track.style.transform = `translateX(-${index * (100 / visibleCards)}%)`;
-                    updateArrows();
-                }
-
-                function startAutoSlide() {
-                    autoSlide = setInterval(() => {
-                        moveCarousel(1);
-                        if (index >= totalCards - visibleCards) {
-                            index = -1;
-                        }
-                    }, 15000); // Auto-slide every 15 seconds
-                }
-
-                function stopAutoSlide() {
-                    clearInterval(autoSlide);
-                }
-
-                function delayedAutoSlide() {
-                    stopAutoSlide();
-                    setTimeout(() => {
-                        startAutoSlide();
-                    }, 20000); // Pause for 20 seconds before restarting auto-slide
-                }
-
-                // Delay auto-sliding for 5 seconds initially
-                setTimeout(() => {
-                    startAutoSlide();
-                }, 15000);
-
-                nextBtn.addEventListener("click", () => {
-                    stopAutoSlide();
-                    moveCarousel(1);
-                    delayedAutoSlide();
-                });
-
-                prevBtn.addEventListener("click", () => {
-                    stopAutoSlide();
-                    moveCarousel(-1);
-                    delayedAutoSlide();
-                });
-
-                // Pause auto-slide on hover
-                track.addEventListener("mouseenter", stopAutoSlide);
-                track.addEventListener("mouseleave", delayedAutoSlide);
-
-                updateArrows();
+                // Append the wrapper inside the container
+                document.querySelector(".marquee-container").appendChild(marqueeWrapper);
             });
+
+
         </script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const cards = document.querySelectorAll(".card");
+
+                cards.forEach(card => {
+                    card.addEventListener("click", function () {
+                        const title = this.getAttribute("data-title");
+                        const imgSrc = this.getAttribute("data-img");
+                        const description = this.getAttribute("data-description");
+                        const link = this.getAttribute("data-link");
+
+                        document.getElementById("descTitle").innerText = title;
+                        document.getElementById("descImg").src = imgSrc;
+                        document.getElementById("descText").innerText = description;
+
+                        const linkElement = document.getElementById("link");
+                        linkElement.href = link;
+
+                        // Open only digiClinic and digiOffice links in a new tab
+                        if (link === "https://digiclinicapp.com/" || link === "https://digiofficeapp.com/") {
+                            linkElement.target = "_blank"; // Ensures it opens in a new tab
+                        } else {
+                            linkElement.removeAttribute("target"); // Opens in the same tab for other links
+                        }
+                    });
+                });
+            });
 
 
+        </script> 
 
-
-        <div class="mobile-view-container">
-            <div class="container cardsrow">
-                <div class="cards-wrapper">
-                    <div class="digicard">
-                        <img src="img/products/ic-digiOffice.svg" class="crdimage" />
-                        <label class="cardlabel">digiOffice</label>
-                        <label>
-                            A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more. Empower your workforce with automation and efficiency, all in one platform.
-                        </label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digioffice.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-                    <div class="digicard">
-                        <img src="img/products/ic-digiClinic.svg" class="crdimage" />
-                        <label class="cardlabel">digiClinic</label>
-                        <label>
-                            A smart healthcare platform that simplifies doctor appointment booking and homecare services. Connect with local clinics, nurses, physiotherapists, and midwives effortlessly.
-                        </label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digiclinic.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-                    <div class="digicard">
-                        <img src="img/products/ic-digiCRM.svg" class="crdimage" />
-                        <label class="cardlabel">digiCRM</label>
-                        <label>digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support. Boost sales and streamline interactions with a seamless CRM experience.</label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digicrm.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-                    <div class="digicard">
-                        <img src="img/products/ic-digiFMS.svg" class="crdimage" />
-                        <label class="cardlabel">digiFMS</label>
-                        <label>
-                            Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory, assets and maintenance work orders.
-                        </label>
-                        <button class="digicardbutton" onclick="window.location.href='digifms.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-
-                    <div class="digicard">
-                        <img src="img/products/ic-digiSchool.svg" class="crdimage" />
-                        <label class="cardlabel">digiSchool</label>
-                        <label>
-                            digiSchool is a school ERP platform that helps school management manage multiple branches of the school.
-                        </label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digischool.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-
-                    <div class="digicard">
-                        <img src="img/products/ic-digiHospital.svg" class="crdimage" />
-                        <label class="cardlabel">digiHospital</label>
-                        <label>
-                            digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics. digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre.
-                        </label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digihospital.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-                    <div class="digicard">
-                        <img src="img/products/ic-digiLMP.svg" class="crdimage" />
-                        <label class="cardlabel">digiLMS</label>
-                        <label>
-                            The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process, from training management through online learning platforms.
-                        </label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digilms.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-
-                    <div class="digicard">
-                        <img src="img/products/ic-digiCMS.svg" class="crdimage" />
-                        <label class="cardlabel">digiCMS</label>
-                        <label>digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management.</label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digicms.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
-                    </div>
-                    <div class="digicard">
-                        <img src="img/products/ic-digiPM.svg" class="crdimage" />
-                        <label class="cardlabel">digiPM</label>
-                        <label>
-                            Digital Property Management Software for Real Estate companies to digitally market their properties.
-                        </label>
-
-                        <button class="digicardbutton" onclick="window.location.href='digipm.html'">
-                            Learn More
-                            <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                        </button>
+        <div class="mobile-webcontainer">
+            <div class="mobile-content-container">
+                <h2 style="font-weight: 700;">Latest <span style="color:green">Stories</span></h2>
+                
+            </div> 
+            <div class="mobile-carousel-track">
+                <div class="mobile-webdigicard">
+                    <div class="mobile-webdigicard-content" onclick="window.open('https://digiofficeapp.com/', '_blank')"> 
+                        <img src="img/index/digioffice_story.png" alt="DigiOffice">
+                        <p><strong>digiOffice:</strong><br> New security and UI enhancements are now live!</p>
                     </div>
                 </div>
-                <div class="nav-buttons">
-                    <img class="prev-btn" src="img/icons/prvtn.svg" style="width: 35px;">
-                    <img class="next-btn" src="img/icons/nextbtn.svg" style="width: 35px;">
+
+                <div class="mobile-webdigicard">
+                    <div class="mobile-webdigicard-content">
+                        <img src="img/index/office_story.jpg" alt="DigiOffice">
+                        <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users.</p>
+                    </div>
+                </div>
+
+                <div class="mobile-webdigicard">
+                    <div class="mobile-webdigicard-content">
+                        <img src="img/index/story_1.jpg" alt="DigiOffice">
+                        <p>In 2025, AI and Gen AI will significantly impact companies’ priorities.</p>
+                    </div>
+                </div>
+
+                <div class="mobile-webdigicard">
+                    <div class="mobile-webdigicard-content">
+                        <img src="img/index/digicrm_story.png" alt="DigiOffice">
+                        <p><strong>CRM Trends to Watch in 2025</strong><br> Read the full article on digicrmapp.com.</p>
+                    </div>
+                </div>
+
+                <div class="mobile-webdigicard">
+                    <div class="mobile-webdigicard-content">
+                        <img src="img/index/businessman_story.png" alt="DigiOffice">
+                        <p><strong>Electronic Data Capture (EDC):</strong><br> A digital technology revolutionizing data collection.</p>
+                    </div>
                 </div>
             </div>
+                
+          
         </div>
+
+
+
+
         <div class="main-wrapper">
             <div class="text-section">
                 <label style="color: #000; font-size: 30px; "><b>Service Catalog</b></label>
@@ -2132,14 +2111,12 @@
                 <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
 
                 <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
-                <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
-            </div>-->
-                <div class="link-container" onclick="window.location.href='digital-marketing.html'">
-                    <button class="digicardbutton">
-                        Learn More
-                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                    </button>
-                </div>
+        <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+    </div>-->
+                <button class="digicardbutton">
+                    <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
+                </button>
+
             </div>
 
             <div class="col-3 frame-card">
@@ -2149,12 +2126,10 @@
                 <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
 
 
-                <div class="link-container" onclick="window.location.href='seo-services.html'">
-                    <button class="digicardbutton">
-                        Learn More
-                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                    </button>
-                </div>
+                <button class="digicardbutton">
+                    <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
+                </button>
+
             </div>
 
             <div class="col-3 frame-card">
@@ -2162,12 +2137,10 @@
 
                 <h6 class="frame-section">Amaze Starter Kit</h6>
                 <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
-                <div class="link-container" onclick="window.location.href='amaze-starter-kit.html'">
-                    <button class="digicardbutton">
-                        Learn More
-                        <img class="cardbtmimg" src="img/icons/Icon Right.svg">
-                    </button>
-                </div>
+                <button class="digicardbutton">
+                    <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
+                </button>
+
             </div>
         </div>
 
@@ -2312,51 +2285,7 @@
         }
 
     </script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            let index = 0;
-            const visibleCards = 2;  // Adjust this according to your needs
-            const wrapper = document.querySelector(".mobile-view-container .cards-wrapper");
-            const nextBtn = document.querySelector(".mobile-view-container .next-btn");
-            const prevBtn = document.querySelector(".mobile-view-container .prev-btn");
-            const cards = document.querySelectorAll(".mobile-view-container .digicard");
-            const totalCards = cards.length;
-
-            function updateArrows() {
-                prevBtn.style.opacity = index === 0 ? "0.5" : "1";
-                prevBtn.style.pointerEvents = index === 0 ? "none" : "auto";
-                let maxIndex = totalCards - visibleCards;
-                nextBtn.style.opacity = index >= maxIndex ? "0.5" : "1";
-                nextBtn.style.pointerEvents = index >= maxIndex ? "none" : "auto";
-            }
-
-            function moveCarousel(direction) {
-                const maxIndex = totalCards - visibleCards;
-
-                if (direction === 1 && index < maxIndex) {
-                    index++;
-                } else if (direction === -1 && index > 0) {
-                    index--;
-                }
-
-                const offset = -index * wrapper.clientWidth;
-                wrapper.style.transform = `translateX(${offset}px)`;
-                updateArrows();
-            }
-
-            if (wrapper && nextBtn && prevBtn) {
-                nextBtn.addEventListener("click", () => moveCarousel(1));
-                prevBtn.addEventListener("click", () => moveCarousel(-1));
-                updateArrows();  // Initial update for the arrows
-
-                // Auto-slide functionality
-                setInterval(() => {
-                    moveCarousel(1);
-                }, 10000); // Slide every 10 seconds
-            }
-        });
-    </script>
-
+   
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const productDropdown = document.getElementById("dropdowntoggle");
