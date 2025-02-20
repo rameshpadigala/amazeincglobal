@@ -747,7 +747,7 @@
             text-align: center;
             font-size: 28px;
             padding: 10px;
-            width: 200px;
+            width: 150px;
             transition: all 0.5s;
             cursor: pointer;
             /*margin: 5px;*/
@@ -803,20 +803,30 @@
                 opacity: 0;
                 top: -10px;
                 right: -20px;
-                left: 90px;
+                left: 80px;
                 transition: 0.5s;
                 width: 40px;
                 height: 40px;
                 background-size: contain;
                 background-repeat: no-repeat;
             }
+        content: "";
+        position: absolute;
+        opacity: 0;
+        top: -3px;
+        right: -20px;
+        left: 80px;
+        transition: 0.5s;
+        width: 30px;
+        height: 40px;
+        background-size: contain;
+        background-repeat: no-repeat;
 
-
-            .button:hover span {
-                padding-right: 25px;
-                color: #0056b3;
-                font-weight: 700;
-            }
+        .button:hover span {
+            padding-right: 25px;
+            color: #0056b3;
+            font-weight: 700;
+        }
 
         .static:hover span {
             padding-right: 2px;
@@ -886,7 +896,7 @@
                                             <button class="view-more-btn">View More</button>
                                         </div>
 
-                                        <div class="col-lg-12 hidden-buttons mt-3" style=" padding-left: 145px;">
+                                        <div class="col-lg-12 hidden-buttons mt-3" style=" padding-left: 100px;">
                                             <button class="button" style="vertical-align:middle" onclick="window.location.href='digilms.html'"><span class="six">digiLMS</span></button>
                                             <button class="button" style="vertical-align:middle" onclick="window.location.href='digicrm.html'"><span class="seven">digiCRM</span></button>
                                             <button class="button" style="vertical-align:middle" onclick="window.location.href='digischool.html'"><span class="eight">digiSchool</span></button>
