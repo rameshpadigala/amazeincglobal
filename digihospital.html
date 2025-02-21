@@ -357,6 +357,134 @@
                 #Products-menu a:hover, #Services-menu a:hover {
                     background-color: #e0e0e0;
                 }
+                 
+            #Products-menu li {
+                position: relative;
+                padding-left: 30px;
+                list-style: none;
+            }
+
+                #Products-menu li:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%) translateX(-10px);
+                    width: 20px;
+                    height: 20px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    opacity: 0;
+                    transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+                }
+
+                #Products-menu li:hover:after {
+                    opacity: 1;
+                    transform: translateY(-50%) translateX(0);
+                }
+
+            #Products-menu .one:after {
+                background-image: url("img/products/ic-digiOffice.svg");
+            }
+
+            #Products-menu .two:after {
+                background-image: url("img/products/ic-digiClinic.svg");
+            }
+
+            #Products-menu .three:after {
+                background-image: url("img/products/ic-digiCMS.svg");
+            }
+
+            #Products-menu .four:after {
+                background-image: url("img/products/ic-digiHospital.svg");
+            }
+
+            #Products-menu .five:after {
+                background-image: url("img/products/ic-digiPM.svg");
+            }
+
+            #Products-menu .six:after {
+                background-image: url("img/products/ic-digiLMP.svg");
+            }
+
+            #Products-menu .seven:after {
+                background-image: url("img/products/ic-digiCRM.svg");
+            }
+
+            #Products-menu .eight:after {
+                background-image: url("img/products/ic-digiSchool.svg");
+            }
+
+            #Products-menu .nine:after {
+                background-image: url("img/products/ic-digiFMS.svg");
+            }
+
+            #Services-menu li {
+                position: relative;
+                padding-left: 30px;
+                list-style: none;
+            }
+
+                #Services-menu li:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%) translateX(-10px);
+                    width: 20px;
+                    height: 20px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    opacity: 0;
+                    transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+                }
+
+                #Services-menu li:hover:after {
+                    opacity: 1;
+                    transform: translateY(-50%) translateX(0);
+                }
+
+                #Services-menu li:nth-child(1):after {
+                    background-image: url("img/services/mobApp.svg");
+                }
+
+                #Services-menu li:nth-child(2):after {
+                    background-image: url("img/services/amazeKit.svg");
+                }
+
+                #Services-menu li:nth-child(3):after {
+                    background-image: url("img/services/webApp.svg");
+                }
+
+                #Services-menu li:nth-child(4):after {
+                    background-image: url("img/services/apptesting.svg");
+                }
+
+                #Services-menu li:nth-child(5):after {
+                    background-image: url("img/services/digitalMarket.svg");
+                }
+
+                #Services-menu li:nth-child(6):after {
+                    background-image: url("img/services/seo.svg");
+                }
+
+                #Services-menu li:nth-child(7):after {
+                    background-image: url("img/services/smo.svg");
+                }
+
+                #Services-menu li:nth-child(8):after {
+                    background-image: url("img/services/smm.svg");
+                }
+
+                #Services-menu li:nth-child(9):after {
+                    background-image: url("img/services/aso.svg");
+                }
+
+                #Services-menu li:nth-child(10):after {
+                    background-image: url("img/services/ecommerce.svg");
+                }
+
+
 
         .dropdown-item:active,
         .dropdown-item:focus {
@@ -997,12 +1125,12 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about-us.html">About Us</a></li>
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between">
-                            <div class="col-5" onclick="window.location.href='saas-products.html'" style="margin: 3%;">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Products-menu')">
+                            <div class="col-5"  style="margin: 3%;">
                                 Products
                             </div>
                             <div class="col-5" style="margin-top: 3%;">
-                                <label class="arrow" onclick="toggleDropdown('Products-menu')">▼</label>
+                                                                <label class="arrow">▼</label>
                             </div>
 
                         </div>
@@ -1021,12 +1149,12 @@
                     </li>
 
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between">
-                            <div class="col-5" onclick="window.location.href='services.html'" style="margin: 3%;">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Services-menu')">
+                            <div class="col-5"  style="margin: 3%;">
                                 Services
                             </div>
                             <div class="col-5" style="margin-top: 3%;">
-                                <label class="arrow" onclick="toggleDropdown('Services-menu')">▼</label>
+                                                                <label class="arrow">▼</label>
                             </div>
 
                         </div>
