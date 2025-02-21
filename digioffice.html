@@ -358,7 +358,138 @@
                 #Products-menu a:hover, #Services-menu a:hover {
                     background-color: #e0e0e0;
                 }
+        #Products-menu, #Services-menu {
+            width: 100%;
+            padding: 0;
+            list-style: none;
+            background-color: #f8f8f8;
+        }
 
+            #Products-menu li, #Services-menu li {
+                padding: 10px;
+                text-align: left;
+            }
+
+            #Products-menu a, #Services-menu a {
+                display: block;
+                padding: 10px;
+                color: #333;
+                text-decoration: none;
+            }
+
+
+
+            #Products-menu li {
+                position: relative;
+                padding-left: 30px; /* Space for the icon */
+                list-style: none;
+            }
+
+                #Products-menu li:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 20px; /* Adjust size as needed */
+                    height: 20px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                }
+
+            #Products-menu .one:after {
+                background-image: url("img/products/ic-digiOffice.svg");
+            }
+
+            #Products-menu .two:after {
+                background-image: url("img/products/ic-digiClinic.svg");
+            }
+
+            #Products-menu .three:after {
+                background-image: url("img/products/ic-digiCMS.svg");
+            }
+
+            #Products-menu .four:after {
+                background-image: url("img/products/ic-digiHospital.svg");
+            }
+
+            #Products-menu .five:after {
+                background-image: url("img/products/ic-digiPM.svg");
+            }
+
+            #Products-menu .six:after {
+                background-image: url("img/products/ic-digiLMP.svg");
+            }
+
+            #Products-menu .seven:after {
+                background-image: url("img/products/ic-digiCRM.svg");
+            }
+
+            #Products-menu .eight:after {
+                background-image: url("img/products/ic-digiSchool.svg");
+            }
+
+            #Products-menu .nine:after {
+                background-image: url("img/products/ic-digiFMS.svg");
+            }
+
+            #Services-menu li {
+                position: relative;
+                padding-left: 30px;
+                list-style: none;
+            }
+
+                #Services-menu li:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 20px;
+                    height: 20px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                }
+
+            #Services-menu .one:after {
+                background-image: url("img/services/mobApp.svg");
+            }
+
+            #Services-menu .two:after {
+                background-image: url("img/services/amazeKit.svg");
+            }
+
+            #Services-menu .three:after {
+                background-image: url("img/services/webApp.svg");
+            }
+
+            #Services-menu .four:after {
+                background-image: url("img/services/apptesting.svg");
+            }
+
+            #Services-menu .five:after {
+                background-image: url("img/services/digitalMarket.svg");
+            }
+
+            #Services-menu .six:after {
+                background-image: url("img/services/seo.svg");
+            }
+
+            #Services-menu .seven:after {
+                background-image: url("img/services/smo.svg");
+            }
+
+            #Services-menu .eight:after {
+                background-image: url("img/services/smm.svg");
+            }
+
+            #Services-menu .nine:after {
+                background-image: url("img/services/aso.svg");
+            }
+
+            #Services-menu .ten:after {
+                background-image: url("img/services/ecommerce.svg");
+            }
         .dropdown-item:active,
         .dropdown-item:focus {
             background-color: #d3d3d3;
@@ -1004,49 +1135,49 @@
                     <li><a href="about-us.html">About Us</a></li>
                     <li class="dropdown-item">
                         <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Products-menu')">
-                            <div class="col-5"  style="margin: 3%;">
+                            <div class="col-5" style="margin: 3%;">
                                 Products
                             </div>
                             <div class="col-5" style="margin-top: 3%;">
-                                                                <label class="arrow">▼</label>
+                                <label class="arrow">▼</label>
                             </div>
 
                         </div>
 
                         <ul id="Products-menu" class="dropdown-submenu" style="display:none;">
-                            <li><a href="digioffice.html">digiOffice</a></li>
-                            <li><a href="digifms.html">digiFMS</a></li>
-                            <li><a href="digicms.html">digiCMS</a></li>
-                            <li><a href="digipm.html">digiPM</a></li>
-                            <li><a href="digischool.html">digiSchool</a></li>
-                            <li><a href="digihospital.html">digiHospital</a></li>
-                            <li><a href="digiclinic.html">digiClinic</a></li>
-                            <li><a href="digilms.html">digiLMS</a></li>
-                            <li><a href="digicrm.html">digiCRM</a></li>
+                            <li class="one"><a href="digioffice.html">digiOffice</a></li>
+                            <li class="nine"><a href="digifms.html">digiFMS</a></li>
+                            <li class="three"><a href="digicms.html">digiCMS</a></li>
+                            <li class="five"><a href="digipm.html">digiPM</a></li>
+                            <li class="eight"><a href="digischool.html">digiSchool</a></li>
+                            <li class="four"><a href="digihospital.html">digiHospital</a></li>
+                            <li class="two"><a href="digiclinic.html">digiClinic</a></li>
+                            <li class="six"><a href="digilms.html">digiLMS</a></li>
+                            <li class="seven"><a href="digicrm.html">digiCRM</a></li>
                         </ul>
                     </li>
 
                     <li class="dropdown-item">
                         <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Services-menu')">
-                            <div class="col-5"  style="margin: 3%;">
+                            <div class="col-5" style="margin: 3%;">
                                 Services
                             </div>
                             <div class="col-5" style="margin-top: 3%;">
-                                                                <label class="arrow">▼</label>
+                                <label class="arrow">▼</label>
                             </div>
 
                         </div>
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
-                            <li><a href="mobile-app-development.html">Mobile App Development</a></li>
-                            <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
-                            <li><a href="web-app-development.html">Web App Development</a></li>
-                            <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing.html">digital Marketing</a></li>
-                            <li><a href="seo-services.html">SEO</a></li>
-                            <li><a href="social-media-optimization.html">SMO</a></li>
-                            <li><a href="social-media-marketing.html">SMM</a></li>
-                            <li><a href="app-store-optimization.html">ASO</a></li>
-                            <li><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
+                            <li class="one"><a href="mobile-app-development.html">Mobile App Development</a></li>
+                            <li class="two"><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
+                            <li class="three"><a href="web-app-development.html">Web App Development</a></li>
+                            <li class="four"><a href="application-testing.html">Application Testing</a></li>
+                            <li class="five"><a href="digital-marketing.html">Digital Marketing</a></li>
+                            <li class="six"><a href="seo-services.html">SEO</a></li>
+                            <li class="seven"><a href="social-media-optimization.html">SMO</a></li>
+                            <li class="eight"><a href="social-media-marketing.html">SMM</a></li>
+                            <li class="nine"><a href="app-store-optimization.html">ASO</a></li>
+                            <li class="ten"><a href="ecommerce-seo-services.html">E-Commerce SEO</a></li>
                         </ul>
                     </li>
 
