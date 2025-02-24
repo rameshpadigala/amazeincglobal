@@ -108,21 +108,25 @@
             top: -10px;
             font-size: 14px;
         }
+
         .nav-link {
             color: black;
             text-decoration: none;
             padding: 1px 15px;
             transition: 0.3s;
         }
+
             .nav-link:hover {
                 color: #ff6600;
                 font-weight: bold;
             }
+
             .nav-link.active {
                 color: #ff6600;
                 font-weight: bold;
                 border-bottom: 3px solid #ff6600;
             }
+
         .indiv a {
             font-size: 16px;
         }
@@ -458,6 +462,7 @@
             #Services-menu .ten:after {
                 background-image: url("img/services/ecommerce.svg");
             }
+
         .dropdown-item:active,
         .dropdown-item:focus {
             background-color: #d3d3d3;
@@ -528,14 +533,6 @@
             color: white;
         }
 
-        .marquee {
-            width: 100%;
-            overflow: hidden;
-            white-space: nowrap;
-            box-sizing: border-box;
-            animation: marquee 10s linear infinite;
-        }
-
         .boxdiv h3 {
             font-size: 18px;
             font-weight: 800;
@@ -556,11 +553,13 @@
 
         .secondmiddiv label {
             font-size: 18px;
-            color: grey
+            color: #000;
         }
+
         .secondmiddiv {
-            background-color: #f6f3e8;
+            background-color: skyblue;
         }
+
         .form-container {
             padding: 20px;
             border-radius: 10px;
@@ -790,6 +789,7 @@
                 display: none !important;
             }
         }
+
         .tabcontainer {
             display: flex;
             justify-content: space-evenly;
@@ -804,14 +804,13 @@
         }
 
             .tab:hover {
-                background-color: #bbb;
-                color: #ce3857;
+                background-color: beige;
+                color: darkblue;
             }
 
         .content {
             display: none;
             padding: 20px;
-            border: 1px solid #ccc;
             margin-top: -7px;
         }
 
@@ -822,7 +821,8 @@
         .active-tab {
             text-decoration: underline;
             font-weight: bold;
-            color: #ce3857;
+            color: darkblue;
+            background: beige;
         }
 
         @media (max-width: 768px) {
@@ -853,6 +853,7 @@
                 font-size: 20px;
             }
         }
+
         .btn-group .button {
             background-color: #fff;
             border: 1px solid green;
@@ -917,7 +918,8 @@
             }
 
             .button .four:after {
-                background-image: url("img/products/ic-digiHospital.svg"); margin-left: 20px;
+                background-image: url("img/products/ic-digiHospital.svg");
+                margin-left: 20px;
             }
 
             .button .five:after {
@@ -989,6 +991,39 @@
             .view-more-btn:hover {
                 background-color: #0056b3;
             }
+
+        .marquee-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: #fff;
+            white-space: nowrap;
+            position: relative;
+        }
+        .marquee-content {
+            display: flex;
+            animation: scroll-left 20s linear infinite;
+            width: max-content; 
+        }
+           .marquee-content::after {
+                content: "";
+                display: flex;
+            }
+        .marqueimg {
+            width: 160px;
+            height: 80px;
+            margin-left: 50px;
+        }
+        @keyframes scroll-left {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSEZWV53Q3"></script>
@@ -1286,217 +1321,248 @@
 
         <div style="text-align:center">
             <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ MNCs and businesses</b></h2>
-            <marquee behavior="scroll" direction="left" style="background-color:#fff">
-                <img src="img/about-us/aboutus-logo 1.png" />
-            </marquee>
-            <label style="font-size:18px;letter-spacing:1px">
-                Manage staff of your company, track productivity, manage sales team, check sales team efficiency, track payments and much more.
-            </label>
-        </div>
-        <div class="container boxdiv mt-4 me-5">
-            <div class="row">
-                <div class="col-lg-6 subbox">
-                    <img src="img/digiproducts_services/digiCRM icon1.svg" />
-                    <h3>digiCRM Mobile App</h3>
-                    <label>
-                        Using the mobile app you can manage contacts, leads, deals, accounts, appointments and tasks.
-                        You can write quick reference sticky notes, call your contacts, view your work schedule and generate reports.
+            <div class="marquee-container my-5">
+                <div class="marquee-content">
+                    <img class="marqueimg" src="img/about-us/all logos-09.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-10.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-11.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-12.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-13.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-14.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-15.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-16.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-17.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-18.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-19.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-20.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-21.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-22.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-23.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-24.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-25.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-26.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-27.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-28.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-29.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-30.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-31.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-32.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-33.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-34.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-35.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-36.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-37.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-38.png" />
+                    </div>
+                </div>
+                    <label style="font-size:18px;letter-spacing:1px">
+                        Manage staff of your company, track productivity, manage sales team, check sales team efficiency, track payments and much more.
                     </label>
                 </div>
-                <div class="col-lg-6 subbox">
-                    <img src="img/digiproducts_services/digiCRM icon 2.svg" />
-                    <h3>digiCRM Web App for Companies</h3>
-                    <label>
-                        Use the web application to create contacts, convert them to leads, move leads to deals, convert deals to accounts,
-                        manage all communications with clients and generate reports.
-                    </label>
-                </div>
-            </div>
-        </div>
-        <div style="background-color: #F4F7FA">
-            <div class="container">
-                <div class="row  mt-3">
-                    <div class="col-lg-5  order-1 order-lg-2">
-                        <img src="img/digiproducts_services/digiCRM 1.png" style="width:100%" />
-                    </div>
-                    <div class="col-lg-7 mt-3  order-2 order-lg-1">
-                        <label style="color:grey;letter-spacing:2px">How is digiCRM is different from any other system?</label>
-                        <h1 style="font-weight:700">digiCRM:Cloud-Based CRM Solution</h1>
-                        <label class="mt-3" style="font-size:20px">
-                            Software solution that helps businesses manage and analyze customer interactions, sales activities, and customer data.
-                        </label>
-                        <ul class="mt-3 ms-4 mb-3" style="color:grey;letter-spacing:1px;font-size:18px">
-                            <li style="margin-bottom:10px">We are a cloud-based platform. You don’t need to invest in any hardware or software to use digiCRM</li>
-                            <li style="margin-bottom:10px">We will provide an app for both Android and iOS</li>
-                            <li style="margin-bottom:10px">digiCRM is a full-fledged CRM where you can track from lead to conversion including tracking field sales,productivity and conversions</li>
-                            <li style="margin-bottom:10px">digiCRM is modular. Choose which ever modules that you need to go live</li>
-                            <li style="margin-bottom:10px">Manage multiple company branches and their staff plus the leads using one software</li>
-                            <li style="margin-bottom:10px">digiCRM data is stored securely on Microsoft Azure cloud platform</li>
-                            <li style="margin-bottom:10px">Integrations and customizations with existing system is done need basis</li>
-                            <li style="margin-bottom:10px">First time data load of the company is included</li>
-                            <li style="margin-bottom:10px">Yearly maintenance is included</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="row" style=" background-color: #f6f3e8;">
-            <div class="col-lg-1"></div>
-            <div class="col-lg-3" style="text-align:center">
-                <label class="seconddivlabel" style="color:grey; letter-spacing:2px; font-size:10px;"><b>CLOUD-BASED CRM SOLUTION</b></label>
-                <h1><b>digiCRM Modules</b></h1>
-            </div>
-            <div class="col-lg-8">
-                <div class="tabcontainer">
-                    <div class="tab active-tab" id="tab-Sales" onclick="showContent('Sales', this)">Sales Executive App</div>
-                    <div class="tab" id="tab-digiCRM" onclick="showContent('digiCRM', this)">digiCRM Web Application</div>
-                </div>
-            </div>
-        </div>
-        <div id="Sales" class="secondmiddiv content active">
-            <div class="row d-flex align-items-center text-center text-md-start ">
-                <div class="col-lg-4 col-md-6 text-center">
-                    <img src="img/digiproducts_services/digiCRM 2.png" class="img-fluid" style="width:75%;" />
-                </div>
-                <div class="col-lg-1 d-none d-lg-block"></div>
-                <div class="col-lg-7 col-md-6">
-                    <h4 class="mt-2"><b>Sales Executive App</b></h4>
-                    <div class="row mt-3">
-                        <div class="col-lg-6 col-md-6 col-12">
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Login    Module</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Profile Management​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Contacts​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Lead Management</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Deals​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Account Management​</label>
-                            </div>
+                <div class="container boxdiv mt-4 me-5">
+                    <div class="row">
+                        <div class="col-lg-6 subbox">
+                            <img src="img/digiproducts_services/digiCRM icon1.svg" />
+                            <h3>digiCRM Mobile App</h3>
+                            <label>
+                                Using the mobile app you can manage contacts, leads, deals, accounts, appointments and tasks.
+                                You can write quick reference sticky notes, call your contacts, view your work schedule and generate reports.
+                            </label>
                         </div>
-                        <div class="col-lg-6 col-md-6 col-12">
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Appointments​</label>
+                        <div class="col-lg-6 subbox">
+                            <img src="img/digiproducts_services/digiCRM icon 2.svg" />
+                            <h3>digiCRM Web App for Companies</h3>
+                            <label>
+                                Use the web application to create contacts, convert them to leads, move leads to deals, convert deals to accounts,
+                                manage all communications with clients and generate reports.
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div style="background-image: url(img/digiproducts_services/divbackground.svg); background-repeat: no-repeat; background-size: cover;">
+                    <div class="container">
+                        <img src="img/digiproducts_services/digicrm logo-03-02 2.png" style=" width: 300px; " />
+                        <div class="row">
+                            <div class="col-lg-5  order-1 order-lg-2">
+                                <img src="img/digiproducts_services/digiCRM 1.png" style="width:100%" />
                             </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Task Management​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Sticky Notes</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Work Schedule</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Notifications</label>
+                            <div class="col-lg-7 mt-3  order-2 order-lg-1">
+                                <label style="color:grey;letter-spacing:2px">How is digiCRM is different from any other system?</label>
+                                <h1 style="font-weight:700">digiCRM:Cloud-Based CRM Solution</h1>
+                                <label class="mt-3" style="font-size:20px">
+                                    Build and maintain connections with your customers and potential customers using a powerful and easy-to-use platform that enhances customer experiences and helps drive business growth.
+                                </label>
+                                <ul class="mt-3 ms-4 mb-3" style="color:grey;letter-spacing:1px;font-size:18px">
+                                    <li style="margin-bottom:10px">Gain access to a robust CRM solution designed to meet the needs of startups, small businesses, medium enterprises, and large corporations.</li>
+                                    <li style="margin-bottom:10px">Effortlessly track all your leads and pipeline at every stage of the sales cycle.</li>
+                                    <li style="margin-bottom:10px">Monitor your sales team's performance and the status of their assigned leads in real time.</li>
+                                    <li style="margin-bottom:10px">Automate workflows and maintain comprehensive logs for improved efficiency.</li>
+                                    <li style="margin-bottom:10px">Ensure your business data is kept safe and secure at all times.</li>
+                                    <li style="margin-bottom:10px">Customize and scale the solution to fit any company size seamlessly.</li>
+                                    <li style="margin-bottom:10px">Provide exceptional after-sales support to strengthen client retention and build lasting relationships.</li>
+                                    <li style="margin-bottom:10px">Securely store the data of your customers and potential customers.</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
+                <div class="row" style="background-color: skyblue ; ">
+                    <div class="col-lg-1"></div>
+                    <div class="col-lg-3" style="text-align:center">
+                        <label class="seconddivlabel" style="color:grey; letter-spacing:2px; font-size:10px;"><b>CLOUD-BASED CRM SOLUTION</b></label>
+                        <h1><b>digiCRM Modules</b></h1>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="tabcontainer">
+                            <div class="tab active-tab" id="tab-Sales" onclick="showContent('Sales', this)">Sales Executive App</div>
+                            <div class="tab" id="tab-digiCRM" onclick="showContent('digiCRM', this)">digiCRM Web Application</div>
+                        </div>
+                    </div>
+                </div>
+                <div id="Sales" class="secondmiddiv content active">
+                    <div class="row d-flex align-items-center text-center text-md-start ">
+                        <div class="col-lg-4 col-md-6 text-center">
+                            <img src="img/digiproducts_services/digiCRM 2.png" class="img-fluid" style="width:75%;" />
+                        </div>
+                        <div class="col-lg-1 d-none d-lg-block"></div>
+                        <div class="col-lg-7 col-md-6">
+                            <h4 class="mt-2"><b>Sales Executive App</b></h4>
+                            <div class="row mt-3">
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Login    Module</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Profile Management​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Contacts​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Lead Management</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Deals​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Account Management​</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Appointments​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Task Management​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Sticky Notes</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Work Schedule</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Notifications</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-        <div id="digiCRM" class="secondmiddiv content">
-            <div class="row d-flex align-items-center text-center text-md-start">
-                <div class="col-lg-5 col-md-6 text-center">
-                    <img src="img/digiproducts_services/digiCRM 3.png" class="img-fluid" />
-                </div>
-                <div class="col-lg-7 col-md-6 ">
-                    <h3 class="mt-3"><b>digiCRM Web Application</b></h3>
-                    <div class="row mt-3">
-                        <div class="col-lg-6 col-md-6 col-12">
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Login</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Profile Management​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Contacts​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Deals​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Account Management​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Appointments​</label>
-                            </div>
+                <div id="digiCRM" class="secondmiddiv content">
+                    <div class="row d-flex align-items-center text-center text-md-start">
+                        <div class="col-lg-5 col-md-6 text-center">
+                            <img src="img/digiproducts_services/digiCRM 3.png" class="img-fluid" />
                         </div>
-                        <div class="col-lg-6 col-md-6 col-12">
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Task Management​</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Sticky Notes</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Work Schedule</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Payment</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Notification</label>
-                            </div>
-                            <div class="d-flex align-items-center mb-2">
-                                <img src="img/digiproducts_services/correct.svg" class="me-2" />
-                                <label>Report Dashboard & Analytics</label>
+                        <div class="col-lg-7 col-md-6 ">
+                            <h3 class="mt-3"><b>digiCRM Web Application</b></h3>
+                            <div class="row mt-3">
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Login</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Profile Management​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Contacts​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Deals​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Account Management​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Appointments​</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Task Management​</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Sticky Notes</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Work Schedule</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Payment</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Notification</label>
+                                    </div>
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="img/digiproducts_services/correct.svg" class="me-2" />
+                                        <label>Report Dashboard & Analytics</label>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
 
-        <div class="row align-items-center" style="background-color: #2c3e50; display: flex; align-items: center;">
-            <div class="col-12 col-lg-5 mt-0">
-                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" margin-top: -15%;">
-            </div>
-            <div class="col-12 col-lg-7 text-center text-lg-left">
-                <p style="color:#fff">CONNECT WITH US</p>
-                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
-                <label class="mt-2" style="color:#fff">
-                    Book a personalized demo to see how Amaze One provides the visibility <br>
-                    you need to set the right goals - and the tools you need.
-                </label><br>
-                <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
-                    <img src="img/about-us/Send.png" alt="Send Enquiry">Send Enquiry
-                </button>
-            </div>
-        </div>
-    </main>
+                <div class="row align-items-center" style="background-color: #2c3e50; display: flex; align-items: center;">
+                    <div class="col-12 col-lg-5 mt-0">
+                        <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" margin-top: -15%;">
+                    </div>
+                    <div class="col-12 col-lg-7 text-center text-lg-left">
+                        <p style="color:#fff">CONNECT WITH US</p>
+                        <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                        <label class="mt-2" style="color:#fff">
+                            Book a personalized demo to see how Amaze One provides the visibility <br>
+                            you need to set the right goals - and the tools you need.
+                        </label><br>
+                        <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
+                            <img src="img/about-us/Send.png" alt="Send Enquiry">Send Enquiry
+                        </button>
+                    </div>
+                </div>
+</main>
     <footer>
         <div class="footer-container">
             <div class="footer-logo">

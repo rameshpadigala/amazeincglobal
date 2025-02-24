@@ -477,21 +477,38 @@
             margin-bottom: 25px;
         }
 
-        .marquee {
+        .marquee-container {
             width: 100%;
             overflow: hidden;
+            background-color: #fff;
             white-space: nowrap;
-            box-sizing: border-box;
-            animation: marquee 10s linear infinite;
+            position: relative;
         }
 
-        @keyframes marquee {
+        .marquee-content {
+            display: flex;
+            animation: scroll-left 20s linear infinite;
+            width: max-content;
+        }
+
+            .marquee-content::after {
+                content: "";
+                display: flex;
+            }
+
+        .marqueimg {
+            width: 160px;
+            height: 80px;
+            margin-left: 50px;
+        }
+
+        @keyframes scroll-left {
             from {
-                transform: translateX(100%);
+                transform: translateX(0);
             }
 
             to {
-                transform: translateX(-100%);
+                transform: translateX(-50%);
             }
         }
 
@@ -1334,9 +1351,41 @@
         <div class="row mt-5 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
                 <h2 class="trusted">Trusted by over 100+ MNCs and businesses</h2>
-                <marquee behavior="scroll" direction="left" style="background-color:#fff">
-                    <img src="img/about-us/aboutus-logo 1.png" />
-                </marquee>
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <img class="marqueimg" src="img/about-us/all logos-09.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-10.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-11.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-12.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-13.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-14.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-15.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-16.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-17.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-18.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-19.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-20.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-21.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-22.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-23.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-24.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-25.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-26.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-27.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-28.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-29.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-30.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-31.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-32.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-33.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-34.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-35.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-36.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-37.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-38.png" />
+                    </div>
+                </div>
+
             </div>
 
         </div>
