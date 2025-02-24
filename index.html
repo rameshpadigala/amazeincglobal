@@ -246,27 +246,27 @@
             height: 40px;
             border-radius: 50%;
             position: absolute;
-            bottom: 10px; /* Adjusts position to bottom-right */
+            bottom: 10px;
             right: 10px;
-            transition: background-color 0.3s ease-in-out, border-radius 0.3s ease-in-out;
+            transition: background-color 0.3s ease-in-out, border-radius 0.3s ease-in-out, transform 0.3s ease-in-out;
         }
 
         .cardbtmimg {
-            width: 24px; /* Adjust size as needed */
+            width: 24px;
             height: auto;
         }
 
-        /* Hover Effect */
         .digicardbutton:hover {
             background-color: #d4e78e;
             color: #fff;
+            transform: translateX(5px);
         }
 
-            /* Optional: Add a subtle transition effect */
             .digicardbutton:hover .cardbtmimg {
                 transform: scale(1.1);
                 transition: transform 0.3s ease-in-out;
             }
+
 
          
 
@@ -1599,10 +1599,10 @@
 
 
         .maincontainer {
-            /* background-color: #2E3C4E; */
+            background:linear-gradient(90deg, #6A7DFF 0%,  #3247D5 100%);
             border-radius: 30px;
             width: 100%;
-            height: 70vh;
+            height: 80vh;
             margin: 2% auto;
             display: flex;
             align-items: center;
@@ -1618,7 +1618,7 @@
        
 
             .image-container img {
-                width: 100%;
+                width: 90%;
                 height: auto;
                 object-fit: cover;
                 border-radius: 15px; 
@@ -1626,10 +1626,10 @@
 
         @media screen and (max-width: 768px) {
             .maincontainer {
-                background: none;
+                background: linear-gradient(90deg, #6A7DFF 0%, #3247D5 100%);
                 border-radius: 30px;
-                width: 65%;
-                height: 72vh;
+                width: 100%;
+                height: 60vh;
                 margin: 2% auto;
                 display: flex;
                 align-items: center;
@@ -1656,6 +1656,7 @@
             .containercard {
                 color: black;
                 flex: 1;
+                margin: 15px;
             }
 
                 .containercard h3 {
@@ -2180,7 +2181,7 @@
                     </label>
                     <div class="icon-container">
                         <a href="https://digiofficeapp.com/" target="_blank" id="link">
-                            <img class="iconlearn-more mt-5 me-5" src="img/common/arrow-right.svg" style="width:50px;height:50px">
+                            <img class="iconlearn-more mt-5 me-5" src="img/common/arrow-right 1.svg" style="width:50px;height:50px">
                         </a>
                     </div>
                 </div>
@@ -2194,7 +2195,9 @@
                              data-title="digiClinic"
                              data-img="img/products/clinicimg.svg"
                              data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
-                             data-link="https://digiclinicapp.com/">
+                             data-link="https://digiclinicapp.com/"
+                              data-bgcolor="linear-gradient(90deg, #aaeabc 0%, #44a6f1 100%)">
+
                             <img src="img/products/digiClinic.svg" />
                             <label>digiClinic</label>
                         </div>
@@ -2203,7 +2206,9 @@
                              data-title="digiOffice"
                              data-img="img/products/officeimg.svg"
                              data-description="A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform."
-                             data-link="https://digiofficeapp.com/">
+                             data-link="https://digiofficeapp.com/"
+                             data-bgcolor="linear-gradient(90deg, #6A7DFF 0%,  #3247D5 100%)">
+
                             <img src="img/products/digiOffice.svg" />
                             <label>digiOffice</label>
                         </div>
@@ -2212,7 +2217,8 @@
                              data-title="digiFMS"
                              data-img="img/products/fmsimg.svg"
                              data-description="Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory,assets and maintenance work orders"
-                             data-link="digifms.html">
+                             data-link="digifms.html"
+                             data-bgcolor="linear-gradient(90deg,#FF75A1  0%, #73010D 100%)"> 
                             <img src="img/products/digiFMS.svg" />
                             <label>digiFMS</label>
                         </div>
@@ -2221,7 +2227,8 @@
                              data-title="digiCMS"
                              data-img="img/products/cmsimg.svg"
                              data-description="digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management"
-                             data-link="digicms.html">
+                             data-link="digicms.html"
+                              data-bgcolor="linear-gradient(90deg,#DA1C5C  0%, #72010D 100%)">
                             <img src="img/products/digiCMS.svg" />
                             <label>digiCMS</label>
                         </div>
@@ -2229,7 +2236,8 @@
                              data-title="digiCRM"
                              data-img="img/products/crmimg.svg"
                              data-description="digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support.Boost sales and streamline interactions with a seamless CRM experience."
-                             data-link="digicrm.html">
+                             data-link="digicrm.html"
+                              data-bgcolor="linear-gradient(90deg, #0D1C47 0%, #22C8F7 100%)">
                             <img src="img/products/digiCRM.svg" />
                             <label>digiCRM</label>
                         </div>
@@ -2237,7 +2245,8 @@
                              data-title="digiHospital"
                              data-img="img/products/hospitalimg.svg"
                              data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
-                             data-link="digihospital.html">
+                             data-link="digihospital.html"
+                             data-bgcolor="linear-gradient(90deg, #22bcde 0%, #176ead 100%)">
                             <img src="img/products/digiHospital.svg" class="ms-4" />
                             <label>digiHospital</label>
                         </div>
@@ -2245,7 +2254,8 @@
                              data-title="digiLMS"
                              data-img="img/products/lmpimg.svg"
                              data-description="The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process,from training management through online learning platforms."
-                             data-link="digilms.html">
+                             data-link="digilms.html"
+                             data-bgcolor="linear-gradient(90deg, #FF5733 0%,#ffe0b3 100%)">
                             <img src="img/products/digiLMP.svg" />
                             <label>digiLMS</label>
                         </div>
@@ -2253,7 +2263,8 @@
                              data-title="digiPM"
                              data-img="img/products/pmimg.svg"
                              data-description="digital Property Management Software for Real Estate companies to digitally market their properties."
-                             data-link="digipm.html">
+                             data-link="digipm.html"
+                             data-bgcolor="linear-gradient(90deg, #fff 0%, green 100%)">
                             <img src="img/products/digiPM.svg" />
                             <label>digiPM</label>
                         </div>
@@ -2261,7 +2272,8 @@
                              data-title="digiSchool"
                              data-img="img/products/schoolimg.svg"
                              data-description="digiSchool is a school ERP platform that helps school management manage multiple branches of the school."
-                             data-link="digischool.html">
+                             data-link="digischool.html"
+                              data-bgcolor="linear-gradient(90deg, #2470b2 0%, #22bcde 100%)">
                             <img src="img/products/digiSchool.svg" />
                             <label>digiSchool</label>
                         </div>
@@ -2289,6 +2301,7 @@
         <script>
             document.addEventListener("DOMContentLoaded", function () {
                 const cards = document.querySelectorAll(".card");
+                const mainContainer = document.querySelector(".maincontainer");
 
                 cards.forEach(card => {
                     card.addEventListener("click", function () {
@@ -2296,6 +2309,7 @@
                         const imgSrc = this.getAttribute("data-img");
                         const description = this.getAttribute("data-description");
                         const link = this.getAttribute("data-link");
+                        const bgColor = this.getAttribute("data-bgcolor") || "linear-gradient(#fff, #3247D5)";
 
                         document.getElementById("descTitle").innerText = title;
                         document.getElementById("descImg").src = imgSrc;
@@ -2306,16 +2320,18 @@
 
                         // Open only digiClinic and digiOffice links in a new tab
                         if (link === "https://digiclinicapp.com/" || link === "https://digiofficeapp.com/") {
-                            linkElement.target = "_blank"; // Ensures it opens in a new tab
+                            linkElement.target = "_blank";
                         } else {
-                            linkElement.removeAttribute("target"); // Opens in the same tab for other links
+                            linkElement.removeAttribute("target");
                         }
+
+                        // Change the main container background color
+                        mainContainer.style.background = bgColor;
                     });
                 });
             });
-
-
         </script>
+
 
         <div class="mobile-webcontainer">
             <div class="mobile-content-container">
@@ -2393,7 +2409,7 @@
                         </div>
                     </div>
                 </div>
-                <button class="learn-more" >
+                <button class="learn-more">
                     Learn More
                     <img class="cardbtmimg" src="img/icons/Icon Right.svg">
                 </button>
@@ -2415,9 +2431,9 @@
                 <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
 
                 <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
-                    <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
-                </div>-->
-                <button class="digicardbutton">
+                <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+            </div>-->
+                <button class="digicardbutton" onclick="window.location.href='digital-marketing.html'">
                     <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
                 </button>
 
@@ -2430,7 +2446,7 @@
                 <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
 
 
-                <button class="digicardbutton">
+                <button class="digicardbutton" onclick="window.location.href='seo-services.html'">
                     <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
                 </button>
 
@@ -2441,7 +2457,7 @@
 
                 <h6 class="frame-section">Amaze Starter Kit</h6>
                 <p class="frame-description">Start small, dream big Ignite your journey with the Amaze Starter Kit Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.</p>
-                <button class="digicardbutton">
+                <button class="digicardbutton" onclick="window.location.href='amaze-starter-kit.html'">
                     <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
                 </button>
 
