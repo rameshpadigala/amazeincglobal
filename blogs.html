@@ -847,23 +847,42 @@
 
         .carousel {
             display: flex;
-            animation: slideAnimation 20s infinite ease-in-out;
             transition: transform 0.5s ease-in-out;
         }
 
         .slide {
-            display: flex;
             min-width: 100%;
+            display: flex;
             align-items: center;
             justify-content: center;
             padding: 20px;
-            background: #f8f9fa;
-            border-radius: 20px;
-            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
-            flex-wrap: wrap;
             background: linear-gradient(white, #E6FAFE);
         }
 
+        .carousel-btn {
+            border: 2px solid #003366;
+            border-radius: 20px;
+            background: none;
+            color: #003366;
+            padding: 8px 15px;
+            cursor: pointer;
+            z-index: 1000;
+            transition: background-color 0.3s, color 0.3s;
+        }
+            .carousel-btn:hover {
+                background: #003366 !important;
+                color: white !important;
+            }
+
+
+
+        .carousel-controls {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
             .slide img {
                 width: 40%;
                 max-width: 450px;
@@ -875,6 +894,10 @@
         .content-box {
             width: 60%;
             padding: 20px;
+        }
+        .prev img, .next img{
+            width: 50px;
+            height: 50px;
         }
 
         .date-category {
@@ -1407,6 +1430,7 @@
 
 
                 <div class="carousel-container">
+
                     <div class="carousel">
                         <div class="slide" id="one">
                             <img src="img/blogs/allpost-6.png" alt="HR & Payroll">
@@ -1496,22 +1520,28 @@
 
 
                     </div>
-                </div>
 
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                    <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+                </div>
             </div>
         </div>
 
 
+        <script>
+            let slideIndex = 0;
+            const slides = document.querySelectorAll('.slide');
 
-        <div class="pagination">
-            <button class="page-btn" data-target="blog-one">1</button>
-            <button class="page-btn" data-target="blog-two">2</button>
-            <button class="page-btn" data-target="blog-three">3</button>
-            <button class="page-btn" data-target="blog-four">4</button>
-            <button class="page-btn" data-target="blog-five">5</button>
-            <button class="page-btn" data-target="blog-six">6</button>
-            <button class="page-btn" data-target="blog-seven">7</button>
-        </div>
+            function moveSlide(n) {
+                slideIndex += n;
+                if (slideIndex >= slides.length) slideIndex = 0;
+                if (slideIndex < 0) slideIndex = slides.length - 1;
+                document.querySelector('.carousel').style.transform = `translateX(-${slideIndex * 100}%)`;
+            }
+        </script>
+
         <div class="blog-container" id="blog-one">
             <div class="content-grid">
 
@@ -1922,6 +1952,17 @@
                 </div>
             </div>
 
+        </div>
+
+
+        <div class="pagination">
+            <button class="page-btn" data-target="blog-one">1</button>
+            <button class="page-btn" data-target="blog-two">2</button>
+            <button class="page-btn" data-target="blog-three">3</button>
+            <button class="page-btn" data-target="blog-four">4</button>
+            <button class="page-btn" data-target="blog-five">5</button>
+            <button class="page-btn" data-target="blog-six">6</button>
+            <button class="page-btn" data-target="blog-seven">7</button>
         </div>
         <script>
             document.addEventListener("DOMContentLoaded", function () {
