@@ -1017,7 +1017,6 @@
         }
         .btn-group .button {
             background-color: #fff;
-            border: 1px solid green;
             color: #000;
             text-align: center;
             text-decoration: none;
@@ -1029,24 +1028,15 @@
             border-right: none;
         }
 
-        .col-lg-12 .button:nth-last-of-type(2) {
-            border-right: 1px solid #000;
-        }
-
-        .col-lg-12 .button:last-of-type {
-            border-right: 1px solid #000;
-        }
-
-        .btn-group .button:hover {
-            background-color: #fff;
-        }
+            .btn-group .button:hover {
+                background: #E8F3FF;
+            }
 
         .button {
             width: 150px;
             height: 50px;
             display: inline-block;
-            /*border-radius: 4px;*/
-            background-color: #f4511e;
+            border-radius: 4px;
             border: none;
             color: #FFFFFF;
             text-align: center;
@@ -1059,74 +1049,134 @@
             padding: 0px;
         }
 
-            .button span {
-                cursor: pointer;
-                display: inline-block;
-                position: relative;
-                transition: 0.5s;
-            }
+        .static {
+            width: 160px !important;
+        }
 
-            .button .one:after {
-                background-image: url("img/products/ic-digiOffice.svg");
-            }
+        .button span {
+            cursor: pointer;
+            display: inline-block;
+            position: relative;
+            transition: 0.5s;
+        }
 
-            .button .two:after {
-                background-image: url("img/products/ic-digiClinic.svg");
-            }
+        .button .one:after {
+            background-image: url("img/products/ic-digiOffice.svg");
+        }
 
-            .button .three:after {
-                background-image: url("img/products/ic-digiCMS.svg");
-            }
+        .button .two:after {
+            background-image: url("img/products/ic-digiClinic.svg");
+        }
 
-            .button .four:after {
-                background-image: url("img/products/ic-digiHospital.svg"); margin-left: 20px;
-            }
+        .button .three:after {
+            background-image: url("img/products/ic-digiCMS.svg");
+        }
 
-            .button .five:after {
-                background-image: url("img/products/ic-digiPM.svg");
-            }
+        .button .four:after {
+            background-image: url("img/products/ic-digiHospital.svg");
+            margin-left: 20px;
+        }
 
-            .button .six:after {
-                background-image: url("img/products/ic-digiLMP.svg");
-            }
+        .button .five:after {
+            background-image: url("img/products/ic-digiPM.svg");
+        }
 
-            .button .seven:after {
-                background-image: url("img/products/ic-digiCRM.svg");
-            }
+        .button .six:after {
+            background-image: url("img/products/ic-digiLMP.svg");
+        }
 
-            .button .eight:after {
-                background-image: url("img/products/ic-digiSchool.svg");
-            }
+        .button .seven:after {
+            background-image: url("img/products/ic-digiCRM.svg");
+        }
 
-            .button .nine:after {
-                background-image: url("img/products/ic-digiFMS.svg");
-            }
+        .button .eight:after {
+            background-image: url("img/products/ic-digiSchool.svg");
+        }
 
-            .button span:after {
-                content: "";
-                position: absolute;
-                opacity: 0;
-                top: -3px;
-                right: -20px;
-                left: 80px;
-                transition: 0.5s;
-                width: 30px;
-                height: 40px;
-                background-size: contain;
-                background-repeat: no-repeat;
-            }
+        .button .nine:after {
+            background-image: url("img/products/ic-digiFMS.svg");
+        }
 
+        .button .serviceone:after {
+            background-image: url("img/services/mobApp.svg");
+            margin-top: 8px;
+        }
 
-            .button:hover span {
-                padding-right: 25px;
-                color: #0056b3;
-                font-weight: 700;
-            }
+        .button .servicetwo:after {
+            background-image: url("img/services/webApp.svg");
+            margin-top: 8px;
+        }
+
+        .button .servicethree:after {
+            background-image: url("img/services/amazeKit.svg");
+            margin-top: 8px;
+        }
+
+        .button .servicefour:after {
+            background-image: url("img/services/apptesting.svg");
+            margin-top: 8px;
+        }
+
+        .button .servicefive:after {
+            background-image: url("img/services/digitalMarket.svg");
+            margin-top: 8px;
+        }
+
+        .button .servicesix:after {
+            background-image: url("img/services/seo.svg");
+        }
+
+        .button .serviceseven:after {
+            background-image: url("img/services/smo.svg");
+        }
+
+        .button .serviceeight:after {
+            background-image: url("img/services/smm.svg");
+        }
+
+        .button .servicenine:after {
+            background-image: url("img/services/aso.svg");
+        }
+
+        .button .serviceten:after {
+            background-image: url("img/services/ecommerce.svg");
+            margin-top: 8px;
+        }
+
+        .first span:after {
+            content: "";
+            position: absolute;
+            opacity: 0;
+            top: -3px;
+            right: -20px;
+            left: 80px;
+            transition: 0.5s;
+            width: 30px;
+            height: 40px;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .static span:after {
+            content: "";
+            position: absolute;
+            opacity: 0;
+            top: -3px;
+            left: 75%;
+            right: -20px;
+            transition: 0.5s;
+            width: 35px;
+            height: 40px;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .button:hover span {
+            padding-right: 25px;
+        }
 
         .static:hover span {
-            padding-right: 2px;
-            color: #0056b3;
-            font-weight: 700;
+            padding-right: 35px;
         }
 
         .button:hover span:after {
@@ -1142,7 +1192,7 @@
             margin-left: 10px;
             padding: 13px 20px;
             cursor: pointer;
-            background-color: #007bff;
+            background: #336699;
             color: white;
             border: none;
             border-radius: 5px;
@@ -1185,23 +1235,22 @@
                                 <div class="btn-group">
                                     <div class="row mt-3">
                                         <div class="col-lg-12">
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digioffice.html'"><span class="one">digiOffice</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digiclinic.html'"><span class="two">digiClinic</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digicms.html'"><span class="three">digiCMS</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digihospital.html'"><span class="four">digiHospital</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digipm.html'"><span class="five">digiPM</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digioffice.html'"><span class="one">digiOffice</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digiclinic.html'"><span class="two">digiClinic</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digicms.html'"><span class="three">digiCMS</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digihospital.html'"><span class="four">digiHospital</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digipm.html'"><span class="five">digiPM</span></button>
                                             <button class="view-more-btn">View More</button>
                                         </div>
 
                                         <div class="col-lg-12 hidden-buttons mt-3" style=" padding-left: 100px;">
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digilms.html'"><span class="six">digiLMS</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digicrm.html'"><span class="seven">digiCRM</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digischool.html'"><span class="eight">digiSchool</span></button>
-                                            <button class="button" style="vertical-align:middle" onclick="window.location.href='digifms.html'"><span class="nine">digiFMS</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digilms.html'"><span class="six">digiLMS</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digicrm.html'"><span class="seven">digiCRM</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digischool.html'"><span class="eight">digiSchool</span></button>
+                                            <button class="button first" style="vertical-align:middle" onclick="window.location.href='digifms.html'"><span class="nine">digiFMS</span></button>
                                         </div>
                                     </div>
                                 </div>
-
                             </div>
                         </div>
                     </div>
@@ -1214,20 +1263,20 @@
                                 <div class="btn-group">
                                     <div class="row mt-3">
                                         <div class="col-lg-12">
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='mobile-app-development.html'"><span>Mobile App Development</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='web-app-development.html'"><span>Web App Development</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='amaze-starter-kit.html'"><span>Amaze Starter Kit</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='application-testing.html'"><span>Application Testing</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='digital-marketing.html'"><span>digital Marketing</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='mobile-app-development.html'"><span class="serviceone">Mobile App Development</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='web-app-development.html'"><span class="servicetwo">Web App Development</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='amaze-starter-kit.html'"><span class="servicethree">Amaze Starter Kit</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='application-testing.html'"><span class="servicefour">Application Testing</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='digital-marketing.html'"><span class="servicefive">digital Marketing</span></button>
                                             <button class="view-more-btn">View More</button>
                                         </div>
 
                                         <div class="col-lg-12 hidden-buttons mt-3">
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='seo-services.html'"><span>SEO</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='social-media-marketing.html'"><span>SMM</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='social-media-optimization.html'"><span>SMO</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='app-store-optimization.html'"><span>ASO</span></button>
-                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='ecommerce-seo-services.html'"><span>E-Commerce SEO</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='seo-services.html'"><span class="servicesix">SEO</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='social-media-marketing.html'"><span class="serviceseven">SMM</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='social-media-optimization.html'"><span class="serviceeight">SMO</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='app-store-optimization.html'"><span class="servicenine">ASO</span></button>
+                                            <button class="button static" style="vertical-align:middle" onclick="window.location.href='ecommerce-seo-services.html'"><span class="serviceten">E-Commerce SEO</span></button>
                                         </div>
                                     </div>
                                 </div>
