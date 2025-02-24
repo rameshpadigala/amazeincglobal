@@ -1161,6 +1161,60 @@
             font-weight: 500;
             letter-spacing: 0.5px;
         }
+       
+        .blog-header {
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .blog-title {
+            color: #3a3a37;
+            font-size: 60px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            position: relative;
+            display: inline-block;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+            .blog-title::after {
+                content: '';
+                position: absolute;
+                width: 100%;
+                height: 5px;
+                background: #4DD8FA;
+                bottom: -10px;
+                left: 0;
+                border-radius: 10px;
+                animation: slideIn 1.5s ease-in-out;
+            }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            0% {
+                width: 0;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+      
 
     </style>
     <!-- Google tag (gtag.js) -->
@@ -1328,12 +1382,10 @@
         </div>
     </header>
     <main style="margin-top:100px">
-        <div class="row">
-            <div class="col-12" style="text-align:center;">
-                <h1 style=" color: #3a3a37; font-size: 60px; font-weight: 700;">Blogs</h1>
-
-            </div>
+        <div class="blog-header">
+            <h1 class="blog-title">Blogs</h1>
         </div>
+
 
         <div class="row">
             <div class="col-12">
@@ -1857,24 +1909,24 @@
 
         </div>
         <script>
-            document.addEventListener("DOMContentLoaded", function () { 
+            document.addEventListener("DOMContentLoaded", function () {
                 function activateTarget(targetId) {
                     const targetElement = document.getElementById(targetId);
 
-                    if (targetElement) { 
+                    if (targetElement) {
                         document.querySelectorAll('.blog-container').forEach(container => {
                             container.classList.remove('active');
-                        }); 
-                        targetElement.classList.add('active'); 
+                        });
+                        targetElement.classList.add('active');
                         targetElement.scrollIntoView({ behavior: 'smooth' });
                     }
-                } 
+                }
                 document.querySelectorAll('.page-btn').forEach(button => {
                     button.addEventListener('click', function () {
                         const targetId = this.getAttribute('data-target');
                         activateTarget(targetId);
                     });
-                }); 
+                });
                 document.querySelectorAll('.read-more').forEach(link => {
                     link.addEventListener('click', function (e) {
                         e.preventDefault();
