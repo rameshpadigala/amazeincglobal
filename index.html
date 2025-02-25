@@ -1181,98 +1181,7 @@
 
        
 
-       /* .carousel-wrapper {
-            display: flex;
-            transition: transform 0.5s ease-in-out;
-            gap: 10px;
-        }
-
-        .webcontainer {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            max-width: 1200px;
-            margin: auto;
-            padding: 20px;
-            gap: 30px;
-        }
-       
-        .carousel-container {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            max-width: 900px;
-            margin: auto;
-            overflow: hidden;
-            flex-direction: column;
-            padding: 15px;
-        }
-        .webdigicard {
-            display: flex;
-            align-items: center;
-            background-color: #fff;
-            border-radius: 10px;
-            box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
-            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
-            overflow: hidden;
-            flex: 0 0 48%;
-            max-width: 100%;
-            margin: 10px;
-        }
-
-            .webdigicard:hover {
-                transform: translateY(-3px);
-                box-shadow: 3px 6px 10px rgba(0, 0, 0, 0.15);
-            }
-
-        .webdigicard-content {
-            display: flex;
-            width: 100%;
-        }
-
-        .webdigicard img {
-            width: 35%;
-            height: 100px;
-            object-fit: cover;
-            border-radius: 10px 0 0 10px;
-        }
-
-        .webdigicard-text {
-            width: 65%;
-            padding: 10px;
-            font-size: 14px;
-            color: #333;
-            display: flex;
-            align-items: center;
-            font-weight: bold;
-            background-color: #f8f8f8;
-            border-radius: 0 10px 10px 0;
-        }
-
-        @media (max-width: 600px) {
-            .webdigicard {
-                flex-direction: column;
-            }
-
-                .webdigicard img, .webdigicard-text {
-                    width: 100%;
-                }
-        }
-
-        .carousel {
-            overflow: hidden;
-            width: 100%;
-            max-width: 900px;
-            margin: auto;
-        }
-
-        .carousel-track {
-            display: flex;
-            transition: transform 0.5s ease-in-out;
-            width: fit-content;
-        } 
-         */
+      
         .mobile-webcontainer {
             display: flex;
             flex-direction: column;
@@ -1302,13 +1211,13 @@
 
         @keyframes pop {
             0% {
-                width: 50%; /* Start with half the width */
+                width: 50%;
                 height: 100px;
                 opacity: 0;
             }
 
             50% {
-                width: 75%; /* Gradually increase */
+                width: 75%; 
                 height: 220px;
                 opacity: 0.5;
             }
@@ -2044,6 +1953,180 @@
             .view-more-btn:hover {
                 background-color: #0056b3;
             }
+ 
+        .carousel-container {
+            position: relative;
+            max-width: 90%;
+            height: auto;
+            margin: 40px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .carousel {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slide {
+            min-width: 100%;
+            height: 120vh;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 20px;
+            background: linear-gradient(white, #E6FAFE);
+            animation:slideAnimation 20s infinite;
+            border-radius:20px;
+        }
+
+        .carousel-btn {
+            border: 2px solid #003366;
+            border-radius: 20px;
+            background: none;
+            color: #003366;
+            padding: 8px 15px;
+            cursor: pointer;
+            z-index: 1000;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+            .carousel-btn:hover {
+                background: #003366 !important;
+                color: white !important;
+            }
+
+
+
+        .carousel-controls {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        
+        .content-box {
+            width: 50%;
+            padding: 20px;
+        } 
+        .title {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 10%;
+            color: white;
+        }
+
+        .description p {
+            font-size: 20px;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .read-more {
+            text-decoration: none;
+            color: #336699;
+            background: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top:10%;
+            transition: background 0.3s ease;
+            /*   animation: flicker 1.5s infinite;*/
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+           
+        @media (max-width: 768px) {
+            .carousel-container {
+                position: relative;
+                max-width: 90%;
+                height: auto;
+                margin: 40px auto;
+                overflow: hidden;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            }
+
+            .slide {
+                flex-direction: column;
+                text-align: center;
+            }
+
+                .slide img {
+                    width: 80%;
+                    max-width: 250px;
+                }
+
+            .content-box {
+                width: 100%;
+            }
+
+            .title {
+                font-size: 18px;
+            }
+
+            .description p {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .slide img {
+                width: 90%;
+                max-width: 300px;
+            }
+
+            .title {
+                font-size: 16px;
+            }
+
+            .description p {
+                font-size: 13px;
+            }
+        }
+
+
+        @keyframes slideAnimation {
+            0%, 20% {
+                transform: translateX(0);
+            }
+
+            25% {
+                transform: translateX(-100%);
+                transition: transform 2s ease-in-out;
+            }
+
+            25%, 45% {
+                transform: translateX(-100%);
+            }
+
+            50% {
+                transform: translateX(-200%);
+                transition: transform 2s ease-in-out;
+            }
+
+            50%, 70% {
+                transform: translateX(-200%);
+            }
+
+            75% {
+                transform: translateX(-300%);
+                transition: transform 2s ease-in-out;
+            }
+
+            75%, 95% {
+                transform: translateX(-300%);
+            }
+
+            100% {
+                transform: translateX(0);
+                transition: transform 2s ease-in-out;
+            }
+        }
     </style>
 
     <!-- Google tag (gtag.js) -->
@@ -2217,6 +2300,66 @@
 
 
     <main style="margin-top:70px">
+        <div class="carousel-container">
+
+            <div class="carousel">
+                <div class="slide" id="one" style="background-image: url('img/index/digioffice_carousel.png'); background-size: cover; background-position: center;">
+                    <div class="content-box">
+                        <div class="title">The Future of HR is Here!</div>
+                        <div class="description">
+                            <p>
+                                <strong>One powerful platform</strong> to manage your workforce <strong>end-to-end</strong>—from hiring to retirement.
+                                <strong>digiOffice</strong> makes HR seamless, efficient, and hassle-free!
+                            </p>
+                        </div>
+                        <a href="https://digiofficeapp.com/" class="read-more">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="slide" id="two" style="background-image: url('img/index/digicrm_carousel.png'); background-size: cover; background-position: center;">
+                    <div class="content-box">
+                        <div class="title">
+                            Supercharge Your Sales with digiCRM!
+                        </div>
+                        <div class="description">
+                            <p>  Close deals faster with an <strong>AI-powered, all-in-one CRM </strong>designed for growing businesses. Customize digiCRM to fit your business needs—whether you’re a startup, SME, or enterprise.</p>
+                        </div>
+                        <a href="digicrm.html" class="read-more" style="margin-top:30%;background-color:#14C4FF;color:white">Grow with us</a>
+                    </div>
+                </div>
+
+                <div class="slide" id="three" style="background-image: url('img/index/digiCMS_carousel.png'); background-size: cover; background-position: center;">
+                    <div class="content-box">
+                        <div class="title" style="width:150%">Build Smarter with digiCMS – Your All-in-One Construction Management Platform!</div>
+                        <div class="description">
+                            <p>Take control of your construction projects with <strong>digiCMS</strong>, the complete and <strong>cost-effective</strong> solution for seamless project management.</p>
+                            <p>
+                                <strong>
+                                    Digitize Your Construction Projects Today!
+                                </strong>
+                            </p>
+                        </div>
+                        <a href="digicms.html" class="read-more" style="color: #72010d">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+
+                <div class="slide" id="four" style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover; background-position: center; justify-content: flex-end">
+                    <div class="content-box">
+                        <div class="title" style="color: #4285F4;">Try digiClinic for FREE!<br>Limited-Time Offer!</div>
+                        <div class="description">
+                            <p style="color: #4285F4"> Get <strong>1 MONTH FREE</strong> and experience the <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare professionals!</p>
+                            <p style="color: #4285F4">
+                                <strong>Promo Rate:</strong> As low as <strong>₱750/month</strong> or <strong>₱8,100/year</strong><br>
+                                <strong> Register today and simplify your practice!</strong>
+                            </p>
+                        </div>
+                        <a href="https://digiclinicapp.com/" class="read-more" style="background-color: #4285F4;color:white">Register Here</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
 
 
         <div class="middiv">
@@ -2246,7 +2389,7 @@
                              data-img="img/products/clinicimg.svg"
                              data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
                              data-link="https://digiclinicapp.com/"
-                              data-bgcolor="linear-gradient(90deg, #aaeabc 0%, #44a6f1 100%)">
+                             data-bgcolor="linear-gradient(90deg, #aaeabc 0%, #44a6f1 100%)">
 
                             <img src="img/products/digiClinic.svg" />
                             <label>digiClinic</label>
@@ -2268,7 +2411,7 @@
                              data-img="img/products/fmsimg.svg"
                              data-description="Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory,assets and maintenance work orders"
                              data-link="digifms.html"
-                             data-bgcolor="linear-gradient(90deg,#FF75A1  0%, #73010D 100%)"> 
+                             data-bgcolor="linear-gradient(90deg,#FF75A1  0%, #73010D 100%)">
                             <img src="img/products/digiFMS.svg" />
                             <label>digiFMS</label>
                         </div>
@@ -2278,7 +2421,7 @@
                              data-img="img/products/cmsimg.svg"
                              data-description="digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management"
                              data-link="digicms.html"
-                              data-bgcolor="linear-gradient(90deg,#DA1C5C  0%, #72010D 100%)">
+                             data-bgcolor="linear-gradient(90deg,#DA1C5C  0%, #72010D 100%)">
                             <img src="img/products/digiCMS.svg" />
                             <label>digiCMS</label>
                         </div>
@@ -2287,7 +2430,7 @@
                              data-img="img/products/crmimg.svg"
                              data-description="digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support.Boost sales and streamline interactions with a seamless CRM experience."
                              data-link="digicrm.html"
-                              data-bgcolor="linear-gradient(90deg, #0D1C47 0%, #22C8F7 100%)">
+                             data-bgcolor="linear-gradient(90deg, #0D1C47 0%, #22C8F7 100%)">
                             <img src="img/products/digiCRM.svg" />
                             <label>digiCRM</label>
                         </div>
@@ -2323,7 +2466,7 @@
                              data-img="img/products/schoolimg.svg"
                              data-description="digiSchool is a school ERP platform that helps school management manage multiple branches of the school."
                              data-link="digischool.html"
-                              data-bgcolor="linear-gradient(90deg, #2470b2 0%, #22bcde 100%)">
+                             data-bgcolor="linear-gradient(90deg, #2470b2 0%, #22bcde 100%)">
                             <img src="img/products/digiSchool.svg" />
                             <label>digiSchool</label>
                         </div>
