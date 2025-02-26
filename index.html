@@ -1537,7 +1537,7 @@
             .maincontainer {
                 background-color: #2E3C4E;
                 border-radius: 30px;
-                width: 65%;
+                width: 100%;
                 height: 72vh;
                 margin: 2% auto;
                 display: flex;
@@ -1557,8 +1557,8 @@
             }
 
                 .image-container img {
-                    width: 88%; 
-                    height: auto;
+                    width: 200px;
+                    height: 300px;
                     object-fit: cover;
                     border-radius: 15px;
                 }
@@ -2118,7 +2118,13 @@
             border-radius: 20px;
             scroll-snap-align: start;
             animation: slideAnimation 20s infinite;
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 240px;
         }
+
 
         @keyframes slidemobileAnimation {
             0% {
@@ -2404,7 +2410,7 @@
 
         <div class="carousel-container mobile-view showinmob">
             <div class="carousel">
-                <div class="slidemobile" id="one" style="background-image: url('img/index/digioffice_carousel_mobile.png'); background-size: cover; background-position: center;">
+                <div class="slidemobile" id="one" style="background-image: url('img/index/digioffice_carousel_mobile.png');">
                     <div class="slidemobile-webdigicard-content">
                         <h2 style="font-weight: 700; color: white;">The Future of HR is Here!</h2>
                         <p>
@@ -2415,7 +2421,7 @@
                     </div>
                 </div>
 
-                <div class="slidemobile" id="two" style="background-image: url('img/index/digicrm_carousel_mobile.png'); background-size: cover; background-position: center;">
+                <div class="slidemobile" id="two" style="background-image: url('img/index/digicrm_carousel_mobile.png');">
                     <div class="slidemobile-webdigicard-content">
                         <h2 style="font-weight: 700; color: white;">Supercharge Your Sales with digiCRM!</h2>
                         <p>Close deals faster with an <strong>AI-powered, all-in-one CRM</strong> designed for growing businesses. Customize digiCRM to fit your business needs—whether you’re a startup, SME, or enterprise.</p>
@@ -2423,7 +2429,7 @@
                     </div>
                 </div>
 
-                <div class="slidemobile" id="three" style="background-image: url('img/index/digiCMS_carousel_mobile.png'); background-size: cover; background-position: center;">
+                <div class="slidemobile" id="three" style="background-image: url('img/index/digiCMS_carousel_mobile.png');">
                     <div class="slidemobile-webdigicard-content">
                         <h2 style="font-weight: 700; color: white;">Build Smarter with digiCMS!</h2>
                         <p>Take control of your construction projects with <strong>digiCMS</strong>, the complete and <strong>cost-effective</strong> solution for seamless project management.</p>
@@ -2432,7 +2438,7 @@
                     </div>
                 </div>
 
-                <div class="slidemobile" id="four" style="background-image: url('img/index/digiclinic_carousel_mobile.png'); background-size: cover; background-position: center; justify-content: flex-end">
+                <div class="slidemobile" id="four" style="background-image: url('img/index/digiclinic_carousel_mobile.png'); justify-content: flex-end">
                     <div class="slidemobile-webdigicard-content" style="margin: 0 auto 0 50%;">
                         <h2 style="font-weight: 700; color: #4285F4;">Try digiClinic for FREE!</h2>
                         <p style="color: #4285F4">Get <strong>1 MONTH FREE</strong> and experience the <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare professionals!</p>
