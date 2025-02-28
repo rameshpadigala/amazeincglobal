@@ -453,7 +453,9 @@
             display: none;
             position: absolute;
             top: 33px;
-            background-color: #fff;
+            background-image:url('img/common/Group 37282.png');
+            background-size:cover;
+            /*background-color: #fff;*/
             min-width: 136rem;
             min-height: 10rem;
             z-index: 1;
@@ -908,8 +910,7 @@
             }
         }
         .btn-group .button {
-            background-color: #fff;
-            color: #000;
+            color: #fff;
             text-align: center;
             text-decoration: none;
             display: inline-block;
@@ -918,10 +919,12 @@
             float: left;
             font-weight: 600;
             border-right: none;
+            background: linear-gradient(45deg, black, transparent);
         }
 
             .btn-group .button:hover {
                 background: #E8F3FF;
+                color:#000;
             }
 
         .button {
@@ -1047,6 +1050,7 @@
             height: 40px;
             background-size: contain;
             background-repeat: no-repeat;
+            color:#000 !important;
         }
 
         .static span:after {
@@ -1060,15 +1064,18 @@
             width: 35px;
             height: 40px;
             background-size: contain;
+            color: #000 !important;
             background-repeat: no-repeat;
         }
 
         .button:hover span {
             padding-right: 25px;
+            color:#000;
         }
 
         .static:hover span {
             padding-right: 35px;
+            color: #000;
         }
 
         .button:hover span:after {
