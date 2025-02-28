@@ -238,16 +238,17 @@
             background: transparent;
             border: 2px solid #d4e78e;
             cursor: pointer;
-            display: flex;
+            margin-top: -20px;
+            /*display: flex;
             justify-content: center;
-            align-items: center;
+            align-items: center;*/
             color: #fff;
-            width: 40px;
+            /*width: 40px;*/
             height: 40px;
             border-radius: 50%;
-            position: absolute;
+            /* position: absolute;
             bottom: 10px;
-            right: 10px;
+            right: 10px;*/
             transition: background-color 0.3s ease-in-out, border-radius 0.3s ease-in-out, transform 0.3s ease-in-out;
         }
 
@@ -453,7 +454,7 @@
             color: #476D9D;
             font-weight: 700;
             font-size: 18px;
-            margin: 4% 0;
+            /*margin: 4% 0;*/
         }
 
         .frame-description {
@@ -461,14 +462,14 @@
             font-size: 14px;
             font-style: normal;
             font-weight: 400;
-            line-height: 24px;
             letter-spacing: 0.5px;
-            margin-bottom: 15%;
         }
+            .frame-description p{
+                margin-bottom: 0rem !important;
+            }
 
-
-        @media (max-width: 768px) {
-            .frame-card {
+            @media (max-width: 768px) {
+                .frame-card {
                 width: 100%;
                 margin: 10px;
                 max-width: max-content;
@@ -610,48 +611,46 @@
                 flex: 0 0 auto;
             }
         }*/
-        @media (max-width: 768px) {
-            .footer-container {
-                display: flex;
-                flex-wrap: wrap;
-                flex-direction: row;
-                justify-content: space-between;
-                align-items: flex-start;
+            @media (max-width: 768px) {
+                .footer-container {
+                    display: flex;
+                    flex-wrap: wrap;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: flex-start;
+                }
+
+                .footer-links {
+                    flex: 1 1 45%;
+                    min-width: 150px;
+                }
+
+                .footer-logo {
+                    flex: 1 1 100%;
+                    margin-bottom: 20px;
+                }
+
+                .footer-bottom {
+                    flex-direction: row;
+                    gap: 10px;
+                }
+
+                .footer-products ul {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 10px;
+                    justify-content: flex-start;
+                    align-items: flex-start;
+                }
+
+                .footer-products li {
+                    flex: 1 1 45%;
+                    min-width: 150px;
+                    list-style: none;
+                }
             }
 
-            .footer-links {
-                flex: 1 1 45%; 
-                min-width: 150px;
-            }
-
-            .footer-logo {
-                flex: 1 1 100%;  
-                margin-bottom: 20px;
-            }
-
-            .footer-bottom {
-                flex-direction: row;
-                gap: 10px;
-            }
-
-            .footer-products ul {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 10px; 
-                justify-content: flex-start;
-                align-items: flex-start;
-            }
-
-            .footer-products li {
-                flex: 1 1 45%;
-                min-width: 150px;
-                list-style: none;
-            }
-
-        }
-
-
-        footer {
+            footer {
             display: flex;
             flex-direction: column;
             background: #f8f9fa;
@@ -2742,17 +2741,23 @@
         <div class="row frame-background">
             <div class="col-3 frame-card">
                 <img src="img/index/digimartframe.png" class="frame-icon" />
-
-                <h6 class="frame-section">Digitial Marketing</h6>
-
+                <div class="row">
+                    <div class="col-lg-8" style="text-align:right">
+                        <h6 class="frame-section">Digitial Marketing</h6>
+                    </div>
+                    <div class="col-lg-2"></div>
+                    <div class="col-lg-2">
+                        <button class="digicardbutton" onclick="window.location.href='digital-marketing.html'">
+                            <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
+                        </button>
+                    </div>
+                </div>       
                 <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
 
                 <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
-                <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
-            </div>-->
-                <button class="digicardbutton" onclick="window.location.href='digital-marketing.html'">
-                    <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
-                </button>
+        <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+    </div>-->
+
 
             </div>
 
