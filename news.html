@@ -889,7 +889,7 @@
             position: relative;
             max-width: 90%;
             height: auto;
-            margin: 40px auto;
+            margin: auto;
             overflow: hidden;
             border-radius: 10px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -924,14 +924,37 @@
                 color: white !important;
             }
 
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
 
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            margin: 0 5px;
+            background-color: transparent;
+            border: 2px solid #717171;
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
 
+            .carousel-dot.active {
+                background-color: darkblue;
+                transform: scale(1.2);
+                border: 2px solid darkblue;
+            }
         .carousel-controls {
             position: relative;
             display: flex;
             justify-content: center;
             gap: 20px;
             margin-top: 20px;
+            margin-bottom: 40px;
+            align-items: baseline;
         }
             .slide img {
                 width: 40%;
@@ -973,38 +996,7 @@
             margin-bottom: 10px;
         }
 
-        .read-more {
-            text-decoration: none;
-            color: white;
-            background: #FF6B6B;
-            padding: 8px 15px;
-            border-radius: 5px;
-            display: inline-block;
-            font-weight: bold;
-            transition: background 0.3s ease;
-            animation: flicker 1.5s infinite;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-
-            .read-more:hover {
-                background: #FF4757;
-                color: white;
-                text-decoration: none;
-                font-weight: bold;
-                animation: none;  
-                box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
-            }
-
-        @keyframes flicker {
-            0%, 100% {
-                background: #FF6B6B;
-            }
-
-            50% {
-                background: #FFA502;
-            }
-        }
-
+       
  
         @media (max-width: 768px) {
             .carousel-container {
@@ -1088,29 +1080,7 @@
                 transition: transform 2s ease-in-out;
             } 
         }
-        .blog-container {
-            max-width: 90%;
-            margin: 0 auto;
-        }
-        .blog-container {
-            display: none;
-            transition: opacity 0.3s ease-in-out;
-        }
-
-            .blog-container.active {
-                display: block;
-                opacity: 1;
-            }
-        @media (max-width: 768px) {
-            .blog-container.active {
-                display: block;
-                opacity: 1;
-                margin: 10px;
-            }
-            .page-btn {
-                padding: 10px 15px !important;
-            }
-        }
+        
 
         .pagination {
             display: flex;
@@ -1146,110 +1116,6 @@
                 font-weight: bold;
                 box-shadow: 0 4px 12px rgba(0, 85, 153, 0.2);
             }
-
-        .content-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-            gap: 20px;
-            padding: 10px;
-            /* margin: 10px; */
-            /*background: linear-gradient(180deg, aliceblue, lightskyblue);*/
-        }
-
-
-
-        .custom-card {
-            background: none;
-            padding: 20px;
-            border-radius: 10px;
-            /*box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);*/
-            position: relative;
-            transition: 0.3s ease-in-out;
-        }
-
-        .card-title {
-            font-size: 24px;
-            font-weight: bold;
-            color: #003366;
-            margin-bottom: 10px;
-        }
-
-        .card-description {
-            font-size: 16px;
-            color: #333;
-        }
-      
-        .custom-list {
-            display: none;
-            opacity: 0;
-            transition: opacity 0.3s ease-in-out;
-        }
-         
-     
-        .arrow-icon {
-            display: flex;
-            transform: translateY(-50%);
-            cursor: pointer;
-            transition: transform 0.3s ease-in-out;
-            justify-content: flex-end;
-        }
-
-            .arrow-icon img {
-                width: 24px;
-                height: 24px;
-                transition: transform 0.3s ease-in-out;
-            }
-        .custom-card .card-head {
-            transition: opacity 0.3s ease-in-out;
-        }
-
-        .custom-card .custom-list {
-            display: none;
-            opacity: 0;
-            transition: opacity 0.3s ease-in-out;
-        }
-
-        .arrow-icon:hover img {
-            transform: rotate(90deg);
-        }
-         
-        .arrow-icon:hover ~ .card-head {
-            opacity: 0;
-            display: hidden;
-        }
-
-        .arrow-icon:hover ~ .custom-list {
-            display: block;
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .centered-row {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            margin-top: 20px;
-            padding: 0 20px;
-        }
-
-        .centered-content {
-            max-width: 800px;
-            width: 100%;
-            padding: 15px;
-        }
-        .centered-content a{ 
-            text-decoration:none;
-        }
-
-        .styled-label {
-            font-size: 1.2em;
-            color: #333; 
-            margin-top: 20px;
-            font-weight: 500;
-            letter-spacing: 0.5px;
-        }
-       
         .blog-header {
             text-align: center;
             padding: 20px;
@@ -1302,7 +1168,81 @@
             }
         }
 
-      
+        .article-container {
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f9f9f9;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .article-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+            .article-title strong {
+                text-decoration-line: underline;
+                color: darkblue;
+                font-weight: 600;
+            }
+
+        .article-subtitle {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .newsarticle-section {
+            display: flex;
+            /* margin-left: 38px; */
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .article-section {
+            margin-bottom: 30px;
+        }
+            .article-section p{
+                font-size:18px;
+            }
+
+            .article-highlight {
+                color: #d9534f;
+                font-weight: bold;
+            }
+
+        .article-image {
+            float: right;
+            margin-left: 20px;
+            border-radius: 8px;
+        }
+        @media (max-width: 768px) {
+            .article-image {
+                display: flex;
+                width: 100%;
+                height: 180px;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+
+
+        .article-list {
+            padding-left: 20px;
+        }
+
+        .article-list-item {
+            margin-bottom: 10px;
+            margin-left: 30px;
+        }
+
+        .article-footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
 
     </style>
     <!-- Google tag (gtag.js) -->
@@ -1469,444 +1409,704 @@
 
         </div>
     </header>
-    <main style="margin-top:100px">
+    <main style="margin-top:50px">
         <div class="blog-header">
             <h1 class="blog-title">NEWS</h1>
         </div>
-
-
         <div class="row">
             <div class="col-12">
-
-
                 <div class="carousel-container">
-
                     <div class="carousel">
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-07.png" alt="HR & Payroll">
+                        <div class="slide" id="slide1">
+                            <img src="img/blogs/imagesd-07.png"  alt="HR & Payroll">
                             <div class="content-box">
                                 <div class="date-category">Manila, Philippines — November 11, 2024</div>
                                 <div class="title">Revolutionizing HR and Payroll: digiOffice Transforms Operations for a Multi-Subsidiary Company with Over 5,000 Employees</div>
                                 <div class="description">
                                     <p>In a bold step toward digital transformation, a prominent group of companies with over 5,000 employees and four subsidiaries has successfully implemented digiOffice...</p>
                                 </div>
-                                <a href="#blog-one" class="read-more">Read More</a>
+                            
                             </div>
                         </div>
 
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-08.png" alt="Tech News">
+                        <div class="slide" id="slide2">
+                            <img src="img/blogs/imagesd-08.png"  alt="Tech News">
                             <div class="content-box">
                                 <div class="date-category">December 17, 2024 — Manila, Philippines</div>
                                 <div class="title">OrderMo Goes Live with digiOffice: Transforming HR and Payroll Operations</div>
                                 <div class="description">
-                                    <p>Lixi Online Delivery Services, the innovative team behind OrderMo, has successfully implemented digiOffice’s Core HR and Payroll modules...</p>
+                                    <p>Lixi Online Delivery Services, the innovative team behind OrderMo, has successfully implemented digiOffice's Core HR and Payroll modules, marking a significant milestone in their journey toward digital transformation. This transition from manual HR processes to an automated, centralized platform represents a leap forward in operational efficiency, accuracy, and employee satisfaction.</p>
                                 </div>
-                                <a href="#blog-two" class="read-more">Read More</a>
+                                
                             </div>
                         </div>
 
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-09.png" alt="Business">
+                        <div class="slide" id="slide3">
+                            <img src="img/blogs/imagesd-09.png"  alt="Business">
                             <div class="content-box">
                                 <div class="date-category">January 16, 2024 — Manila, Philippines</div>
                                 <div class="title">Playmate Leisure Solutions Corporation Adopts digiOffice: Transforming HR and Payroll Operations</div>
                                 <div class="description">
                                     <p>In a bold move toward digital transformation, Playmate Leisure Solutions Corporation has successfully gone live with digiOffice’s HR & Payroll modules...</p>
                                 </div>
-                                <a href="#blog-three" class="read-more">Read More</a>
+                              
                             </div>
                         </div>
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-12.png" alt="Business">
+                        <div class="slide" id="slide4">
+                            <img src="img/blogs/imagesd-12.png"  alt="Business">
                             <div class="content-box">
                                 <div class="date-category">Manila, Philippines – January 18, 2025</div>
                                 <div class="title">QuadX Inc. Goes Live with digiOffice, Transforming HR and Payroll Operations</div>
                                 <div class="description">
                                     <p>QuadX Inc., a leading innovator in e-commerce logistics and delivery solutions in the Philippines, has successfully gone live with digiOffice last January 15, 2025. The company now operates with the Core HR, Payroll, Performance Management, and Rewards and Recognition modules of the platform. In addition, QuadX has integrated digiOffice with DocOnChain to meet its e-signature requirements, marking a significant step in its digital transformation journey.</p>
                                 </div>
-                                <a href="#blog-four" class="read-more">Read More</a>
+                             
                             </div>
                         </div>
-
-
-
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-10.png" alt="Business">
+                        <div class="slide" id="slide5">
+                            <img src="img/blogs/imagesd-10.png"  alt="Business">
                             <div class="content-box">
                                 <div class="date-category">Manila, Philippines – February 4, 2025 </div>
                                 <div class="title">Shroff International Travel Care Goes Live with digiOffice Core HR and Payroll Solutions</div>
                                 <div class="description">
                                     <p>Manila, Philippines – February 4, 2025 – Shroff International Travel Care, one of the leading travel agencies in the Philippines, has officially gone live with the Core HR and Payroll modules of digiOffice, a comprehensive digital platform designed to streamline human resource and payroll processes for modern organizations.</p>
                                 </div>
-                                <a href="#blog-five" class="read-more">Read More</a>
+                              
                             </div>
                         </div>
 
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-13.png" alt="Business">
+                        <div class="slide" id="slide6">
+                            <img src="img/blogs/imagesd-13.png"  alt="Business">
                             <div class="content-box">
                                 <div class="date-category">Manila, Philippines – February 13, 2025 </div>
                                 <div class="title">Bio Lactis Merchandising Inc. Partners with digiOffice for Core HR and Payroll Implementation</div>
                                 <div class="description">
                                     <p>Bio Lactis Merchandising Inc., a trusted name in the distribution of high-quality health and wellness products in the Philippines, has officially signed a deal with digiOffice to implement Core HR and Payroll solutions across their organization. This partnership underscores Bio Lactis’s commitment to streamlining internal operations while ensuring compliance with Philippine labor and payroll standards.</p>
                                 </div>
-                                <a href="#blog-six" class="read-more">Read More</a>
+                            
                             </div>
                         </div>
 
 
-                        <div class="slide">
-                            <img src="img/blogs/imagesd-11.png" alt="Business">
+                        <div class="slide" id="slide7">
+                            <img src="img/blogs/imagesd-11.png"  alt="Business">
                             <div class="content-box">
                                 <div class="date-category">Manila, Philippines – February 21, 2025 </div>
                                 <div class="title">AmazeOne Announces Upcoming Launch of digiClinic in the Philippines</div>
                                 <div class="description">
                                     <p>AmazeOne, a leader in digital transformation solutions, is set to launch digiClinic, an innovative healthcare management platform, in the Philippines in March 2025. Designed to empower individual doctors, clinics, and healthcare professionals, digiClinic promises to revolutionize the way healthcare providers manage their operations and patient interactions.</p>
                                 </div>
-                                <a href="#blog-seven" class="read-more">Read More</a>
-
-
+                             
                             </div>
                         </div>
 
 
-                    </div>
+                        <div class="slide" id="slide8">
+                            <img src=""  alt="Business">
+                            <div class="content-box">
+                                <div class="title">The All-in-One HR Platform Built for All Business Needs</div>
 
+                             
+                            </div>
+                        </div>
+
+                        <div class="slide" id="slide9">
+                            <img src=""  alt="Business">
+                            <div class="content-box">
+                                <div class="title">The All-in-One HR Platform Built for All Business Needs</div>
+
+                             
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 <div class="carousel-controls">
                     <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                    <div class="carousel-dots">
+                        <!-- 9 dots -->
+                        <span class="carousel-dot" onclick="moveSlideTo(0)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(1)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(2)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(3)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(4)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(5)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(6)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(7)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(8)"></span>
+                    </div>
                     <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
                 </div>
             </div>
         </div>
+        <div class="row">
+            <div class="col-1"></div>
+            <div class="col-10">
+                <div class="article-container" id="slide1">
+                    <div class="article-image">
+                        <img src="img/blogs/digiofficeplayrolll_news.png" />
+                    </div>
+                    <h1 class="article-title">Revolutionizing HR and Payroll: digiOffice Transforms Operations for a Multi-Subsidiary Company with Over 5,000 Employees</h1>
+                    <p class="article-subtitle">November  11, 2024 — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p>In a bold step toward digital transformation, a prominent group of companies with over 5,000 employees and four subsidiaries has successfully implemented digiOffice—a cutting-edge, integrated HR and payroll platform. This milestone marks a significant leap from outdated manual processes to a unified, automated solution designed to drive efficiency and scalability.</p>
+
+                    </div>
+
+                    <div class="article-section">
+                        <h2>The Challenge: Modernizing Legacy Systems</h2>
+                        <p>The group previously relied on manual HR systems and legacy payroll solutions that struggled to keep up with their operational demands. Key pain points included:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Inefficiency:</strong> Manual processes for tracking attendance and payroll computations caused delays and inefficiencies.</li>
+                            <li class="article-list-item"><strong>Data Discrepancies:</strong> Inconsistent employee records and payroll errors were common due to the lack of automation.</li>
+                            <li class="article-list-item"><strong>Scalability Hurdles:</strong> Consolidating HR and payroll data across four subsidiaries was labor-intensive and error-prone.</li>
+                            <li class="article-list-item"><strong>Compliance Risks:</strong> Meeting statutory requirements and adhering to local labor laws were daunting without automated systems.</li>
+                        </ul>
+                        <p>Determined to overcome these challenges, the organization sought a modern solution capable of streamlining operations while supporting future growth.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Why digiOffice Was the Right Fit</h2>
+                        <p>After a rigorous evaluation, digiOffice emerged as the ideal platform due to its robust, enterprise-grade features tailored for companies in the Philippines and other global markets. The platform offered:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>End-to-End Integration:</strong> A single solution combining HRIS, timekeeping, and payroll.</li>
+                            <li class="article-list-item"><strong>Scalability:</strong> The flexibility to manage HR and payroll across multiple subsidiaries.</li>
+                            <li class="article-list-item"><strong>Compliance Automation:</strong> Built-in features for statutory compliance, reducing risks and errors.</li>
+                            <li class="article-list-item"><strong>Ease of Use:</strong> An intuitive interface that simplified adoption for HR teams and employees alike.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>A Seamless Implementation Journey</h2>
+                        <p>The implementation process, led by Amaze One, was conducted in carefully planned phases to ensure minimal disruption:</p>
+                        <ol class="article-list">
+                            <li class="article-list-item"><strong>Assessment and Planning:</strong> Amaze One analyzed existing processes and created a tailored roadmap.</li>
+                            <li class="article-list-item"><strong>Data Migration:</strong> Legacy records were consolidated, cleansed, and migrated with precision.</li>
+                            <li class="article-list-item"><strong>Customization:</strong> digiOffice was configured to accommodate the group’s unique pay structures and benefits.</li>
+                            <li class="article-list-item"><strong>Training and Change Management:</strong> Comprehensive training and change management strategies ensured user adoption.</li>
+                            <li class="article-list-item"><strong>Go-Live and Support:</strong> Each subsidiary transitioned at its own pace, supported by Amaze One’s dedicated team.</li>
+                        </ol>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>The Results: A New Era of HR and Payroll Efficiency</h2>
+                        <p>Since adopting digiOffice, the organization has seen transformative results:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Enhanced Efficiency:</strong> Automated workflows have drastically reduced processing times for payroll, attendance, and reporting.</li>
+                            <li class="article-list-item"><strong>Accurate Data:</strong> A centralized system has eliminated inconsistencies, enabling data-driven decision-making.</li>
+                            <li class="article-list-item"><strong>Seamless Scalability:</strong> The group now effortlessly manages operations across all four subsidiaries.</li>
+                            <li class="article-list-item"><strong>Regulatory Compliance:</strong> Automated tax and statutory computations have ensured adherence to local labor laws.</li>
+                            <li class="article-list-item"><strong>Improved Employee Experience:</strong> Self-service features, such as online payslips and leave applications, have boosted employee satisfaction.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>Empowering the Future of Work</h2>
+                        <p>The successful implementation of digiOffice has transformed the group’s HR and payroll operations, demonstrating the power of digital innovation. By addressing immediate challenges and enabling future scalability, the partnership with Amaze One has positioned the company for sustained growth in today’s competitive business landscape.</p>
+                    </div>
+
+                    <div class="article-footer">
+                        <p>
+                            For businesses seeking to modernize their HR and payroll processes,  <strong>digiOffice</strong> offers a proven solution. To learn more, contact Amaze One and take the first step toward digital transformation.
+                        </p>
+                    </div>
+                </div>
+                <div class="article-container" id="slide2">
+                    <div class="article-image">
+                        <img src="img/blogs/ordermo_delivery.png" />
+                    </div>
+                    <h1 class="article-title">OrderMo Goes Live with digiOffice: Transforming HR and Payroll Operations</h1>
+                    <p class="article-subtitle">December 17, 2024 — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p>OrderMo Online Delivery Services, the innovative team behind <span class="article-highlight">OrderMo</span>, has successfully implemented <span class="article-highlight">digiOffice</span> Core HR and Payroll modules, marking a significant milestone in their journey toward digital transformation.</p>
+
+                    </div>
+                    <div class="article-section">
+                        <h2>A Move Toward Digital Transformation</h2>
+                        <p>Faced with the challenges of managing a rapidly growing workforce in the dynamic delivery services industry, <span class="article-highlight">OrderMo</span> sought a modern solution to replace their outdated manual HR and payroll systems.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Why OrderMo Chose digiOffice</h2>
+                        <p>After thorough evaluation, digiOffice stood out as the ideal solution for OrderMo due to its robust capabilities and proven success in simplifying HR and payroll operations. Key features that influenced their decision included:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Automated Payroll Processes:</strong> <span class="article-highlight">digiOffice</span> eliminates manual errors by automating payroll computations, tax deductions, and statutory contributions, ensuring on-time, accurate payouts.</li>
+                            <li class="article-list-item"><strong>Centralized Employee Data:</strong> The Core HR module consolidates all employee records into a single, easily accessible system.</li>
+                            <li class="article-list-item"><strong>Effortless Compliance:</strong> Built-in compliance tools help meet government regulations seamlessly, reducing the risk of penalties.</li>
+                            <li class="article-list-item"><strong>Scalability:</strong> <span class="article-highlight">digiOffice</span>’s flexible infrastructure supports OrderMo’s growth, ensuring long-term relevance.</li>
+                        </ul>
+                    </div>
 
 
+
+                    <div class="article-section">
+
+                        <h2>Highlights of the Implementation Journey</h2>
+                        <p>OrderMo partnered with Amaze One’s expert team to ensure a smooth and efficient transition to digiOffice. Key steps in the process included:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Data Migration:</strong> Existing employee and payroll data were meticulously transferred to digiOffice, ensuring accuracy and continuity.</li>
+                            <li class="article-list-item"><strong>Custom Configuration:</strong> The platform was tailored to align with OrderMo’s unique pay structures, workflows, and HR policies.</li>
+                            <li class="article-list-item"><strong>Comprehensive Training:</strong> Amaze One provided in-depth training for the HR team to maximize the platform’s capabilities.</li>
+                            <li class="article-list-item"><strong>Seamless Go-Live:</strong> digiOffice went live without disruption, enabling OrderMo to immediately leverage its new functionalities.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>Early Benefits and Impact</h2>
+                        <p>Since going live, OrderMo has already begun reaping the benefits of digiOffice:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Significant Time Savings:</strong> Automated payroll processes have freed up the HR team to focus on strategic initiatives.</li>
+                            <li class="article-list-item"><strong>Enhanced Accuracy:</strong> Payroll computations are now error-free, building employee trust and reducing concerns.</li>
+                            <li class="article-list-item"><strong>Improved Employee Experience:</strong> Employees can access their payslips, attendance records, and HR-related information through digiOffice, increasing transparency and satisfaction.</li>
+                            <li class="article-list-item"><strong>Streamlined Operations:</strong> Centralized HR workflows have boosted overall efficiency and reduced bottlenecks.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>Paving the Way for Innovation</h2>
+                        <p><span class="article-highlight">OrderMo</span>’s adoption of digiOffice highlights their commitment to leveraging technology for operational excellence. This successful implementation is the first step in their broader digital transformation strategy, positioning them to explore additional innovations in HR and beyond.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Conclusion</h2>
+                        <p><span class="article-highlight">OrderMo</span>’s partnership with Amaze One and their adoption of digiOffice demonstrate how embracing digital solutions can overcome manual inefficiencies, drive efficiency, and unlock new possibilities. Amaze One congratulates OrderMo on this milestone achievement and looks forward to supporting their continued success in the years ahead.</p>
+                    </div>
+                    <div class="article-footer">
+                        <p>For more information on how <strong>digiOffice</strong> can transform your organization’s HR and payroll processes, contact Amaze One today!</p>
+                    </div>
+                </div>
+                <div class="article-container" id="slide3">
+                    <div class="article-image">
+                        <img src="img/blogs/playmate_news.png" />
+
+                    </div>
+                    <h1 class="article-title">Playmate Leisure Solutions Corporation Adopts digiOffice: Transforming HR and Payroll Operations</h1>
+                    <p class="article-subtitle">January 16, 2024  — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p>In a bold move toward digital transformation, <span class="article-highlight">Playmate Leisure Solutions Corporation</span>, along with its affiliates, has successfully gone live with digiOffice’s Core HR (HRIS) and Payroll modules. This milestone, part of Phase 1 in their implementation journey, signifies their shift from manual payroll processes to a fully automated, integrated solution, streamlining HR operations and enhancing employee satisfaction.</p>
+
+                    </div>
+                    <div class="article-section">
+                        <h2>The Journey to Digital Transformation</h2>
+                        <p>For years, Playmate Leisure Solutions Corporation faced considerable challenges in managing workforce attendance, overtime (OT), and leave policies—relying on manual processes that were both time-consuming and prone to errors.</p>
+                        <p>With a hybrid workforce and diverse rules across multiple affiliates, ensuring compliance and accuracy was an uphill task. Seeking to modernize and simplify their operations, the company partnered with Amaze One to implement digiOffice—a cutting-edge platform designed to automate and unify HR and payroll processes.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Major Achievements Post-Implementation</h2>
+                        <p>The implementation of digiOffice has already delivered significant improvements across their HR and payroll functions:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Automated Payroll Processing:</strong> digiOffice has eliminated manual payroll calculations, drastically reducing processing time and ensuring error-free, on-time payouts. This has improved employee trust and satisfaction.</li>
+                            <li class="article-list-item"><strong>Seamless Attendance, OT, and Leave Management:</strong> The platform automates complex attendance rules, OT computations, and leave approvals, ensuring consistency and compliance across affiliates.</li>
+                            <li class="article-list-item"><strong>Hybrid Workforce Enablement:</strong> With digiOffice’s web and mobile apps, employees can access payslips, apply for leaves, and track attendance anytime, anywhere, improving convenience and engagement.</li>
+                            <li class="article-list-item"><strong>Enhanced User Experience:</strong> digiOffice’s user-friendly design has streamlined HR operations, promoting quick adoption by employees and HR teams alike.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>Looking Ahead</h2>
+                        <p>The successful launch of digiOffice’s Core HR and Payroll modules marks just the beginning of Playmate Leisure Solutions Corporation’s digital transformation journey. In the next phases, the company plans to implement advanced modules, including Recruitment, Performance Management, Learning Management, and Compensation & Benefits Management, to further elevate their HR capabilities.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>A Milestone in Innovation</h2>
+                        <p>Playmate Leisure Solutions Corporation’s adoption of digiOffice reflects their commitment to innovation and operational excellence. By automating payroll and simplifying complex HR processes, they are setting a new industry benchmark for digital transformation.</p>
+                        <p>Amaze One congratulates Playmate Leisure Solutions Corporation on this achievement and remains dedicated to supporting their continued success.</p>
+                    </div>
+
+                    <div class="article-footer">
+
+                        <p> Want to revolutionize your HR and payroll processes? Contact Amaze One today to learn more about <strong>digiOffice</strong>  and how it can transform your organization!</p>
+                    </div>
+                </div>
+
+
+                <div class="article-container" id="slide4">
+                    <div class="article-image">
+                        <img src="img/blogs/allpost-6.png" />
+                    </div>
+                    <h1 class="article-title">QuadX Inc. Goes Live with digiOffice, Transforming HR and Payroll Operations</h1>
+                    <p class="article-subtitle">January 18, 2025  — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p>In a bold move toward digital transformation, <span class="article-highlight">QuadX Inc.</span>, a leading innovator in e-commerce logistics and delivery solutions in the Philippines, has successfully gone live with digiOffice’s Core HR, Payroll, Performance Management, and Rewards and Recognition modules. This milestone, part of their implementation journey, marks a significant step in their shift from traditional processes to a fully automated, integrated solution, streamlining HR operations and enhancing employee satisfaction. In addition, QuadX has integrated digiOffice with DocOnChain to meet its e-signature requirements.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>The Shift from a Global HR Platform</h2>
+                        <p>QuadX Inc. made the strategic decision to migrate from a well-known global HR platform due to its limitations, including the absence of a payroll module and its inability to meet the company’s unique and evolving requirements. The switch to digiOffice enables QuadX to address these challenges with a single, unified platform designed to cater to Philippine-specific HR and payroll needs.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>Payroll In-House: A Seamless Transition</h2>
+                        <p>QuadX also transitioned its payroll and payroll processing services from a reputable firm in the Philippines to digiOffice. The move ensures seamless payroll processing, integrated with other HR functions, providing end-to-end automation that eliminates manual tasks and errors. This shift has significantly reduced operational costs while improving accuracy and compliance.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>A Comprehensive HR Solution</h2>
+                        <p>The adoption of digiOffice equips QuadX with a robust suite of tools to manage its workforce more effectively:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Core HR:</strong> Centralized employee data and efficient record management.</li>
+                            <li class="article-list-item"><strong>Payroll:</strong> Automated computation, compliance with government-mandated contributions, and real-time reports tailored to Philippine regulations.</li>
+                            <li class="article-list-item"><strong>Performance Management:</strong> Tools for setting goals, tracking progress, and enhancing employee development.</li>
+                            <li class="article-list-item"><strong>Rewards and Recognition:</strong> Customizable programs to motivate and retain top talent.</li>
+                            <li class="article-list-item"><strong>DocOnChain Integration:</strong> Streamlined document signing, ensuring secure and legally compliant transactions.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>Driving Cost Efficiency and Operational Excellence</h2>
+                        <p>The unified platform has allowed QuadX to streamline processes, improve employee satisfaction, and reduce costs by consolidating HR and payroll systems under one roof. The performance management and rewards modules are also fostering a culture of continuous improvement and recognition within the organization.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>A New Standard for HR Operations</h2>
+                        <p>The successful implementation of digiOffice underscores its growing reputation as the go-to HR and payroll solution for Philippine enterprises. QuadX’s move to digiOffice marks the beginning of a new era for the company, characterized by greater operational efficiency, cost-effectiveness, and employee empowerment.</p>
+                    </div>
+
+                    <div class="article-footer">
+
+                        <p>
+                            For more information on <strong>digiOffice</strong>  and how it can transform your organization’s HR and payroll processes, contact Amaze One today!
+
+                        </p>
+                    </div>
+                </div>
+                <div class="article-container" id="slide5">
+                    <div class="article-image">
+                        <img src="img/blogs/shroff_news.png" />
+                    </div>
+                    <h1 class="article-title">Shroff International Travel Care Goes Live with digiOffice Core HR and Payroll Solutions</h1>
+                    <p class="article-subtitle">February 4, 2025   — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p>In a significant move toward digital transformation, <span class="article-highlight">Shroff International Travel Care</span>, one of the leading travel agencies in the Philippines, has officially gone live with the Core HR and Payroll modules of digiOffice, a comprehensive digital platform designed to streamline human resource and payroll processes for modern organizations.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>The Transition to digiOffice: A Milestone for Shroff</h2>
+                        <p>The transition to digiOffice marks a significant milestone in Shroff’s commitment to improving operational efficiency and enhancing employee experience. The implementation, which was completed in record time, is set to revolutionize how the company manages its workforce by automating key processes such as payroll computation, employee records management, and timekeeping.</p>
+                        <p>Speaking about the successful deployment, [Insert Executive Name], [Designation] at Shroff International Travel Care, shared, “The adoption of digiOffice is a crucial step forward in our journey to becoming a more tech-enabled organization. This system not only ensures compliance with Philippine labor laws and taxation but also allows us to focus on what we do best—providing exceptional travel services to our clients.”</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>Seamless Integration and Compliance</h2>
+                        <p>digiOffice’s Core HR and Payroll modules are tailored to the Philippine context, ensuring compliance with local labor regulations, government-mandated contributions (SSS, PhilHealth, Pag-IBIG), and tax requirements. The system provides real-time reporting, seamless employee self-service, and automated payroll processing, eliminating manual errors and saving significant time.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Empowering Employees through Self-Service</h2>
+                        <p>One of the standout features of digiOffice is its self-service portal, which empowers employees to access their payslips, apply for leave, and update personal details online. This feature has been warmly welcomed by Shroff’s workforce, who now enjoy greater transparency and convenience.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>A Partnership for Success</h2>
+                        <p>The implementation was led by [Insert Implementation Partner Name or Team], who worked closely with Shroff International Travel Care to ensure a smooth transition. With this go-live, Shroff joins a growing list of organizations leveraging digiOffice to future-proof their HR and payroll operations.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Shroff International Travel Care’s Digital Transformation</h2>
+                        <p>“Shroff International Travel Care’s successful go-live demonstrates digiOffice’s ability to adapt to the unique needs of businesses in the Philippines,” said [Insert digiOffice Representative Name], [Designation] at digiOffice. “We are proud to support Shroff in their digital transformation journey and are excited about the positive impact this solution will have on their operations.”</p>
+                        <p>As Shroff International Travel Care embarks on this new chapter, the company is poised to achieve greater operational efficiency, improved employee satisfaction, and seamless compliance—solidifying its position as a leader in the travel industry.</p>
+                    </div>
+
+                    <div class="article-footer">
+
+                        <p>
+                            For more information on <strong>digiOffice</strong> and its HR and payroll solutions, visit <a href="https://digiofficeapp.com/">https://digiofficeapp.com/</a>
+
+
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="article-container" id="slide6">
+
+                    <h1 class="article-title">Bio Lactis Merchandising Inc. Partners with digiOffice for Core HR and Payroll Implementation</h1>
+                    <p class="article-subtitle">February 13, 2025  — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p>In a strategic move to enhance operational efficiency, <span class="article-highlight">Bio Lactis Merchandising Inc.</span>, a trusted name in the distribution of high-quality health and wellness products in the Philippines, has officially signed a deal with digiOffice to implement Core HR and Payroll solutions across their organization. This partnership underscores Bio Lactis’s commitment to streamlining internal operations while ensuring compliance with Philippine labor and payroll standards.</p>
+                    </div>
+
+
+                    <div class="article-section">
+                        <h2>Transforming HR and Payroll Operations</h2>
+                        <p>With the implementation of digiOffice’s Core HR and Payroll modules, Bio Lactis aims to modernize its employee management processes. The platform will enable the company to centralize employee records, automate payroll computation, and simplify compliance with government-mandated contributions such as SSS, PhilHealth, and Pag-IBIG, as well as tax regulations.</p>
+                        <p>The decision to adopt digiOffice comes as part of Bio Lactis’s broader strategy to embrace digital transformation, ensuring operational efficiency and a better employee experience.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Meeting the Needs of a Growing Workforce</h2>
+                        <p>As Bio Lactis continues to expand its operations, the need for a robust and scalable HR and payroll system became apparent. digiOffice’s solutions are designed to address the unique challenges faced by Philippine businesses, making it the ideal choice for Bio Lactis. The platform’s comprehensive features will allow the company to reduce manual errors, save time, and focus on strategic initiatives to support business growth.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Looking Ahead</h2>
+                        <p>The implementation of digiOffice is expected to be completed within the coming months, with the Core HR and Payroll modules set to go live soon after. This move marks a significant milestone in Bio Lactis’s journey toward operational excellence and further solidifies digiOffice’s position as a trusted partner for Philippine enterprises.</p>
+                    </div>
+
+                    <div class="article-footer">
+
+                        <p>
+                            For more information about <strong>digiOffice</strong>, visit  <a href="https://digiofficeapp.com/">https://digiofficeapp.com/</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="article-container" id="slide7">
+
+                    <h1 class="article-title">AmazeOne Announces Upcoming Launch of digiClinic in the Philippines</h1>
+                    <div class="article-image">
+                        <img src="img/blogs/allpost-1.png" />
+                    </div>
+                    <p class="article-subtitle">February 21, 2025  — Manila, Philippines</p>
+                    <div class="article-section">
+                        <p><span class="article-highlight">AmazeOne</span>, a leader in digital transformation solutions, is set to launch <span class="article-highlight">digiClinic</span>, an innovative healthcare management platform, in the Philippines in March 2025. Designed to empower individual doctors, clinics, and healthcare professionals, digiClinic promises to revolutionize the way healthcare providers manage their operations and patient interactions.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>A Comprehensive Solution for Healthcare Professionals</h2>
+                        <p>digiClinic is a feature-rich platform tailored to meet the unique needs of medical professionals in the Philippines. The solution provides tools for appointment scheduling, electronic medical records (EMR) management, electronic prescription, medical certificates and diagnostic requests, personalized drug formulary, HMO payment tracking, billing, and more — all within a single, easy-to-use interface.</p>
+                        <p>With its focus on streamlining day-to-day clinic operations, digiClinic aims to reduce administrative burdens and help doctors focus on what truly matters: providing quality patient care.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>Targeting Micro and Small Healthcare Providers</h2>
+                        <p>The initial launch will focus on empowering individual doctors and smaller clinics, offering an affordable yet powerful solution. To further encourage adoption, digiClinic will include a referral program, allowing users to earn free months of access or discounts by inviting other healthcare providers to join the platform.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Addressing Local Challenges</h2>
+                        <p>The launch of digiClinic reflects AmazeOne’s commitment to addressing the unique challenges of the Philippine healthcare sector. By providing a cost-effective, fully functional solution, digiClinic is set to make healthcare management more efficient and accessible for medical professionals across the country.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>A New Era in Healthcare Management</h2>
+                        <p>As digiClinic prepares to go live, the platform is poised to become a game-changer for the healthcare industry in the Philippines. By combining cutting-edge technology with local insights, AmazeOne is enabling medical professionals to deliver better care while simplifying their operations.</p>
+                    </div>
+
+                    <div class="article-footer">
+
+                        <p>
+                            For more details on <strong>digiClinic</strong> and its upcoming launch, visit  <a href="https://digiclinicapp.com/">https://digiclinicapp.com/</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="article-container" id="slide8">
+
+                    <h1 class="article-title"><strong>digiOffice:</strong> The All-in-One HR Platform Built for All Business Needs</h1>
+                    <p class="article-subtitle">In today’s fast-paced business environment, managing HR processes efficiently is no longer optional—it’s essential. digiOffice is a comprehensive, fully integrated HR platform that empowers businesses with advanced automation, robust compliance features, and a seamless user experience. Designed to handle even the most complex HR challenges, digiOffice has continuously evolved over the past eight years, ensuring that it meets the growing demands of enterprises across industries.</p>
+                    <div class="article-subtitle">
+                        <p>What sets <span class="article-highlight">digiOffice</span> apart? Our team spent over two years perfecting and localizing <span class="article-highlight">Philippine payroll</span>, capturing every intricate use case to ensure compliance with government regulations and seamless execution. Beyond payroll, <span class="article-highlight">digiOffice</span> has been refined through diverse industry implementations, making it the go-to solution for companies of all sizes and structures.</p>
+                    </div>
+                    <div class="article-sub">
+                        <h1>Powerful Core Modules to Streamline HR Operations</h1>
+
+                    </div>
+                    <div class="article-section">
+                        <h2>Core HR</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Centralized employee records:</strong> Customizable fields and access controls for efficient employee data management.</li>
+                            <li class="article-list-item"><strong>Automated employee lifecycle management:</strong> Covers onboarding, employee movements, and exits.</li>
+                            <li class="article-list-item"><strong>New enhancements:</strong> Survey and feedback tools, grievance management, and travel administration for comprehensive HR oversight.</li>
+                        </ul>
+                        <h2>Payroll</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Full automation of payroll:</strong> Payroll processing, deductions, and compliance with BIR, SSS, PhilHealth, and Pag-IBIG.</li>
+                            <li class="article-list-item"><strong>Multi-tier approval workflows:</strong> For payroll adjustments and finalization.</li>
+                            <li class="article-list-item"><strong>Supports varied pay structures:</strong> Includes benefits, bonuses, and deductions.</li>
+                            <li class="article-list-item"><strong>Automated adjustments:</strong> Based on cutoffs and approvals—no manual intervention needed.</li>
+                            <li class="article-list-item"><strong>Ad hoc payroll runs:</strong> Allows emergency adjustments or payouts outside regular cycles.</li>
+                            <li class="article-list-item"><strong>Automates final clearance and final pay:</strong> Includes release of ITR, employment certificates, and certificates of contributions.</li>
+                        </ul>
+                        <h2>Recruitment</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Smart applicant tracking system (ATS):</strong> Automated screening and scoring of applicants.</li>
+                            <li class="article-list-item"><strong>Customizable hiring workflows:</strong> Tailored for different job roles and departments.</li>
+                            <li class="article-list-item"><strong>Candidate portal:</strong> Allows candidates to apply, view application status, complete written assessments, and upload pre-boarding documents.</li>
+                        </ul>
+                        <h2>Performance Management</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Flexible appraisal methodologies:</strong> Supports both Goal-KPI and OKR frameworks for performance evaluations.</li>
+                            <li class="article-list-item"><strong>Coaching and check-ins:</strong> Features designed to foster ongoing employee development.</li>
+                            <li class="article-list-item"><strong>Real-time tracking:</strong> Submission and completion metrics tracked continuously.</li>
+                            <li class="article-list-item"><strong>Succession planning and training assignments:</strong> For leadership development.</li>
+                            <li class="article-list-item"><strong>Major enhancements:</strong> Dynamic forms, appraisal cycle settings, and tracking capabilities for performance milestones.</li>
+                        </ul>
+                        <h2>Learning Management</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Comprehensive e-learning platform:</strong> A system to host courses and training materials.</li>
+                            <li class="article-list-item"><strong>Course creation and progress tracking:</strong> Allows easy management of employee learning journeys.</li>
+                            <li class="article-list-item"><strong>Personalized learning paths:</strong> Tailored based on employee roles and career goals.</li>
+                            <li class="article-list-item"><strong>Assignment of courses:</strong> Includes assessments, schedules, and mandatory refresher courses when necessary.</li>
+                        </ul>
+                    </div>
+                    <div class="article-sub">
+                        <h1>Advanced Add-On Modules for a Comprehensive HR Solution</h1>
+
+                    </div>
+                    <div class="article-section">
+                        <h2>Compensation & Benefits Management</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Salary structure analysis:</strong> Benchmarking against market data to ensure competitive compensation.</li>
+                            <li class="article-list-item"><strong>Budget planning tools:</strong> For merit increases and performance bonuses, helping align with company goals.</li>
+                            <li class="article-list-item"><strong>Automated Performance Factor (PF) and Merit Increase (MI) computation:</strong> Based on ratings, job levels, and pay bands.</li>
+                            <li class="article-list-item"><strong>Approval workflows:</strong> For compensation changes, with automatic salary updates upon effectivity.</li>
+                        </ul>
+
+                        <h2>Rewards & Recognition</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Incentivize employee engagement:</strong> Through a custom rewards system designed to motivate and retain talent.</li>
+                            <li class="article-list-item"><strong>Company awards and Manager-to-employee recognitions:</strong> Plus a points system to track and reward contributions.</li>
+                            <li class="article-list-item"><strong>Peer-to-peer recognition:</strong> Allows employees to recognize each other’s achievements with leaderboard tracking.</li>
+                            <li class="article-list-item"><strong>Integration with performance management:</strong> For achievement-based rewards that align with company goals.</li>
+                        </ul>
+
+                        <h2>More Features to Elevate HR Management</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Employee self-service portal:</strong> For seamless access to personal records and request management.</li>
+                            <li class="article-list-item"><strong>Grievance and dispute resolution workflows:</strong> Promoting workplace harmony and addressing concerns promptly.</li>
+                            <li class="article-list-item"><strong>Travel and expense management:</strong> Making it easy to track reimbursements and expenses.</li>
+                            <li class="article-list-item"><strong>Surveys and feedback tools:</strong> Enabling continuous employee engagement and insights.</li>
+                        </ul>
+
+
+                    </div>
+                    <div class="article-section">
+                        <h3>Continuous Innovation & Growth</h3>
+                        <p>Over the past year, <span class="article-highlight">digiOffice</span> has undergone massive upgrades, enhancing usability, efficiency, and strategic HR functionalities. With a deep understanding of <span class="article-highlight">Philippine business requirements</span>, our platform ensures compliance while adapting to the evolving needs of modern enterprises.</p>
+                        <p>Whether your company is managing thousands of employees, dealing with complex policies, or rapidly expanding, <span class="article-highlight">digiOffice</span> is the HR solution that scales with you.</p>
+                    </div>
+
+
+                    <div class="article-footer">
+                        <h5>Ready to elevate your HR operations?</h5>
+                        <p>
+                            Contact us today for a demo and see how <strong>digiOffice</strong> can transform your workforce management.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="article-container" id="slide9">
+
+                    <h1 class="article-title"><strong>digiOffice Payroll:</strong> Fully Customizable, Fully Localized, Multi-Country, and Compliance-Ready</h1>
+                    <p class="article-subtitle">Payroll processing is a mission-critical function that requires precision, flexibility, and compliance with local and international regulations. digiOffice Payroll is designed to meet the unique needs of businesses by offering a fully customizable, fully localized, multi-country, and compliance-ready payroll solution that adapts to any organization's payroll policies, structures, and regulatory requirements.</p>
+
+                    <div class="article-sub">
+                        <h1>Powerful Core Modules to Streamline HR Operations</h1>
+
+                    </div>
+
+                    <div class="article-section">
+                        <h2>Fully Customizable Payroll Tailored to Your Business</h2>
+                        <p>Every company has different payroll policies, and digiOffice Payroll provides the flexibility to:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Define payroll cycles:</strong> Weekly, bi-weekly, semi-monthly, monthly, or custom schedules to fit your needs.</li>
+                            <li class="article-list-item"><strong>Customize earnings, deductions, and benefits:</strong> Tailor based on company-specific policies.</li>
+                            <li class="article-list-item"><strong>Set up complex payroll rules:</strong> Including bonuses, commissions, overtime, and allowances.</li>
+                            <li class="article-list-item"><strong>Automate tax computations and contributions:</strong> To reduce manual processing errors and ensure compliance.</li>
+                            <li class="article-list-item"><strong>Design approval workflows:</strong> For salary adjustments, bonuses, and other payroll changes.</li>
+                            <li class="article-list-item"><strong>Generate customized payroll reports:</strong> In various formats for audit, compliance, and management review.</li>
+                        </ul>
+                    </div>
+                    <div class="article-section">
+                        <h2>Fully Localized for Seamless Payroll Processing</h2>
+                        <p>digiOffice Payroll has been meticulously localized to meet the specific needs of different industries and regions. Our team has spent over two years perfecting the Philippine payroll system, ensuring compliance with:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>BIR (Bureau of Internal Revenue) tax regulations:</strong> Ensuring proper tax deductions and compliance.</li>
+                            <li class="article-list-item"><strong>SSS, PhilHealth, and Pag-IBIG contributions:</strong> Automatically calculated and deducted in accordance with government regulations.</li>
+                            <li class="article-list-item"><strong>DOLE labor standards:</strong> Includes compliance for holiday pay, night differential, overtime, and more.</li>
+                            <li class="article-list-item"><strong>Automatic compliance with the latest tax tables:</strong> Ensures accurate tax computations and statutory deductions.</li>
+                            <li class="article-list-item"><strong>Pre-configured government report generation:</strong> Including Alphalist, BIR 2316, SSS R3, PhilHealth RF1, and more.</li>
+                        </ul>
+                        <p>This deep localization makes payroll processing accurate, hassle-free, and fully compliant with government mandates.</p>
+                    </div>
+                    <div class="article-section">
+                        <h2>Supports Multi-Country Payroll for Global Businesses</h2>
+                        <p>For businesses with operations across multiple countries, digiOffice Payroll provides a centralized, multi-country payroll system that:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Configures payroll rules, tax structures, and statutory contributions:</strong> Tailored per country to ensure compliance.</li>
+                            <li class="article-list-item"><strong>Handles multi-currency payroll processing:</strong> With real-time exchange rate support for smooth cross-border operations.</li>
+                            <li class="article-list-item"><strong>Ensures compliance:</strong> With each country’s labor and tax laws to avoid legal issues.</li>
+                            <li class="article-list-item"><strong>Generates country-specific reports and government filings:</strong> Tailored for each region to ensure local compliance.</li>
+                            <li class="article-list-item"><strong>Supports seamless payroll disbursement:</strong> Across different banking systems for smooth payment processes.</li>
+                        </ul>
+                        <p>Whether you operate in one country or multiple regions, digiOffice Payroll ensures a consistent, compliant, and efficient payroll process worldwide.</p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2>Compliance-Ready Payroll to Meet All Regulatory Standards</h2>
+                        <p>Ensuring payroll compliance is a top priority for any organization. With digiOffice Payroll, businesses can be confident that all local and international labor laws, tax regulations, and statutory contributions are met. Our system is:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Always up to date:</strong> With the latest government regulations to ensure full compliance.</li>
+                            <li class="article-list-item"><strong>Automated:</strong> For tax computation, contributions, and withholding deductions, reducing manual effort.</li>
+                            <li class="article-list-item"><strong>Equipped with pre-built statutory reports:</strong> For easy submission to authorities, ensuring timely compliance.</li>
+                            <li class="article-list-item"><strong>Seamlessly integrated:</strong> With banking and e-payment platforms for compliance-ready payroll processing.</li>
+                        </ul>
+                        <p>With built-in compliance features, businesses can eliminate the risks of penalties, fines, and payroll disputes.</p>
+                    </div>
+
+
+                    <div class="article-section">
+                        <h2>Expert Payroll Support to Ensure a Smooth Transition</h2>
+                        <p>Transitioning to a new payroll system can be challenging, but with digiOffice Payroll, you don’t have to do it alone. Our team of seasoned payroll professionals ensures:</p>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>End-to-end support:</strong> In payroll setup and configuration, guiding you through every step of the process.</li>
+                            <li class="article-list-item"><strong>Thorough validation:</strong> Of payroll policies, computations, and reports to ensure accuracy and compliance.</li>
+                            <li class="article-list-item"><strong>Hands-on assistance:</strong> With parallel runs and payroll testing, ensuring the system works flawlessly before going live.</li>
+                            <li class="article-list-item"><strong>Training for HR and payroll teams:</strong> To maximize system efficiency and ensure a smooth transition.</li>
+                        </ul>
+                        <p>Our expertise reduces errors, improves accuracy, and simplifies the payroll process, making implementation smooth and worry-free.</p>
+                    </div>
+
+
+                    <div class="article-section">
+                        <h2>Why Choose digiOffice Payroll?</h2>
+                        <ul class="article-list">
+                            <li class="article-list-item"><strong>Fully customizable:</strong> To adapt to any payroll structure, meeting your unique business needs.</li>
+                            <li class="article-list-item"><strong>Fully localized:</strong> For accurate and compliant payroll processing, tailored to your region.</li>
+                            <li class="article-list-item"><strong>Supports multi-country payroll:</strong> Ideal for global businesses with operations across multiple regions.</li>
+                            <li class="article-list-item"><strong>Compliance-ready:</strong> With automated government reporting and tax updates to keep you compliant at all times.</li>
+                            <li class="article-list-item"><strong>Seamless integration:</strong> With banks, financial systems, and HR platforms to streamline operations.</li>
+                            <li class="article-list-item"><strong>Backed by expert payroll professionals:</strong> For a stress-free implementation and ongoing support.</li>
+                        </ul>
+                    </div>
+
+                    <div class="article-footer">
+                        <h5>Transform Your Payroll with digiOffice</h5>
+                        <p>
+                            Whether you need a <strong>localized payroll solution, a multi-country system,</strong> or <strong>
+                                customized payroll workflows
+                            </strong>, digiOffice Payroll delivers <strong>accuracy, compliance, and efficiency </strong>tailored to your business.
+                            
+                        </p>
+                        <p><strong> Schedule a demo today </strong> and see how we can simplify your payroll process!</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-1"></div>
+
+        </div>
+
+ 
         <script>
-            let slideIndex = 0;
-            const slides = document.querySelectorAll('.slide');
+            let currentIndex = 0;
+            const slides = document.querySelectorAll('.carousel .slide');
+            const articles = document.querySelectorAll('.article-container');
+            const dots = document.querySelectorAll('.carousel-dot');
+            const totalSlides = slides.length;
 
-            function moveSlide(n) {
-                slideIndex += n;
-                if (slideIndex >= slides.length) slideIndex = 0;
-                if (slideIndex < 0) slideIndex = slides.length - 1;
-                document.querySelector('.carousel').style.transform = `translateX(-${slideIndex * 100}%)`;
+            function moveSlide(step) {
+                let newIndex = currentIndex + step;
+                if (newIndex < 0) newIndex = totalSlides - 1;
+                if (newIndex >= totalSlides) newIndex = 0;
+                moveSlideTo(newIndex);
             }
-        </script>
 
-       
-       
+            function moveSlideTo(index) {
+                currentIndex = index;
 
-        <div class="blog-container" style="margin-top:30px" id="blog-three">
-            <div class="content-grid">
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">The Journey to Digital Transformation</h2>
-                        <p class="card-description">For years, Playmate Leisure Solutions Corporation faced considerable challenges in managing workforce attendance, overtime (OT), and leave policies—relying on manual processes that were both time-consuming and prone to errors.</p>
-                        <p class="card-description">With a hybrid workforce and diverse rules across multiple affiliates, ensuring compliance and accuracy was an uphill task. Seeking to modernize and simplify their operations, the company partnered with Amaze One to implement digiOffice—a cutting-edge platform designed to automate and unify HR and payroll processes.</p>
-                    </div>
-                </div>
+                document.querySelector('.carousel').style.transform = `translateX(-${currentIndex * 100}%)`;
 
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Major Achievements Post-Implementation</h2>
-                        <p class="card-description">The implementation of digiOffice has already delivered significant improvements across their HR and payroll functions:</p>
-                    </div>
-                    <span class="arrow-icon">
-                        <img src="img/common/arrow-right.svg" alt="Expand">
-                    </span>
-                    <ul class="custom-list">
-                        <li><b>Automated Payroll Processing:</b> digiOffice has eliminated manual payroll calculations, drastically reducing processing time and ensuring error-free, on-time payouts. This has improved employee trust and satisfaction.</li>
-                        <li><b>Seamless Attendance, OT, and Leave Management:</b> The platform automates complex attendance rules, OT computations, and leave approvals, ensuring consistency and compliance across affiliates.</li>
-                        <li><b>Hybrid Workforce Enablement:</b> With digiOffice’s web and mobile apps, employees can access payslips, apply for leaves, and track attendance anytime, anywhere, improving convenience and engagement.</li>
-                        <li><b>Enhanced User Experience:</b> digiOffice’s user-friendly design has streamlined HR operations, promoting quick adoption by employees and HR teams alike.</li>
-                    </ul>
-                </div>
+                articles.forEach(article => article.style.display = 'none');
+                articles[currentIndex].style.display = 'block';
 
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[currentIndex].classList.add('active');
+            }
 
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Looking Ahead</h2>
-                        <p class="card-description">The successful launch of digiOffice’s Core HR and Payroll modules marks just the beginning of Playmate Leisure Solutions Corporation’s digital transformation journey. In the next phases, the company plans to implement advanced modules, including Recruitment, Performance Management, Learning Management, and Compensation & Benefits Management, to further elevate their HR capabilities.</p>
-                    </div>
-                </div>
-
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A Milestone in Innovation</h2>
-                        <p class="card-description">Playmate Leisure Solutions Corporation’s adoption of digiOffice reflects their commitment to innovation and operational excellence. By automating payroll and simplifying complex HR processes, they are setting a new industry benchmark for digital transformation.</p>
-                        <p class="card-description">Amaze One congratulates Playmate Leisure Solutions Corporation on this achievement and remains dedicated to supporting their continued success.</p>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="centered-row">
-                <div class="centered-content">
-                    <label class="styled-label">Want to revolutionize your HR and payroll processes? <a href="reach-us.html" target="_blank">contact Amaze One</a> today to learn more about digiOffice and how it can transform your organization!</label>
-                </div>
-            </div>
-
-        </div>
-        <div class="blog-container" style="margin-top:30px" id="blog-four">
-            <div class="content-grid">
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">The Shift from a Global HR Platform</h2>
-                        <p class="card-description">QuadX Inc. made the strategic decision to migrate from a well-known global HR platform due to its limitations, including the absence of a payroll module and its inability to meet the company’s unique and evolving requirements. The switch to digiOffice enables QuadX to address these challenges with a single, unified platform designed to cater to Philippine-specific HR and payroll needs.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Payroll In-House: A Seamless Transition</h2>
-                        <p class="card-description">QuadX also transitioned its payroll and payroll processing services from a reputable firm in the Philippines to digiOffice. The move ensures seamless payroll processing, integrated with other HR functions, providing end-to-end automation that eliminates manual tasks and errors. This shift has significantly reduced operational costs while improving accuracy and compliance.</p>
-                    </div>
-
-                </div>
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A Comprehensive HR Solution</h2>
-                        <p class="card-description">The adoption of digiOffice equips QuadX with a robust suite of tools to manage its workforce more effectively:</p>
-                    </div>
-                    <span class="arrow-icon">
-                        <img src="img/common/arrow-right.svg" alt="Expand">
-                    </span>
-                    <ul class="custom-list">
-                        <li><b>Core HR:</b> Centralized employee data and efficient record management.</li>
-                        <li><b>Payroll:</b> Automated computation, compliance with government-mandated contributions, and real-time reports tailored to Philippine regulations.</li>
-                        <li><b>Performance Management:</b> Tools for setting goals, tracking progress, and enhancing employee development.</li>
-                        <li><b>Rewards and Recognition:</b> Customizable programs to motivate and retain top talent.</li>
-                        <li><b>DocOnChain Integration:</b> Streamlined document signing, ensuring secure and legally compliant transactions.</li>
-                    </ul>
-                </div>
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Driving Cost Efficiency and Operational Excellence</h2>
-                        <p class="card-description">The unified platform has allowed QuadX to streamline processes, improve employee satisfaction, and reduce costs by consolidating HR and payroll systems under one roof. The performance management and rewards modules are also fostering a culture of continuous improvement and recognition within the organization.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A New Standard for HR Operations</h2>
-                        <p class="card-description">The successful implementation of digiOffice underscores its growing reputation as the go-to HR and payroll solution for Philippine enterprises. QuadX’s move to digiOffice marks the beginning of a new era for the company, characterized by greater operational efficiency, cost-effectiveness, and employee empowerment.</p>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="centered-row">
-                <div class="centered-content">
-                    <label class="styled-label">For more information on digiOffice and how it can transform your organization’s HR and payroll processes, <a href="reach-us.html" target="_blank">contact Amaze One</a> today!</label>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="blog-container" style="margin-top:30px" id="blog-five">
-            <div class="content-grid">
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">The Shift to digiOffice</h2>
-                        <p class="card-description">The transition to digiOffice marks a significant milestone in Shroff’s commitment to improving operational efficiency and enhancing employee experience. The implementation, which was completed in record time, is set to revolutionize how the company manages its workforce by automating key processes such as payroll computation, employee records management, and timekeeping.</p>
-                    </div>
-                </div>
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Executive Statement on Successful Deployment</h2>
-                        <p class="card-description">Speaking about the successful deployment, [Insert Executive Name], [Designation] at Shroff International Travel Care, shared, “The adoption of digiOffice is a crucial step forward in our journey to becoming a more tech-enabled organization. This system not only ensures compliance with Philippine labor laws and taxation but also allows us to focus on what we do best—providing exceptional travel services to our clients.”</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Seamless Integration and Compliance</h2>
-                        <p class="card-description">digiOffice’s Core HR and Payroll modules are tailored to the Philippine context, ensuring compliance with local labor regulations, government-mandated contributions (SSS, PhilHealth, Pag-IBIG), and tax requirements. The system provides real-time reporting, seamless employee self-service, and automated payroll processing, eliminating manual errors and saving significant time.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Empowering Employees through Self-Service</h2>
-                        <p class="card-description">One of the standout features of digiOffice is its self-service portal, which empowers employees to access their payslips, apply for leave, and update personal details online. This feature has been warmly welcomed by Shroff’s workforce, who now enjoy greater transparency and convenience.</p>
-                    </div>
-                </div>
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A Partnership for Success</h2>
-                        <p class="card-description">The implementation was led by [Insert Implementation Partner Name or Team], who worked closely with Shroff International Travel Care to ensure a smooth transition. With this go-live, Shroff joins a growing list of organizations leveraging digiOffice to future-proof their HR and payroll operations.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A Statement from digiOffice</h2>
-                        <p class="card-description">“Shroff International Travel Care’s successful go-live demonstrates digiOffice’s ability to adapt to the unique needs of businesses in the Philippines,” said [Insert digiOffice Representative Name], [Designation] at digiOffice. “We are proud to support Shroff in their digital transformation journey and are excited about the positive impact this solution will have on their operations.”</p>
-                        <p class="card-description">As Shroff International Travel Care embarks on this new chapter, the company is poised to achieve greater operational efficiency, improved employee satisfaction, and seamless compliance—solidifying its position as a leader in the travel industry.</p>
-                    </div>
-                </div>
-
-
-            </div>
-
-
-            <div class="centered-row">
-                <div class="centered-content">
-                    <label class="styled-label">For more information on digiOffice and its HR and payroll solutions, visit <a href="https://digiofficeapp.com/" target="_blank">https://digiofficeapp.com/</a>.</label>
-                </div>
-            </div>
-
-        </div>
-
-
-
-        <div class="blog-container" style="margin-top:30px" id="blog-six">
-            <div class="content-grid">
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Transforming HR and Payroll Operations</h2>
-                        <p class="card-description">With the implementation of digiOffice’s Core HR and Payroll modules, Bio Lactis aims to modernize its employee management processes. The platform will enable the company to centralize employee records, automate payroll computation, and simplify compliance with government-mandated contributions such as SSS, PhilHealth, and Pag-IBIG, as well as tax regulations.</p>
-                        <p class="card-description">The decision to adopt digiOffice comes as part of Bio Lactis’s broader strategy to embrace digital transformation, ensuring operational efficiency and a better employee experience.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Meeting the Needs of a Growing Workforce</h2>
-                        <p class="card-description">As Bio Lactis continues to expand its operations, the need for a robust and scalable HR and payroll system became apparent. digiOffice’s solutions are designed to address the unique challenges faced by Philippine businesses, making it the ideal choice for Bio Lactis. The platform’s comprehensive features will allow the company to reduce manual errors, save time, and focus on strategic initiatives to support business growth.</p>
-                    </div>
-                </div>
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Looking Ahead</h2>
-                        <p class="card-description">The implementation of digiOffice is expected to be completed within the coming months, with the Core HR and Payroll modules set to go live soon after. This move marks a significant milestone in Bio Lactis’s journey toward operational excellence and further solidifies digiOffice’s position as a trusted partner for Philippine enterprises.</p>
-                    </div>
-                </div>
-
-
-            </div>
-
-            <div class="centered-row">
-                <div class="centered-content">
-                    <label class="styled-label">For more information about digiOffice, visit <a href="https://digiOfficeapp.com" target="_blank">https://digiOfficeapp.com</a>.</label>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="blog-container" style="margin-top:30px" id="blog-seven">
-            <div class="content-grid">
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A Comprehensive Solution for Healthcare Professionals</h2>
-                        <p class="card-description">digiClinic is a feature-rich platform tailored to meet the unique needs of medical professionals in the Philippines. The solution provides tools for appointment scheduling, electronic medical records (EMR) management, electronic prescription, medical certificates and diagnostic requests, personalized drug formulary, HMO payment tracking, billing, and more — all within a single, easy-to-use interface.</p>
-                        <p class="card-description">With its focus on streamlining day-to-day clinic operations, digiClinic aims to reduce administrative burdens and help doctors focus on what truly matters: providing quality patient care.</p>
-                    </div>
-                </div>
-
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Targeting Micro and Small Healthcare Providers</h2>
-                        <p class="card-description">The initial launch will focus on empowering individual doctors and smaller clinics, offering an affordable yet powerful solution. To further encourage adoption, digiClinic will include a referral program, allowing users to earn free months of access or discounts by inviting other healthcare providers to join the platform.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">Addressing Local Challenges</h2>
-                        <p class="card-description">The launch of digiClinic reflects AmazeOne’s commitment to addressing the unique challenges of the Philippine healthcare sector. By providing a cost-effective, fully functional solution, digiClinic is set to make healthcare management more efficient and accessible for medical professionals across the country.</p>
-                    </div>
-                </div>
-                <div class="custom-card">
-                    <div class="card-head">
-                        <h2 class="card-title">A New Era in Healthcare Management</h2>
-                        <p class="card-description">As digiClinic prepares to go live, the platform is poised to become a game-changer for the healthcare industry in the Philippines. By combining cutting-edge technology with local insights, AmazeOne is enabling medical professionals to deliver better care while simplifying their operations.</p>
-                    </div>
-                </div>
-
-
-            </div>
-
-            <div class="centered-row">
-                <div class="centered-content">
-                    <label class="styled-label">For more details on digiClinic and its upcoming launch, visit <a href="https://digiclinicapp.com/" target="_blank">https://digiclinicapp.com/</a>.</label>
-                </div>
-            </div>
-
-        </div>
-
-
-        <div class="pagination">
-            <button class="page-btn" data-target="blog-one">1</button>
-            <button class="page-btn" data-target="blog-two">2</button>
-            <button class="page-btn" data-target="blog-three">3</button>
-            <button class="page-btn" data-target="blog-four">4</button>
-            <button class="page-btn" data-target="blog-five">5</button>
-            <button class="page-btn" data-target="blog-six">6</button>
-            <button class="page-btn" data-target="blog-seven">7</button>
-        </div>
-        <script>
-            document.addEventListener("DOMContentLoaded", function () {
-                const defaultElement = document.getElementById('blog-one');
-
-                function activateTarget(targetId) {
-                    const targetElement = document.getElementById(targetId);
-
-                    if (targetElement) {
-                        document.querySelectorAll('.blog-container').forEach(container => {
-                            container.classList.remove('active');
-                            container.style.display = 'none'; // Hide all sections
-                        });
-                        targetElement.classList.add('active');
-                        targetElement.style.display = 'block'; // Show only the clicked one
-                        targetElement.scrollIntoView({ behavior: 'smooth' });
-                    }
-                }
-
-                // Show default by default
-                if (defaultElement) {
-                    defaultElement.style.display = 'block';
-                    defaultElement.classList.add('active');
-                }
-
-                document.querySelectorAll('.page-btn').forEach(button => {
-                    button.addEventListener('click', function () {
-                        const targetId = this.getAttribute('data-target');
-                        activateTarget(targetId);
-                    });
-                });
-
-                document.querySelectorAll('.read-more').forEach(link => {
-                    link.addEventListener('click', function (e) {
-                        e.preventDefault();
-                        const targetId = this.getAttribute('href').substring(1);
-                        activateTarget(targetId);
-                    });
-                });
-            });
-        </script>
-
-
-        <script>
-            document.addEventListener("DOMContentLoaded", function () {
-                document.querySelectorAll(".arrow-icon").forEach(arrow => {
-                    arrow.addEventListener("click", function () {
-                        let content = this.nextElementSibling;
-                        if (content.style.display === "block") {
-                            content.style.display = "none";
-                            this.querySelector("img").style.transform = "rotate(0deg)";
-                        } else {
-                            content.style.display = "block";
-                            content.style.opacity = "1";
-                            this.querySelector("img").style.transform = "rotate(90deg)";
-                        }
-                    });
-                });
+            articles.forEach((article, index) => {
+                article.style.display = index === 0 ? 'block' : 'none';
             });
 
+            dots[currentIndex].classList.add('active');
         </script>
+
+
+
     </main>
     <footer>
         <div class="footer-container">
