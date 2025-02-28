@@ -1243,7 +1243,14 @@
             font-size:12px;
         }
 
-        .mobile-webdigicard img {
+            .mobile-webdigicard-content strong {
+                color: #476D9D;
+            }
+
+            .mobile-webdigicard-content p {
+                color: #6A7682;
+            }
+            .mobile-webdigicard img {
             width: 100%;
             height: 150px;
             object-fit: cover;
@@ -1492,177 +1499,9 @@
                 font-weight: bold;
             }
 
-        .middiv {
-            display: flex;
-            padding: 30px;
-        }
-
-        .containercard {
-            color: white;
-            flex: 1;
-            font-size:20px;
-        }
-
-            .containercard h3 {
-                font-size: 2rem;
-                font-weight: bold;
-            }
-
-
-        .maincontainer {
-            background:linear-gradient(90deg, #6A7DFF 0%,  #3247D5 100%);
-            border-radius: 30px;
-            width: 100%;
-            height: 80vh;
-            margin: 2% auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            overflow: hidden;
-        }
-        .image-container {
-            flex: 1;
-            max-width: 400px;
-            border-radius: 15px !important;
-            overflow: hidden;
-        }
        
 
-            .image-container img {
-                width: 90%;
-                height: auto;
-                object-fit: cover;
-                border-radius: 15px; 
-            }
-
-        @media screen and (max-width: 768px) {
-            .maincontainer {
-                background-color: #2E3C4E;
-                border-radius: 30px;
-                width: 100%;
-                height: 72vh;
-                margin: 2% auto;
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                overflow: hidden;
-                flex-direction: column;
-            }
-
-           
-
-            .image-container {
-                flex: 1;
-                max-width: 350px;
-                border-radius: 15px;
-                overflow: hidden;
-            }
-
-                .image-container img {
-                    width: 100%;
-                    height: 100%;
-                    object-fit: cover;
-                    border-radius: 15px;
-                }
-            .containercard {
-                color: white;
-                flex: 1;
-                margin: 15px;
-            }
-
-                .containercard h3 {
-                    font-size: 2rem;
-                    font-weight: bold;
-                }
-                .containercard label{
-                    font-size:14px
-                }
-            .icon-container {
-                margin-top: -10% !important
-            }
-        }
-
-        .marquee-container {
-            width: 100%;
-            max-width: 250px;
-            height: 70vh;
-            overflow: hidden;
-            /* background-color: #2E3C4E; */
-            /* border-radius: 0px; */
-            /* padding: 10px; */
-            display: flex;
-            justify-content: center;
-            position: relative;
-        }
-
-        .marquee-wrapper {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            position: relative;
-            height: auto;
-        }
-
-        .marquee-content {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            animation: scrollMarquee 10s linear infinite;
-            align-items: center;
-        }
-
-        .marquee-container:hover .marquee-content {
-            animation-play-state: paused;
-        }
-
-        @keyframes scrollMarquee {
-            0% {
-                transform: translateY(0%);
-            }
-
-            100% {
-                transform: translateY(-50%);
-            }
-        }
-
-        .card {
-            display: flex;
-            width: 100%;
-            padding: 10px;
-            border-radius: 12px;
-            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
-            text-align: center;
-            background-color: white;
-            flex-direction: row;
-            justify-content: center;
-            align-items: center;
-            gap: 20px;
-            transition: box-shadow 0.3s ease, transform 0.3s ease;
-        }
-
-            .card:hover {
-                box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
-                transform: translateY(-5px); 
-                cursor:pointer;
-            }
-
-
-            .card img {
-                max-width: 50px;
-                height: auto;
-            }
-
-        .cardbox {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            /* background-color: #2E3C4E; */
-            /* border-radius: 30px; */
-            width: 20%;
-            min-width: 150px;
-            /* padding: 2%; */
-            /* margin: 2%; */
-        }
+       
 
         @media (min-width: 992px) {
             .desktop-margin {
@@ -1676,78 +1515,10 @@
             }
         }
 
+ 
+ 
 
-        @media screen and (max-width: 1024px) {
-          /*  .maincontainer {
-                width: 80%;
-                padding: 20px;
-            }*/
-
-            .cardbox {
-                width: 40%;
-                min-width: 180px;
-            }
-        }
-
-        @media screen and (max-width: 768px) {
-            .middiv {
-                padding: 5px;
-                display: block;
-            }
-        }
-
-        @media screen and (max-width: 768px) {
-            .marquee-container:hover:not(:active) .marquee-content {
-                animation-play-state: paused;
-            }
-
-            .marquee-container {
-                width: 100%;
-                max-width: 250px;
-                height: 40vh;
-                overflow: hidden;
-                /*background-color: #2E3C4E;*/
-                border-radius: 30px;
-                padding: 10px;
-                display: flex;
-                justify-content: center;
-                position: relative;
-            }
-
-            .middiv .row {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .middiv {
-                padding: 5px;
-                display: block;
-            }
-
-         /*   .maincontainer {
-                width: 90%;
-                padding: 15px;
-                text-align: center;
-            }*/
-
-            .containercard img {
-                max-width: 80px;
-            }
-
-            .cardbox {
-                width: 90%;
-                min-width: 160px;
-                margin-left: 20px;
-            }
-
-            .card {
-                flex-direction: row;
-                width: 100%;
-                gap: 40px;
-                display: flex;
-                margin-left: 0px !important;
-            }
-        }
+           
 
         .iconlearn-more {
             width: 50px;
@@ -1757,7 +1528,7 @@
 
             .iconlearn-more:hover {
                 cursor: pointer;
-                transform: translateX(5px); /* Moves the arrow slightly right on hover */
+                transform: translateX(5px); 
             }
 
 
@@ -2263,7 +2034,7 @@
                     </div>
                     <a href="careers.html" class="nav-link">Careers</a>
                     <a href="reach-us.html" class="nav-link">Reach Us</a>
-                    <a href="blogs.html" class="nav-link">Blogs</a>
+                    <a href="news.html" class="nav-link">News</a>
                 </div>
                 <div class="col-lg-1 mt-2">
                     <button class="enquire-now" onclick="window.location.href='reach-us.html'">Inquire Now</button>
@@ -2340,7 +2111,7 @@
 
                     <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="news.html">News</a></li>
                 </ul>
             </div>
 
@@ -2457,171 +2228,7 @@
             </div>
         </div>
 
-
-
-        <div class="middiv">
-            <div class="maincontainer">
-                <div class="image-container">
-                    <img id="descImg" src="img/products/officeimg.svg" alt="digiOffice" />
-                </div>
-                <div class="containercard" id="descriptionBox">
-                    <h3 id="descTitle">digiOffice</h3>
-                    <label class="mt-4" id="descText">
-                        A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform.
-                    </label>
-                    <div class="icon-container">
-                        <a href="https://digiofficeapp.com/" target="_blank" id="link">
-                            <img class="iconlearn-more mt-5 me-5" src="img/common/arrow-right 1.svg" style="width:50px;height:50px">
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="cardbox">
-                <p style="color:black">click here to View Detaills</p>
-                <div class="marquee-container">
-                    <div class="marquee-content">
-                        <div class="card mt-4"
-                             data-title="digiClinic"
-                             data-img="img/products/clinicimg.svg"
-                             data-description=" A smart healthcare platform that simplifies doctor appointment booking and homecare services.Connect with local clinics, nurses, physiotherapists, and midwives effortlessly."
-                             data-link="https://digiclinicapp.com/"
-                             data-bgcolor="linear-gradient(90deg, #aaeabc 0%, #44a6f1 100%)">
-
-                            <img src="img/products/digiClinic.svg" />
-                            <label>digiClinic</label>
-                        </div>
-
-                        <div class="card"
-                             data-title="digiOffice"
-                             data-img="img/products/officeimg.svg"
-                             data-description="A comprehensive HRMS solution designed to streamline payroll, attendance, leave management, and more.Empower your workforce with automation and efficiency, all in one platform."
-                             data-link="https://digiofficeapp.com/"
-                             data-bgcolor="linear-gradient(90deg, #6A7DFF 0%,  #3247D5 100%)">
-
-                            <img src="img/products/digiOffice.svg" />
-                            <label>digiOffice</label>
-                        </div>
-
-                        <div class="card"
-                             data-title="digiFMS"
-                             data-img="img/products/fmsimg.svg"
-                             data-description="Software solution for Property Management companies to manage the facility, tenants, owners, suppliers, inventory,assets and maintenance work orders"
-                             data-link="digifms.html"
-                             data-bgcolor="linear-gradient(90deg,#FF75A1  0%, #73010D 100%)">
-                            <img src="img/products/digiFMS.svg" />
-                            <label>digiFMS</label>
-                        </div>
-
-                        <div class="card"
-                             data-title="digiCMS"
-                             data-img="img/products/cmsimg.svg"
-                             data-description="digiCMS Construction Management Software, digiCMS is a software solution for Real Estate and Construction companies to manage the construction process along with contractor’s management"
-                             data-link="digicms.html"
-                             data-bgcolor="linear-gradient(90deg,#DA1C5C  0%, #72010D 100%)">
-                            <img src="img/products/digiCMS.svg" />
-                            <label>digiCMS</label>
-                        </div>
-                        <div class="card"
-                             data-title="digiCRM"
-                             data-img="img/products/crmimg.svg"
-                             data-description="digiCRM is an all-in-one customer relationship management tool for lead tracking, email campaigns, and customer support.Boost sales and streamline interactions with a seamless CRM experience."
-                             data-link="digicrm.html"
-                             data-bgcolor="linear-gradient(90deg, #0D1C47 0%, #22C8F7 100%)">
-                            <img src="img/products/digiCRM.svg" />
-                            <label>digiCRM</label>
-                        </div>
-                        <div class="card"
-                             data-title="digiHospital"
-                             data-img="img/products/hospitalimg.svg"
-                             data-description="digiHospital is a Platform for patients to book appointments with Doctors working out of nearby hospitals / clinics.digiHospital also helps patients to book for medicines from nearby Pharmacies, book for Lab Test from nearby Diagnostics Centre."
-                             data-link="digihospital.html"
-                             data-bgcolor="linear-gradient(90deg, #22bcde 0%, #176ead 100%)">
-                            <img src="img/products/digiHospital.svg" class="ms-4" />
-                            <label>digiHospital</label>
-                        </div>
-                        <div class="card"
-                             data-title="digiLMS"
-                             data-img="img/products/lmpimg.svg"
-                             data-description="The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process,from training management through online learning platforms."
-                             data-link="digilms.html"
-                             data-bgcolor="linear-gradient(90deg,#ffe0b3  0%,#FF5733 100%)">
-                            <img src="img/products/digiLMP.svg" />
-                            <label>digiLMS</label>
-                        </div>
-                        <div class="card"
-                             data-title="digiPM"
-                             data-img="img/products/pmimg.svg"
-                             data-description="digital Property Management Software for Real Estate companies to digitally market their properties."
-                             data-link="digipm.html"
-                             data-bgcolor="linear-gradient(90deg, #fff 0%, green 100%)">
-                            <img src="img/products/digiPM.svg" />
-                            <label>digiPM</label>
-                        </div>
-                        <div class="card"
-                             data-title="digiSchool"
-                             data-img="img/products/schoolimg.svg"
-                             data-description="digiSchool is a school ERP platform that helps school management manage multiple branches of the school."
-                             data-link="digischool.html"
-                             data-bgcolor="linear-gradient(90deg, #2470b2 0%, #22bcde 100%)">
-                            <img src="img/products/digiSchool.svg" />
-                            <label>digiSchool</label>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-
-        <script>
-            document.addEventListener("DOMContentLoaded", function () {
-                const marqueeContent = document.querySelector(".marquee-content");
-                const marqueeWrapper = document.createElement("div");
-                marqueeWrapper.classList.add("marquee-wrapper");
-                const clone = marqueeContent.cloneNode(true);
-                marqueeWrapper.appendChild(marqueeContent);
-                marqueeWrapper.appendChild(clone);
-
-                // Append the wrapper inside the container
-                document.querySelector(".marquee-container").appendChild(marqueeWrapper);
-            });
-
-
-        </script>
-        <script>
-            document.addEventListener("DOMContentLoaded", function () {
-                const cards = document.querySelectorAll(".card");
-                const mainContainer = document.querySelector(".maincontainer");
-
-                cards.forEach(card => {
-                    card.addEventListener("click", function () {
-                        const title = this.getAttribute("data-title");
-                        const imgSrc = this.getAttribute("data-img");
-                        const description = this.getAttribute("data-description");
-                        const link = this.getAttribute("data-link");
-                        const bgColor = this.getAttribute("data-bgcolor") || "linear-gradient(#fff, #3247D5)";
-
-                        document.getElementById("descTitle").innerText = title;
-                        document.getElementById("descImg").src = imgSrc;
-                        document.getElementById("descText").innerText = description;
-
-                        const linkElement = document.getElementById("link");
-                        linkElement.href = link;
-
-                        // Open only digiClinic and digiOffice links in a new tab
-                        if (link === "https://digiclinicapp.com/" || link === "https://digiofficeapp.com/") {
-                            linkElement.target = "_blank";
-                        } else {
-                            linkElement.removeAttribute("target");
-                        }
-
-                        // Change the main container background color
-                        mainContainer.style.background = bgColor;
-                    });
-                });
-            });
-        </script>
-
+ 
 
         <div class="mobile-webcontainer">
             <div class="mobile-content-container">
@@ -2632,38 +2239,38 @@
                 <div class="mobile-webdigicard" onclick="window.open('https://digiofficeapp.com/', '_blank')">
                     <div class="mobile-webdigicard-content">
                         <img src="img/index/digioffice_story.png" alt="DigiOffice">
-                        <p><strong>digiOffice:</strong><br> New security and UI enhancements are now live!</p>
+                        <p><strong>digiOffice:</strong></p><p> New security and UI enhancements are now live!</p>
                     </div>
                 </div>
 
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/index/office_story.jpg" alt="DigiOffice">
                         <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users.</p>
                     </div>
                 </div>
 
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/index/story_1.jpg" alt="DigiOffice">
                         <p>In 2025, AI and Gen AI will significantly impact companies’ priorities.</p>
                     </div>
                 </div>
 
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/index/digicrm_story.png" alt="DigiOffice">
-                        <p><strong>CRM Trends to Watch in 2025</strong><br> Read the full article on digicrmapp.com.</p>
+                        <p><strong>CRM Trends to Watch in 2025</strong></p><p>Read the full article on digicrmapp.com.</p>
                     </div>
                 </div>
 
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/index/businessman_story.png" alt="DigiOffice">
-                        <p><strong>Electronic Data Capture (EDC):</strong><br> A digital technology revolutionizing data collection.</p>
+                        <p><strong>Electronic Data Capture (EDC):</strong></p><p> A digital technology revolutionizing data collection.</p>
                     </div>
                 </div>
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/blogs/imagesd-07.png" alt="DigiOffice">
                         <p><strong>Why digiOffice Was the Right Fit:</strong></p><p>digiOffice's robust features make it ideal for companies in the Philippines and globally.</p>
@@ -2671,7 +2278,7 @@
                     </div>
                 </div>
 
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/blogs/imagesd-08.png" alt="DigiOffice">
 
@@ -2681,7 +2288,7 @@
                     </div>
                 </div>
 
-                <div class="mobile-webdigicard" onclick="window.location.href='blogs.html'">
+                <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
                     <div class="mobile-webdigicard-content">
                         <img src="img/blogs/imagesd-11.png" alt="DigiOffice">
                         <p><strong>A New Era in Healthcare Management:</strong><br></p><p>digiClinic is set to transform healthcare in the Philippines, improving care and operations.</p>
@@ -2847,7 +2454,7 @@
                 <ul>
                     <li><a href="about-us.html">About Us</a></li>
                     <li><a href="careers.html">Careers</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="news.html">News</a></li>
                 </ul>
             </div>
 
