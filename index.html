@@ -1334,25 +1334,32 @@
             position: relative;
             width: 100%;
         }
-
+        .mobile-content-container{
+            display:flex;
+            justify-content:center;
+        }
         .mobile-carousel-track-container {
             width: 100%;
             overflow: hidden;
+            display: flex;
         }
 
         .mobile-carousel-track {
             display: flex;
             transition: transform 0.5s ease-in-out;
+            width: max-content;
         }
 
         .mobile-webdigicard {
-            flex: 0 0 100%;
+            flex: 0 0 auto;
+            width: 250px;
             background-color: #fff;
             border-radius: 10px;
             box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
             text-align: center;
-            margin: 0 auto;
+            margin: 0 5px;
         }
+
 
             .mobile-webdigicard img {
                 width: 100%;
@@ -2412,7 +2419,7 @@
             }
         </script>
 
-        <div class="mobile-webcontainer">
+        <div class="mobile-webcontainer showinmob">
             <div class="mobile-content-container">
                 <h2 style="font-weight: 700;">Latest <span style="color:green">Stories</span></h2>
             </div>
@@ -2438,6 +2445,43 @@
                                 <p>In 2025, AI and Gen AI will significantly impact companies’ priorities.</p>
                             </div>
                         </div>
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/index/digicrm_story.png" alt="DigiOffice">
+                                <p><strong>CRM Trends to Watch in 2025</strong></p><p>Read the full article on digicrmapp.com.</p>
+                            </div>
+                        </div>
+
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/index/businessman_story.png" alt="DigiOffice">
+                                <p><strong>Electronic Data Capture (EDC):</strong></p><p> A digital technology revolutionizing data collection.</p>
+                            </div>
+                        </div>
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/blogs/imagesd-07.png" alt="DigiOffice">
+                                <p><strong>Why digiOffice Was the Right Fit:</strong></p><p>digiOffice's robust features make it ideal for companies in the Philippines and globally.</p>
+
+                            </div>
+                        </div>
+
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/blogs/imagesd-08.png" alt="DigiOffice">
+
+                                <p><strong>Early Benefits and Impact</strong></p><p>
+                                    Since going live, OrderMo has already begun reaping the benefits of digiOffice:
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/blogs/imagesd-11.png" alt="DigiOffice">
+                                <p><strong>A New Era in Healthcare Management:</strong><br></p><p>digiClinic is set to transform healthcare in the Philippines, improving care and operations.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <button class="carousel-arrow next" onclick="mobilescrollCarousel(1)">&#10095;</button>
@@ -2445,22 +2489,21 @@
         </div>
 
         <script>
-            let currentIndex = 0;
-
             function mobilescrollCarousel(direction) {
                 const track = document.querySelector('.mobile-carousel-track');
                 const cards = document.querySelectorAll('.mobile-webdigicard');
-                const cardWidth = cards[0].offsetWidth + 10; // Add margin offset
+                const cardWidth = cards[0].offsetWidth + 10; // Include margin offset
 
                 currentIndex += direction;
                 if (currentIndex < 0) {
                     currentIndex = 0;
-                } else if (currentIndex >= cards.length) {
+                } else if (currentIndex > cards.length - 1) {
                     currentIndex = cards.length - 1;
                 }
 
                 track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
             }
+
         </script>
         <div class="main-wrapper">
             <div class="text-section">
