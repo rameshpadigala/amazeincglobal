@@ -1178,10 +1178,14 @@
             }
         }
 
-       
 
-      
-        .mobile-webcontainer {
+        .web-content-container {
+            display: flex;
+            margin: 15px;
+            justify-content: center;
+        }
+
+        .web-webcontainer {
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -1192,7 +1196,7 @@
         }
 
 
-        .mobile-webdigicard {
+        .web-webdigicard {
             display: flex;
             flex-direction: column;
             background-color: #fff;
@@ -1210,35 +1214,37 @@
 
        
 
-        .mobile-webdigicard:hover {
+        .web-webdigicard:hover {
             transform: translateY(-3px);
             box-shadow: 3px 6px 10px rgba(0, 0, 0, 0.15);
             cursor: pointer;
         }
 
 
-        .mobile-webdigicard-content {
+        .web-webdigicard-content {
             display: flex;
             flex-direction: column;
             width: 100%;
             font-size:12px;
+            padding:1%;
         }
 
-            .mobile-webdigicard-content strong {
+            .web-webdigicard-content strong {
                 color: #476D9D;
+                font-weight:800;
             }
 
-            .mobile-webdigicard-content p {
+            .web-webdigicard-content p {
                 color: #6A7682;
             }
-            .mobile-webdigicard img {
+            .web-webdigicard img {
             width: 100%;
             height: 150px;
             object-fit: cover;
             border-radius: 10px 10px 0 0;
         }
 
-        .mobile-webdigicard-text {
+        .web-webdigicard-text {
             width: 100%;
             padding: 12px;
             font-size: 14px;
@@ -1249,7 +1255,7 @@
             font-weight: bold;
         }
 
-        .mobile-carousel {
+        .web-carousel {
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1258,19 +1264,19 @@
             overflow: hidden;
         }
 
-        .mobile-carousel-track-container {
+        .web-carousel-track-container {
             width: 100%;
             max-width: 1200px;
             overflow: hidden;
         }
 
-        .mobile-carousel-track {
+        .web-carousel-track {
             display: flex;
             transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1); /* Smoother transition */
         }
 
 
-        .mobile-webdigicard {
+        .web-webdigicard {
             flex: 0 0 calc(20% - 10px);
             margin: 0 5px;
         }
@@ -1290,23 +1296,13 @@
             align-items: center;
         }
 
-
         @media (max-width: 767px) {
-            .mobile-webdigicard {
-                animation: none !important;
-            }
-            .mobile-webcontainer {
-                padding: 10px;
-            }
-            .mobile-webdigicard img {
-                width: 100%;
-                height: 215px;
-                object-fit: cover;
-                border-radius: 10px 10px 0 0;
+            .web-webdigicard {
+                flex: 0 0 100%; /* Makes each card take the full width */
+                display: block;
             }
 
-            
-            .mobile-carousel-track {
+            .web-carousel-track {
                 display: flex;
                 flex-direction: row;
                 flex-wrap: nowrap;
@@ -1314,16 +1310,74 @@
                 transition: transform 0.5s ease-in-out;
                 overflow: hidden;
             }
-
-            .mobile-webdigicard {
-                flex: 0 0 calc(100% / 5);
-                display: block;
+            .carousel-control{
+                padding: 15px;
             }
         }
 
-       
 
 
+        .mobile-webcontainer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 100%;
+            margin: auto;
+            padding: 15px;
+            gap: 20px;
+        }
+
+        .mobile-carousel {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            width: 100%;
+        }
+
+        .mobile-carousel-track-container {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .mobile-carousel-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .mobile-webdigicard {
+            flex: 0 0 100%;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin: 0 auto;
+        }
+
+            .mobile-webdigicard img {
+                width: 100%;
+                height: 150px;
+                object-fit: cover;
+                border-radius: 10px 10px 0 0;
+            }
+
+        .mobile-webdigicard-content {
+            padding: 10px;
+        }
+
+        .carousel-arrow {
+            background: none;
+            border: 2px solid black;
+            color: black;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            font-size: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
         .grid-card {
             width: 75%;
             height: auto;
@@ -1944,12 +1998,17 @@
         }
 
         .read-more-mobile {
+            margin-top: 20px;
+            display: flex;
+            width: 75%;
+            /* text-align: center; */
             text-decoration: none;
             color: #336699;
             background: white;
             padding: 8px 20px;
             border-radius: 25px;
             font-weight: bold;
+            justify-content: center;
         }
 
 
@@ -2126,71 +2185,71 @@
 
 
     <main style="margin-top:70px">
-      <div class="row">
-          <div class="col-1"></div>
-          <div class="col-10">
-              <div class="carousel-container showinweb">
+        <div class="row">
+            <div class="col-1"></div>
+            <div class="col-10">
+                <div class="carousel-container showinweb">
 
-                  <div class="carousel">
-                      <div class="slide" id="one" style="background-image: url('img/index/digioffice_carousel.png'); background-size: cover; background-position: center;">
-                          <div class="content-box">
-                              <div class="title">The Future of HR is Here!</div>
-                              <div class="description">
-                                  <p>
-                                      <strong>One powerful platform</strong> to manage your workforce <strong>end-to-end</strong>—from hiring to retirement.
-                                      <strong>digiOffice</strong> makes HR seamless, efficient, and hassle-free!
-                                  </p>
-                              </div>
-                              <a href="https://digiofficeapp.com/" class="read-more">Inquire Now</a>
-                          </div>
-                      </div>
-                      <div class="slide" id="two" style="background-image: url('img/index/digicrm_carousel.png'); background-size: cover; background-position: center;">
-                          <div class="content-box">
-                              <div class="title">
-                                  Supercharge Your Sales with digiCRM!
-                              </div>
-                              <div class="description">
-                                  <p>  Close deals faster with an <strong>AI-powered, all-in-one CRM </strong>designed for growing businesses. Customize digiCRM to fit your business needs—whether you’re a startup, SME, or enterprise.</p>
-                              </div>
-                              <a href="digicrm.html" class="read-more" style="margin-top:30%;background-color:#14C4FF;color:white">Grow with us</a>
-                          </div>
-                      </div>
+                    <div class="carousel">
+                        <div class="slide" id="one" style="background-image: url('img/index/digioffice_carousel.png'); background-size: cover; background-position: center;">
+                            <div class="content-box">
+                                <div class="title">The Future of HR is Here!</div>
+                                <div class="description">
+                                    <p>
+                                        <strong>One powerful platform</strong> to manage your workforce <strong>end-to-end</strong>—from hiring to retirement.
+                                        <strong>digiOffice</strong> makes HR seamless, efficient, and hassle-free!
+                                    </p>
+                                </div>
+                                <a href="https://digiofficeapp.com/" class="read-more">Inquire Now</a>
+                            </div>
+                        </div>
+                        <div class="slide" id="two" style="background-image: url('img/index/digicrm_carousel.png'); background-size: cover; background-position: center;">
+                            <div class="content-box">
+                                <div class="title">
+                                    Supercharge Your Sales with digiCRM!
+                                </div>
+                                <div class="description">
+                                    <p>  Close deals faster with an <strong>AI-powered, all-in-one CRM </strong>designed for growing businesses. Customize digiCRM to fit your business needs—whether you’re a startup, SME, or enterprise.</p>
+                                </div>
+                                <a href="digicrm.html" class="read-more" style="margin-top:30%;background-color:#14C4FF;color:white">Grow with us</a>
+                            </div>
+                        </div>
 
-                      <div class="slide" id="three" style="background-image: url('img/index/digiCMS_carousel.png'); background-size: cover; background-position: center;">
-                          <div class="content-box">
-                              <div class="title" style="width:150%">Build Smarter with digiCMS – Your All-in-One Construction Management Platform!</div>
-                              <div class="description">
-                                  <p>Take control of your construction projects with <strong>digiCMS</strong>, the complete and <strong>cost-effective</strong> solution for seamless project management.</p>
-                                  <p>
-                                      <strong>
-                                          Digitize Your Construction Projects Today!
-                                      </strong>
-                                  </p>
-                              </div>
-                              <a href="digicms.html" class="read-more" style="color: #72010d">
-                                  Get Started
-                              </a>
-                          </div>
-                      </div>
+                        <div class="slide" id="three" style="background-image: url('img/index/digiCMS_carousel.svg'); background-size: cover; background-position: center;">
+                            <div class="content-box">
+                                <div class="title" style="width:150%">Build Smarter with digiCMS – Your All-in-One Construction Management Platform!</div>
+                                <div class="description">
+                                    <p>Take control of your construction projects with <strong>digiCMS</strong>, the complete and <strong>cost-effective</strong> solution for seamless project management.</p>
+                                    <p>
+                                        <strong>
+                                            Digitize Your Construction Projects Today!
+                                        </strong>
+                                    </p>
+                                </div>
+                                <a href="digicms.html" class="read-more" style="color: #72010d">
+                                    Get Started
+                                </a>
+                            </div>
+                        </div>
 
-                      <div class="slide" id="four" style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover; background-position: center; justify-content: flex-end">
-                          <div class="content-box">
-                              <div class="title" style="color: #4285F4; margin-top: 17px !important;margin-bottom:0px">Try digiClinic for FREE!<br>Limited-Time Offer!</div>
-                              <div class="description">
-                                  <p style="color: #4285F4"> Get <strong>1 MONTH FREE</strong> and experience the <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare professionals!</p>
-                                  <p style="color: #4285F4">
-                                      <strong>Promo Rate:</strong> As low as <strong>₱750/month</strong> or <strong>₱8,100/year</strong><br>
-                                      <strong> Register today and simplify your practice!</strong>
-                                  </p>
-                              </div>
-                              <a href="https://digiclinicapp.com/" class="read-more" style="background-color: #4285F4;color:white">Register Here</a>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-          <div class="col-1"></div>
-      </div>
+                        <div class="slide" id="four" style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover; background-position: center; justify-content: flex-end">
+                            <div class="content-box">
+                                <div class="title" style="color: #4285F4; margin-top: 17px !important;margin-bottom:0px">Try digiClinic for FREE!<br>Limited-Time Offer!</div>
+                                <div class="description">
+                                    <p style="color: #4285F4"> Get <strong>1 MONTH FREE</strong> and experience the <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare professionals!</p>
+                                    <p style="color: #4285F4">
+                                        <strong>Promo Rate:</strong> As low as <strong>₱750/month</strong> or <strong>₱8,100/year</strong><br>
+                                        <strong> Register today and simplify your practice!</strong>
+                                    </p>
+                                </div>
+                                <a href="https://digiclinicapp.com/" class="read-more" style="background-color: #4285F4;color:white">Register Here</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-1"></div>
+        </div>
 
         <div class="carousel-container mobile-view showinmob">
             <div class="carousel">
@@ -2233,73 +2292,99 @@
             </div>
         </div>
 
- 
 
-        <div class="mobile-webcontainer">
-            <div class="mobile-content-container">
+
+        <div class="web-webcontainer showinweb">
+            <div class="web-content-container">
                 <h2 style="font-weight: 700;">Latest <span style="color:green">Stories</span></h2>
 
             </div>
-            <div class="mobile-carousel">
+            <div class="web-carousel">
                 <button class="carousel-control prev" onclick="scrollCarousel(-1)">&#10094;</button>
-                <div class="mobile-carousel-track-container">
-                    <div class="mobile-carousel-track">
-                        <div class="mobile-webdigicard" onclick="window.open('https://digiofficeapp.com/', '_blank')">
-                            <div class="mobile-webdigicard-content">
+                <div class="web-carousel-track-container">
+                    <div class="web-carousel-track">
+                        <div class="web-webdigicard" onclick="window.open('https://digiofficeapp.com/', '_blank')">
+                            <div class="web-webdigicard-content">
                                 <img src="img/index/digioffice_story.png" alt="DigiOffice">
-                                <p><strong>digiOffice:</strong></p><p> New security and UI enhancements are now live!</p>
+                                <div class="mt-3">
+                                    <p><strong>digiOffice</strong></p><p> Experience the latest in security and seamless design-our new security and UI enhancements are now live!</p>
+
+                                </div>
                             </div>
                         </div>
 
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/index/office_story.jpg" alt="DigiOffice">
-                                <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users.</p>
+                                <div class="mt-3">
+                                    <p>We're excited to welcome our newest digiOffice users-<strong>QuadX Inc.</strong> and <strong>Playmate!</strong>  Thrilled to have you on board!</p>
+
+                                </div>
                             </div>
                         </div>
 
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/index/story_1.jpg" alt="DigiOffice">
-                                <p>In 2025, AI and Gen AI will significantly impact companies’ priorities.</p>
+                                <div class="mt-3">
+                                    <p>In 2025, Al and Generative Al will redefine business priorities and reshape the future of companies, driving innovation and smarter decision-making.</p>
+
+                                </div>
                             </div>
                         </div>
 
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='https://digicrmapp.com/'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/index/digicrm_story.png" alt="DigiOffice">
-                                <p><strong>CRM Trends to Watch in 2025</strong></p><p>Read the full article on digicrmapp.com.</p>
+                                <div class="mt-3">
+                                    <p>
+                                        Top CRM Trends to Watch in
+                                        2025!
+                                        Stay ahead of the curve-read the full article now at <strong>digicrmapp.com</strong>.
+                                    </p>
+                                </div>
                             </div>
                         </div>
 
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/index/businessman_story.png" alt="DigiOffice">
-                                <p><strong>Electronic Data Capture (EDC):</strong></p><p> A digital technology revolutionizing data collection.</p>
+                                <div class="mt-3">
+                                    <p>
+                                        Cutting-Edge Digital Technology for seamless, accurate, and efficient data collection-powered by EDC (Electronic Data Capture)
+                                    </p>
+                                </div>
                             </div>
                         </div>
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/blogs/imagesd-07.png" alt="DigiOffice">
-                                <p><strong>Why digiOffice Was the Right Fit:</strong></p><p>digiOffice's robust features make it ideal for companies in the Philippines and globally.</p>
+                                <div class="mt-3">
+                                    <p><strong>Why digiOffice Was the Right Fit:</strong></p><p>digiOffice's robust features make it ideal for companies in the Philippines and globally.</p>
 
+                                </div>
                             </div>
                         </div>
 
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/blogs/imagesd-08.png" alt="DigiOffice">
 
-                                <p><strong>Early Benefits and Impact</strong></p><p>
-                                    Since going live, OrderMo has already begun reaping the benefits of digiOffice:
-                                </p>
+                                <div class="mt-3">
+                                    <p><strong>Early Benefits and Impact</strong></p><p>
+                                        Since going live, OrderMo has already begun reaping the benefits of digiOffice:
+                                    </p>
+                                </div>
                             </div>
                         </div>
 
-                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
-                            <div class="mobile-webdigicard-content">
+                        <div class="web-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="web-webdigicard-content">
                                 <img src="img/blogs/imagesd-11.png" alt="DigiOffice">
-                                <p><strong>A New Era in Healthcare Management:</strong><br></p><p>digiClinic is set to transform healthcare in the Philippines, improving care and operations.</p>
+                                <div class="mt-3">
+                                    <p><strong>A New Era in Healthcare Management:</strong><br></p><p>digiClinic is set to transform healthcare in the Philippines, improving care and operations.</p>
+
+                                </div>
                             </div>
                         </div>
 
@@ -2312,23 +2397,71 @@
         </div>
         <script>
             let currentIndex = 0;
-            const totalCards = document.querySelectorAll('.mobile-webdigicard').length;
+            const totalCards = document.querySelectorAll('.web-webdigicard').length;
             const visibleCards = 5;
 
             function scrollCarousel(direction) {
-                const track = document.querySelector('.mobile-carousel-track');
+                const track = document.querySelector('.web-carousel-track');
                 currentIndex += direction * visibleCards;
 
                 if (currentIndex < 0) currentIndex = 0;
                 if (currentIndex >= totalCards - visibleCards) currentIndex = totalCards - visibleCards;
 
-                const cardWidth = document.querySelector('.mobile-webdigicard').offsetWidth + 10;
+                const cardWidth = document.querySelector('.web-webdigicard').offsetWidth + 10;
                 track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
             }
         </script>
 
+        <div class="mobile-webcontainer">
+            <div class="mobile-content-container">
+                <h2 style="font-weight: 700;">Latest <span style="color:green">Stories</span></h2>
+            </div>
+            <div class="mobile-carousel">
+                <button class="carousel-arrow prev" onclick="mobilescrollCarousel(-1)">&#10094;</button>
+                <div class="mobile-carousel-track-container">
+                    <div class="mobile-carousel-track">
+                        <div class="mobile-webdigicard" onclick="window.open('https://digiofficeapp.com/', '_blank')">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/index/digioffice_story.png" alt="DigiOffice">
+                                <p><strong>digiOffice:</strong></p><p> New security and UI enhancements are now live!</p>
+                            </div>
+                        </div>
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/index/office_story.jpg" alt="DigiOffice">
+                                <p>We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users.</p>
+                            </div>
+                        </div>
+                        <div class="mobile-webdigicard" onclick="window.location.href='news.html'">
+                            <div class="mobile-webdigicard-content">
+                                <img src="img/index/story_1.jpg" alt="DigiOffice">
+                                <p>In 2025, AI and Gen AI will significantly impact companies’ priorities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-arrow next" onclick="mobilescrollCarousel(1)">&#10095;</button>
+            </div>
+        </div>
 
+        <script>
+            let currentIndex = 0;
 
+            function mobilescrollCarousel(direction) {
+                const track = document.querySelector('.mobile-carousel-track');
+                const cards = document.querySelectorAll('.mobile-webdigicard');
+                const cardWidth = cards[0].offsetWidth + 10; // Add margin offset
+
+                currentIndex += direction;
+                if (currentIndex < 0) {
+                    currentIndex = 0;
+                } else if (currentIndex >= cards.length) {
+                    currentIndex = cards.length - 1;
+                }
+
+                track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+            }
+        </script>
         <div class="main-wrapper">
             <div class="text-section">
                 <label style="color: #000; font-size: 30px; "><b>Service Catalog</b></label>
@@ -2383,12 +2516,12 @@
                             <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
                         </button>
                     </div>
-                </div>       
+                </div>
                 <p class="frame-description">Where the Magic happens Steering brands, we're the navigators of reach, the architects of online presence, and the alchemists of ROI.</p>
 
                 <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
-        <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
-    </div>-->
+                <a class="framelink" href="digital-marketing.html">Learn More<img src="img/icons/Icon Right.svg"></a>
+            </div>-->
 
 
             </div>
@@ -2398,18 +2531,18 @@
                 <div class="row mt-2">
                     <div class="col-lg-10" style="text-align:right">
                         <h6 class="frame-section">Search Engine Optimization</h6>
-                    </div>       
+                    </div>
                     <div class="col-lg-2">
                         <button class="digicardbutton" onclick="window.location.href='seo-services.html'">
                             <img class="cardbtmimg" src="img/icons/Icon Right.svg" alt="Arrow">
                         </button>
                     </div>
                 </div>
-                    <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
+                <p class="frame-description">Elevate your online presence with keyword research, website optimization, competitor analysis, backlink generation, and strategic directory listing.</p>
 
 
 
-                </div>
+            </div>
 
             <div class="col-3 frame-card">
                 <img src="img/index/amazekitframe.png" class="frame-icon" />
