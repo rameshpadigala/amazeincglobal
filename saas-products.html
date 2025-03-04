@@ -28,7 +28,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
           rel="stylesheet">
-
     <style>
 
         body {
@@ -38,6 +37,24 @@
         main {
             overflow-x: hidden !important;
         }
+
+        .nav-link {
+            color: black;
+            text-decoration: none;
+            padding: 1px 15px;
+            transition: 0.3s;
+        }
+
+            .nav-link:hover {
+                color: #ff6600 !important;
+                font-weight: bold;
+            }
+
+            .nav-link.active {
+                color: #ff6600 !important;
+                font-weight: bold;
+                border-bottom: 3px solid #ff6600;
+            }
 
         .container {
             padding: 20px;
@@ -208,17 +225,14 @@
             background-color: #2E3C4E;
             border-radius: 30px;
             width: 20%;
-            min-width: 200px;
+            min-width: 150px;
             padding: 2%;
             margin: 2%;
         }
 
         @media (min-width: 992px) {
             .desktop-margin {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: center;
+                margin-top: 8rem !important;
             }
         }
 
@@ -238,6 +252,13 @@
             .cardbox {
                 width: 40%;
                 min-width: 180px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .middiv {
+                padding: 5px;
+                display: block;
             }
         }
 
@@ -498,6 +519,139 @@
                     background-color: #e0e0e0;
                 }
 
+        #Products-menu, #Services-menu {
+            width: 100%;
+            padding: 0;
+            list-style: none;
+            background-color: #f8f8f8;
+        }
+
+            #Products-menu li, #Services-menu li {
+                padding: 10px;
+                text-align: left;
+            }
+
+            #Products-menu a, #Services-menu a {
+                display: block;
+                padding: 10px;
+                color: #333;
+                text-decoration: none;
+            }
+
+
+
+            #Products-menu li {
+                position: relative;
+                padding-left: 30px; /* Space for the icon */
+                list-style: none;
+            }
+
+                #Products-menu li:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 20px; /* Adjust size as needed */
+                    height: 20px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                }
+
+            #Products-menu .one:after {
+                background-image: url("img/products/ic-digiOffice.svg");
+            }
+
+            #Products-menu .two:after {
+                background-image: url("img/products/ic-digiClinic.svg");
+            }
+
+            #Products-menu .three:after {
+                background-image: url("img/products/ic-digiCMS.svg");
+            }
+
+            #Products-menu .four:after {
+                background-image: url("img/products/ic-digiHospital.svg");
+            }
+
+            #Products-menu .five:after {
+                background-image: url("img/products/ic-digiPM.svg");
+            }
+
+            #Products-menu .six:after {
+                background-image: url("img/products/ic-digiLMP.svg");
+            }
+
+            #Products-menu .seven:after {
+                background-image: url("img/products/ic-digiCRM.svg");
+            }
+
+            #Products-menu .eight:after {
+                background-image: url("img/products/ic-digiSchool.svg");
+            }
+
+            #Products-menu .nine:after {
+                background-image: url("img/products/ic-digiFMS.svg");
+            }
+
+            #Services-menu li {
+                position: relative;
+                padding-left: 30px;
+                list-style: none;
+            }
+
+                #Services-menu li:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 20px;
+                    height: 20px;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                }
+
+            #Services-menu .one:after {
+                background-image: url("img/services/mobApp.svg");
+            }
+
+            #Services-menu .two:after {
+                background-image: url("img/services/amazeKit.svg");
+            }
+
+            #Services-menu .three:after {
+                background-image: url("img/services/webApp.svg");
+            }
+
+            #Services-menu .four:after {
+                background-image: url("img/services/apptesting.svg");
+            }
+
+            #Services-menu .five:after {
+                background-image: url("img/services/digitalMarket.svg");
+            }
+
+            #Services-menu .six:after {
+                background-image: url("img/services/seo.svg");
+            }
+
+            #Services-menu .seven:after {
+                background-image: url("img/services/smo.svg");
+            }
+
+            #Services-menu .eight:after {
+                background-image: url("img/services/smm.svg");
+            }
+
+            #Services-menu .nine:after {
+                background-image: url("img/services/aso.svg");
+            }
+
+            #Services-menu .ten:after {
+                background-image: url("img/services/ecommerce.svg");
+            }
+
         .dropdown-item:active,
         .dropdown-item:focus {
             background-color: #d3d3d3;
@@ -566,24 +720,6 @@
                     color: #000;
                     transition: color 0.3s;
                 }
-
-        .nav-link {
-            color: black;
-            text-decoration: none;
-            padding: 1px 15px;
-            transition: 0.3s;
-        }
-
-            .nav-link.active {
-                color: #ff6600;
-                font-weight: bold;
-                border-bottom: 3px solid #ff6600;
-            }
-
-            .nav-link:hover {
-                color: #ff6600;
-                font-weight: bold;
-            }
 
         .enquire-now {
             background: #336699;
@@ -721,21 +857,39 @@
         @media (max-width: 768px) {
             .footer-container {
                 display: flex;
-                flex-direction: column;
-                justify-content: center;
+                flex-wrap: wrap;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: flex-start;
             }
 
             .footer-links {
-                width: 100%;
+                flex: 1 1 45%;
+                min-width: 150px;
+            }
+
+            .footer-logo {
+                flex: 1 1 100%;
+                margin-bottom: 20px;
             }
 
             .footer-bottom {
-                flex-direction: column;
+                flex-direction: row;
                 gap: 10px;
             }
 
-            .footer-links {
-                flex: 0 0 auto;
+            .footer-products ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: flex-start;
+                align-items: flex-start;
+            }
+
+            .footer-products li {
+                flex: 1 1 45%;
+                min-width: 150px;
+                list-style: none;
             }
         }
 
@@ -886,7 +1040,7 @@
                                                     <img src="img/products/ic-digiLMP.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digilmp.html">digiLMS</a></h4>
+                                                    <h4><a href="digilms.html">digiLMS</a></h4>
                                                     <label>Learning Management System</label>
                                                 </div>
                                             </div>
@@ -941,7 +1095,7 @@
                                                     <img src="img/services/mob app dev.svg" />
                                                 </div>
                                                 <div class="col-lg-11 mb-4">
-                                                    <h4><a href="mobile-app-development-usa.html">Mobile App Development </a></h4>
+                                                    <h4><a href="mobile-app-development.html">Mobile App Development </a></h4>
                                                     <label style=" margin-left: 10px; ">Transform Your Ideas into Powerful Mobile Apps with Our Expert Development Services</label>
                                                 </div>
                                             </div>
@@ -950,7 +1104,7 @@
                                                     <img src="img/services/web app.svg" />
                                                 </div>
                                                 <div class="col-lg-11 mb-4">
-                                                    <h4> <a href="web-app-development-usa.html">Web App Development </a></h4>
+                                                    <h4> <a href="web-app-development.html">Web App Development </a></h4>
                                                     <label style=" margin-left: 10px; ">Unlock the Full Potential of Web Technology with Our Cutting-Edge Web App Development</label>
                                                 </div>
                                             </div>
@@ -982,9 +1136,9 @@
                                                     <img src="img/services/digital marketing.svg" />
                                                 </div>
                                                 <div class="col-lg-10">
-                                                    <h4><a href="digital-marketing-usa.html">digital Marketing</a></h4>
+                                                    <h4><a href="digital-marketing.html">digital Marketing</a></h4>
                                                     <ul class="listmenu">
-                                                        <li><a style="font-size:16px" href="seo-services-usa.html">SEO</a></li>
+                                                        <li><a style="font-size:16px" href="seo-services.html">SEO</a></li>
                                                         <li><a style="font-size:16px" href="social-media-marketing.html">SMM</a></li>
                                                         <li><a style="font-size:16px" href="social-media-optimization.html">SMO</a></li>
                                                         <li><a style="font-size:16px" href="app-store-optimization.html">ASO</a></li>
@@ -1000,11 +1154,11 @@
                         </div>
                     </div>
                     <a href="careers.html" class="nav-link">Careers</a>
-                    <a href="reach-us.html" class="nav-link">Reach us</a>
-                    <a href="blogs.html" class="nav-link">Blogs</a>
+                    <a href="reach-us.html" class="nav-link">Reach Us</a>
+                    <a href="news.html" class="nav-link">News</a>
                 </div>
                 <div class="col-lg-1 mt-2">
-                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire now</button>
+                    <button class="enquire-now" onclick="window.location.href='reach-us.html'">Enquire Now</button>
                 </div>
             </div>
         </div>
@@ -1046,7 +1200,7 @@
                             <li><a href="digischool.html">digiSchool</a></li>
                             <li><a href="digihospital.html">digiHospital</a></li>
                             <li><a href="digiclinic.html">digiClinic</a></li>
-                            <li><a href="digilmp.html">digiLMS</a></li>
+                            <li><a href="digilms.html">digiLMS</a></li>
                             <li><a href="digicrm.html">digiCRM</a></li>
                         </ul>
                     </li>
@@ -1062,12 +1216,12 @@
 
                         </div>
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
-                            <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                            <li><a href="mobile-app-development.html">Mobile App Development</a></li>
                             <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
-                            <li><a href="web-app-development-usa.html">Web App Development</a></li>
+                            <li><a href="web-app-development.html">Web App Development</a></li>
                             <li><a href="application-testing.html">Application Testing</a></li>
-                            <li><a href="digital-marketing-usa.html">digital Marketing</a></li>
-                            <li><a href="seo-services-usa.html">SEO</a></li>
+                            <li><a href="digital-marketing.html">digital Marketing</a></li>
+                            <li><a href="seo-services.html">SEO</a></li>
                             <li><a href="social-media-optimization.html">SMO</a></li>
                             <li><a href="social-media-marketing.html">SMM</a></li>
                             <li><a href="app-store-optimization.html">ASO</a></li>
@@ -1077,7 +1231,7 @@
 
                     <li><a href="careers.html">Careers</a></li>
                     <li><a href="reach-us.html">Reach Us</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="news.html">News</a></li>
                 </ul>
             </div>
 
@@ -1109,7 +1263,7 @@
         }
 
     </script>
-    <main>
+    <main style="margin-top: 50px;">
         <div class="container-fluid">
             <div class="row" style=" background: linear-gradient(to bottom right,#fff,#f9fdd7);">
                 <div class="col-lg-1"></div>
@@ -1200,7 +1354,7 @@
                              data-title="digiLMS"
                              data-img="img/products/lmpimg.svg"
                              data-description="The digiLMS platform is for colleges, companies, & educational institutes that streamlines the entire learning process,from training management through online learning platforms."
-                             data-link="digilmp.html">
+                             data-link="digilms.html">
                             <img src="img/products/digiLMP.svg" />
                             <label>digiLMS</label>
                         </div>
@@ -1229,7 +1383,7 @@
             <h2>Help Business Grow Faster than Ever</h2>
             <div class="stats-container mt-5">
                 <div class="stat-box">
-                    <h2>9</h2>
+                    <h2>10</h2>
                     <span><img src="img/about-us/rocket_launch.png"> <label>Years in <br /> Business</label></span>
                 </div>
                 <div class="stat-box">
@@ -1250,22 +1404,20 @@
                 </div>
             </div>
         </div>
-        <div class="row align-items-center" style="background-color: #2c3e50;padding: 20px 0;">
-            <div class="row w-100">
-                <div class="col-12 col-lg-5">
-                    <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style="max-height: 100%; object-fit: contain;" />
-                </div>
-                <div class="col-12 col-lg-7 text-center text-lg-left desktop-margin">
-                    <p style="color:#fff">CONNECT WITH US</p>
-                    <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
-                    <label class="mt-2" style="color:#fff">
-                        Book a personalized demo to see how Amaze One provides the visibility
-                        you need to set the right goals - and the tools you need.
-                    </label><br />
-                    <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
-                        <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
-                    </button>
-                </div>
+        <div class="row align-items-center" style="background-color: #2c3e50; display: flex; align-items: center;">
+            <div class="col-12 col-lg-5 mt-0">
+                <img src="img/products/products2.png" class="img-fluid" alt="Product Image" style=" margin-top: -6%;" />
+            </div>
+            <div class="col-12 col-lg-7 text-center text-lg-left">
+                <p style="color:#fff">CONNECT WITH US</p>
+                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <label class="mt-2" style="color:#fff">
+                    Book a personalized demo to see how Amaze One provides the visibility <br />
+                    you need to set the right goals - and the tools you need.
+                </label><br />
+                <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
+                    <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
+                </button>
             </div>
         </div>
     </main>
@@ -1273,7 +1425,7 @@
         <div class="footer-container">
             <div class="footer-logo">
                 <img src="img/common/logo.png" alt="Amaze One Logo">
-                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+                <p>Amaze One is a global leader in IT services, empowering enterprises worldwide to thrive in the digital landscape. Your business has a purpose—we provide the technology to drive it forward.</p>
             </div>
 
             <div class="footer-links">
@@ -1281,39 +1433,40 @@
                 <ul>
                     <li><a href="about-us.html">About Us</a></li>
                     <li><a href="careers.html">Careers</a></li>
-                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="news.html">News</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h3>Popular Services</h3>
                 <ul>
-                    <li><a href="mobile-app-development-usa.html">Mobile App Development</a></li>
+                    <li><a href="mobile-app-development.html">Mobile App Development</a></li>
                     <li><a href="amaze-starter-kit.html">Amaze Starter Kit</a></li>
-                    <li><a href="web-app-development-usa.html">Web App Development</a></li>
-                    <li><a href="digital-marketing-usa.html">Digital Marketing</a></li>
+                    <li><a href="web-app-development.html">Web App Development</a></li>
+                    <li><a href="digital-marketing.html">Digital Marketing</a></li>
                 </ul>
             </div>
 
             <div class="footer-links footer-products">
                 <h3>Popular Products</h3>
                 <ul>
-                    <li><a href="digifms.html">digiFMS</a></li>
-                    <li><a href="digicms.html">digiCMS</a></li>
-                    <li><a href="digipm.html">digiPM</a></li>
                     <li><a href="digioffice.html">digiOffice</a></li>
-                    <li><a href="digilmp.html">digiLMS</a></li>
+                    <li><a href="digiCRM.html">digiCRM</a></li>
+                    <li><a href="digicms.html">digiCMS</a></li>
+                    <li><a href="digifms.html">digiFMS</a></li>
+                    <li><a href="digiclinic.html">digiClinic</a></li>
                     <li><a href="digihospital.html">digiHospital</a></li>
+                    <li><a href="digiSchool.html">digiSchool</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href=" https://www.facebook.com/amazeoneincph" target="_blank" rel="noopener noreferrer" ><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                 <a href=" https://www.facebook.com/amazeoneincph" target="_blank" rel="noopener noreferrer" ><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
                 <a href="https://www.instagram.com/amazeonephilippines/" target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
-                <a href="https://x.com/AmazePh"  target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="https://www.linkedin.com/company/71648016/admin/dashboard/"  target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
+                                <a href="https://x.com/AmazePh"  target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
+                               <a href="https://www.linkedin.com/company/71648016/admin/dashboard/"  target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
             <div>
                 <a href="termsofservice.html" class="footer-txt">Terms of Service</a> |
@@ -1363,6 +1516,11 @@
             document.getElementById("year").textContent = year;
         });
     </script>
+    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+    <div id="preloader"></div>
+
+    <script src="js/main.js"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             let currentPage = window.location.pathname.split("/").pop();
@@ -1376,11 +1534,5 @@
             });
         });
     </script>
-    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-    <div id="preloader"></div>
-
-    <script src="js/main.js"></script>
-
 </body>
 </html>
