@@ -1093,7 +1093,7 @@
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a class="nav-link">Products</a>
+                        <a class="nav-link" href="saas-products.html">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -1180,7 +1180,7 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a class="nav-link">Services</a>
+                        <a class="nav-link" href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style="margin: -130px;height:26rem">
@@ -1299,12 +1299,12 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about-us.html">About Us</a></li>
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Products-menu')">
-                            <div class="col-5"  style="margin: 3%;">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="window.location.href='saas-products.html'">
+                            <div class="col-5" style="margin: 3%;">
                                 Products
                             </div>
-                            <div class="col-5" style="margin-top: 3%;">
-                                                                <label class="arrow">▼</label>
+                            <div class="col-5" style="margin-top: 3%;" onclick="toggleDropdown('Products-menu')">
+                                <label class="arrow">▼</label>
                             </div>
 
                         </div>
@@ -1323,11 +1323,11 @@
                     </li>
 
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Services-menu')">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="window.location.href='services.html'">
                             <div class="col-5" style="margin: 3%;">
                                 Services
                             </div>
-                            <div class="col-5" style="margin-top: 3%;">
+                            <div class="col-5" style="margin-top: 3%;" onclick="toggleDropdown('Services-menu')">
                                 <label class="arrow">▼</label>
                             </div>
 

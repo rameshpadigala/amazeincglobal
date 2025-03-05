@@ -982,6 +982,35 @@
             font-size: 14px;
             margin-top: 3px;
         }
+
+        .contactbackground-frame {
+            background-image: url(img/common/contactusbackground.png);
+            background-position: center left;
+            background-repeat: no-repeat;
+            min-height: 300px;
+            background-position-x: left;
+            background-position-y: bottom;
+        }
+
+        .submibtn {
+            background-color: #4173ae;
+            /* width: 100%;*/
+            border: 3px solid #4173ae;
+            padding: 1%;
+            border-radius: 5px;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+
+            .contactbackground-frame {
+                background-image: url(img/common/contactusbackground.png);
+                background-size: cover;
+                background-position: center left;
+                background-repeat: no-repeat;
+                min-height: 300px;
+            }
+        }
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSEZWV53Q3"></script>
@@ -1007,7 +1036,7 @@
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a class="nav-link">Products</a>
+                        <a class="nav-link" href="saas-products.html">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -1094,7 +1123,7 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a class="nav-link">Services</a>
+                        <a class="nav-link" href="services.html">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style="margin: -130px;height:26rem">
@@ -1213,11 +1242,11 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about-us.html">About Us</a></li>
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Products-menu')">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="window.location.href='saas-products.html'">
                             <div class="col-5" style="margin: 3%;">
                                 Products
                             </div>
-                            <div class="col-5" style="margin-top: 3%;">
+                             <div class="col-5" style="margin-top: 3%;" onclick="toggleDropdown('Products-menu')">
                                 <label class="arrow">▼</label>
                             </div>
 
@@ -1237,11 +1266,11 @@
                     </li>
 
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between" onclick="toggleDropdown('Services-menu')">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="window.location.href='services.html'">
                             <div class="col-5" style="margin: 3%;">
                                 Services
                             </div>
-                            <div class="col-5" style="margin-top: 3%;">
+                            <div class="col-5" style="margin-top: 3%;" onclick="toggleDropdown('Services-menu')">
                                 <label class="arrow">▼</label>
                             </div>
 
@@ -1288,7 +1317,7 @@
                 <img src="img/digital-marketing/backframe.png" class="img-fluid" />
             </div>
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
-                <img src="img/digital-marketing/mobileframe.png" class="img-fluid" />
+                <img src="img/digital-marketing/backframe.png" class="img-fluid" />
             </div>
 
             <div class="col-12 mt-3 mobileview">
