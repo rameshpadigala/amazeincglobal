@@ -250,7 +250,7 @@
 
         .marqueimg {
             width: 160px;
-            height: 80px;
+            /*height: 0px;*/
             margin-left: 50px;
         }
 
@@ -1381,8 +1381,13 @@
         <div class="container-fluid">
             <div class="row" style="background-color: #2c3e50;">
                 <div class="col-lg-1"></div>
-                <div class="col-lg-2 mt-4 flagdiv">
+                <div class="col-lg-2 mt-4 mb-4 flagdiv">
                     <div class="row">
+
+                        <div class="col-lg-12 mt-4 card addresscard" onclick="changeAddress('Australia',this)">
+                            <label>Australia <img style="width: 13%; margin-left: auto;" src="img/about-us/Australia flag-01.svg" /></label>
+                        </div>
+
                         <div class="col-lg-12 mt-4 card addresscard" onclick="changeAddress('USA',this)">
                             <label>USA <img style="width: 13%; margin-left: auto;" src="img/about-us/flg-07.svg" /></label>
                         </div>
@@ -1408,7 +1413,7 @@
                 <div class="col-lg-4 mt-5 middiv">
                     <label><b>Contact Us</b></label>
                     <h1 style="color: #A1BF36"><b>Get in Touch with us Today!</b></h1>
-                    <label>We provide a complete services for all your HRMS needs. We would love to hear from you…. Here’s how you can reach us!</label>
+                    <label>We provide a complete services for all your HRMS needs. We would love to hear from you. Here’s how you can reach us!</label>
                     <div class="mt-4">
                         <div class="mt-3">
                             <span><img src="img/about-us/mail.svg" /></span> <label class="ms-3" id="email"> info@amazeincglobal.com</label><br />
@@ -1560,8 +1565,8 @@
     <script src="js/main.js"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            let defaultElement = document.querySelector(".card[onclick*='USA']");
-            changeAddress('USA', defaultElement);
+            let defaultElement = document.querySelector(".card[onclick*='Australia']");
+            changeAddress('Australia', defaultElement);
         });
 
         function changeAddress(country, element) {
@@ -1571,6 +1576,11 @@
                     address: "Axis Thillai, 547, First floor, 9th Cross Rd, 3rd Phase, JP Nagar, Bangalore,Karnataka, India ",
                     phone: "+91 8792146879"
                 },
+                 "Australia": {
+                     email: "contact@amazeone.com.au",
+                     address: "594, Boundary Road, Archerfield, Queensland, Australia - 4108 ",
+                     phone: "+61 0406887887"
+                }, 
                 "Philippines": {
                     email: "contact@amazeone.ph",
                     address: "26th Floor Menarco Tower, 32nd Street, Bonifacio Global City Taguig City 1630",
