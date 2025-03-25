@@ -1570,3 +1570,12 @@ body.mobile-nav-active #mobile-nav-toggle {
     display: inline;
   }
 }
+.marqueimg { 
+  margin-left: 50px !important;
+}
+.marquee-content {
+  display: flex;
+  animation: scroll-left 20s linear infinite;
+  width: max-content;
+  align-items: center !important;
+} 
