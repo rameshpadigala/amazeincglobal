@@ -11,14 +11,14 @@
 
 
 body {
-    background: #fff;
-    color: #666666;
-    font-family: "Raleway", sans-serif;
+  background: #fff;
+  color: #666666;
+  font-family: "Raleway", sans-serif;
 }
 
 .myimages {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 }
 
 a {
@@ -37,29 +37,29 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Raleway", sans-serif;
-    font-weight: 400;
-    margin: 0 0 20px 0;
-    padding: 0;
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  margin: 0 0 20px 0;
+  padding: 0;
 }
 
 /* Back to top button */
 
 .back-to-top {
-    position: fixed;
-    display: none;
-    background: black;
-    color: #fff;
-    width: 44px;
-    height: 44px;
-    text-align: center;
-    line-height: 1;
-    font-size: 16px;
-    border-radius: 50%;
-    right: 15px;
-    bottom: 15px;
-    transition: background 0.5s;
-    z-index: 11;
+  position: fixed;
+  display: none;
+  background: black;
+  color: #fff;
+  width: 44px;
+  height: 44px;
+  text-align: center;
+  line-height: 1;
+  font-size: 16px;
+  border-radius: 50%;
+  right: 15px;
+  bottom: 15px;
+  transition: background 0.5s;
+  z-index: 11;
 }
 
 .back-to-top i {
@@ -121,57 +121,57 @@ h6 {
 
 
 ::-webkit-scrollbar {
-    width: 6px;
+  width: 6px;
 }
 
 /* Track */
 ::-webkit-scrollbar-track {
-    background: #072a41;
+  background: #072a41;
 }
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
-    background: #888;
+  background: #888;
 }
 
-    /* Handle on hover */
-    ::-webkit-scrollbar-thumb:hover {
-        background: #555;
-    }
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
 
 /*--------------------------------------------------------------
 # Header
 --------------------------------------------------------------*/
 
 #header {
-    height: 100px;
-    background: white;
-    position: fixed;
-    left: 0;
-    top: 0;
-    right: 0;
-    z-index: 997;
-    box-shadow: 0px 2px 5px 0px #888888;
+  height: 100px;
+  background: white;
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  z-index: 997;
+  box-shadow: 0px 2px 5px 0px #888888;
 }
 
-    #header.header-scrolled {
-        background: white;
-        height: 100px;
-    }
+#header.header-scrolled {
+  background: white;
+  height: 100px;
+}
 
 #header #logo {
   float: left;
 }
 
-    #header #logo h1 {
-        font-size: 34px;
-        margin: 0;
-        padding: 0;
-        line-height: 1;
-        font-family: "Raleway", sans-serif;
-        font-weight: 700;
-        letter-spacing: 3px;
-    }
+#header #logo h1 {
+  font-size: 34px;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
 
 
 #header #logo img {
@@ -341,12 +341,12 @@ h6 {
   white-space: nowrap;
 }
 
-.nav-menu > li {
+.nav-menu>li {
   float: left;
 }
 
-.nav-menu li:hover > ul,
-.nav-menu li.sfHover > ul {
+.nav-menu li:hover>ul,
+.nav-menu li.sfHover>ul {
   display: block;
 }
 
@@ -399,14 +399,14 @@ h6 {
   outline: none;
 }
 
-.nav-menu li:hover > a,
-.nav-menu > .menu-active > a {
-    color: gray;
+.nav-menu li:hover>a,
+.nav-menu>.menu-active>a {
+  color: gray;
 }
 
-.nav-menu > li {
-    margin-left: 50px;
-    margin-top: 30px;
+.nav-menu>li {
+  margin-left: 50px;
+  margin-top: 30px;
 }
 
 .nav-menu ul {
@@ -429,7 +429,7 @@ h6 {
   text-transform: none;
 }
 
-.nav-menu ul li:hover > a {
+.nav-menu ul li:hover>a {
   color: #18d26e;
 }
 
@@ -440,19 +440,19 @@ h6 {
 /* Mobile Nav Toggle */
 
 #mobile-nav-toggle {
-    position: fixed;
-    right: 0;
-    top: 0;
-    z-index: 999;
-    margin: 20px 20px 0 0;
-    border: 0;
-    background: none;
-    font-size: 24px;
-    display: none;
-    transition: all 0.4s;
-    outline: none;
-    cursor: pointer;
-    color: black;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 999;
+  margin: 20px 20px 0 0;
+  border: 0;
+  background: none;
+  font-size: 24px;
+  display: none;
+  transition: all 0.4s;
+  outline: none;
+  cursor: pointer;
+  color: black;
 }
 
 #mobile-nav-toggle i {
@@ -462,16 +462,16 @@ h6 {
 /* Mobile Nav Styling */
 
 #mobile-nav {
-    position: fixed;
-    top: 0;
-    padding-top: 18px;
-    bottom: 0;
-    z-index: 998;
-    background: white;
-    left: -260px;
-    width: 260px;
-    overflow-y: auto;
-    transition: 0.4s;
+  position: fixed;
+  top: 0;
+  padding-top: 18px;
+  bottom: 0;
+  z-index: 998;
+  background: white;
+  left: -260px;
+  width: 260px;
+  overflow-y: auto;
+  transition: 0.4s;
 }
 
 #mobile-nav ul {
@@ -697,7 +697,7 @@ body.mobile-nav-active #mobile-nav-toggle {
   border-radius: 50%;
   text-align: center;
   border: 4px solid #fff;
-  left: calc( 50% - 32px);
+  left: calc(50% - 32px);
   bottom: -30px;
   transition: 0.3s;
 }
@@ -932,12 +932,12 @@ body.mobile-nav-active #mobile-nav-toggle {
   /*transition: all 0.3s ease-in-out;*/
 }
 
-    #portfolio #portfolio-flters li:hover,
-    #portfolio #portfolio-flters li.filter-active {
-        background: #24a393;
-        color: #fff;
-       
-    }
+#portfolio #portfolio-flters li:hover,
+#portfolio #portfolio-flters li.filter-active {
+  background: #24a393;
+  color: #fff;
+
+}
 
 #portfolio #portfolio-flters li:last-child {
   margin-right: 0;
@@ -952,13 +952,13 @@ body.mobile-nav-active #mobile-nav-toggle {
   box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.16);
 }
 
-    #portfolio .portfolio-item {
-        position: relative;
-        height: 360px;
-        overflow: hidden;
-        visibility: hidden;
-       
-    }
+#portfolio .portfolio-item {
+  position: relative;
+  height: 360px;
+  overflow: hidden;
+  visibility: hidden;
+
+}
 
 #portfolio .portfolio-item figure {
   background: #000;
@@ -1162,9 +1162,9 @@ body.mobile-nav-active #mobile-nav-toggle {
   background-color: #ddd;
 }
 
-    #testimonials .owl-dot.active {
-        background-color: #24a393;
-    }
+#testimonials .owl-dot.active {
+  background-color: #24a393;
+}
 
 /* Team Section
 --------------------------------*/
@@ -1352,10 +1352,10 @@ body.mobile-nav-active #mobile-nav-toggle {
 --------------------------------------------------------------*/
 
 #footer {
-    background: #F6F6F6;
-    color: black;
-    font-size: 14px;
-    /*position: fixed;
+  background: #F6F6F6;
+  color: black;
+  font-size: 14px;
+  /*position: fixed;
     left: 0;
     bottom: 0;
     width:100%;*/
@@ -1513,6 +1513,7 @@ body.mobile-nav-active #mobile-nav-toggle {
 --------------------------------------------------------------*/
 
 @media (min-width: 768px) {
+
   #contact .contact-address,
   #contact .contact-phone,
   #contact .contact-email {
@@ -1532,9 +1533,9 @@ body.mobile-nav-active #mobile-nav-toggle {
 }
 
 @media (min-width: 1024px) {
-  
 
-  
+
+
 
   #intro .carousel-control-prev,
   #intro .carousel-control-next {
@@ -1543,7 +1544,7 @@ body.mobile-nav-active #mobile-nav-toggle {
 
   #nav-menu-container {
     padding-right: 0px;
-    font-size:20px;
+    font-size: 20px;
   }
 }
 
@@ -1568,5 +1569,9 @@ body.mobile-nav-active #mobile-nav-toggle {
 
   #mobile-nav-toggle {
     display: inline;
+  }
+
+  .dropdownlabel {
+    font-size: 14px !important;
   }
 }
