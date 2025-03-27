@@ -31,6 +31,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
           rel="stylesheet">
     <style>
+        @media (max-width: 1024px) {
+            .testing-card {
+                flex: 1 1 calc(50% - 20px);
+                width: auto !important;
+            }
+
+            .testing-container {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .testing-card {
+                flex: 1 1 100%;
+            }
+        }
         header {
             background: #fff;
             position: fixed !important;
@@ -500,9 +520,9 @@
                 display: flex;
             }
 
-        .marqueimg {
+         .marqueimg {
             width: 160px;
-            height: 80px;
+            /*height: 0px;*/
             margin-left: 50px;
         }
 
@@ -644,13 +664,13 @@
             max-width: 350px;
             display: flex;
             width: 25%;
-            padding: 24px;
+            padding: 5px;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             border-radius: 20px;
             background: #2E3C4E;
-            border-radius: 2rem;
+            border-radius: 1.5rem;
             height: 357px;
             margin-top: 17px;
         }
