@@ -631,83 +631,51 @@
             letter-spacing: 0.25px;
         }
 
-
+       
         .testing-container {
             display: flex;
-            justify-content: space-evenly;
-            gap: 20px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        @media (max-width: 1024px) {
-            .testing-card {
-                flex: 1 1 calc(50% - 20px);
-                width: auto !important;
-            }
-
-            .testing-container {
-                width: 100%;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .testing-card {
-                flex: 1 1 100%;
-            }
-        }
-
-        .testing-card {
-            max-width: 350px;
-            display: flex;
-            width: 25%;
-            padding: 10px;
-            flex-direction: column;
+            /* flex-wrap: wrap; */
             justify-content: center;
+            /* Ensures cards stay centered */
+            gap: 20px;
+            padding: 20px;
+        } 
+        .testing-card {
+            display: flex;
+            flex-direction: column;
             align-items: center;
-            border-radius: 20px;
-            background: #2E3C4E;
-            border-radius: 1.5rem;
-            /* height: 100%; */
-            margin-top: 17px;
-        }
-
-
-        .testing-card img {
-            width: 50px;
-            height: 50px;
-            margin-bottom: 10px;
-        }
-
-
-        .testing-card h6 {
-            font-size: 20px;
-            font-weight: bold;
-            margin-bottom: 10px;
-            color: white;
             text-align: center;
+            width: 250px;
+            /* Consistent card width */
+            background: #2E3C4E;
+            padding: 20px;
+            border-radius: 1.5rem;
+        } 
+        .testing-card img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 10px;
+            /* Space below the image */
         }
-
+ 
+        .testing-card h6 {
+            font-size: 18px;
+            color: white;
+            margin-bottom: 10px;
+        } 
         .testing-card p {
-            margin-top: 4%;
             font-size: 14px;
             color: white;
-            text-align: center;
-        }
-
-
+        } 
         @media (max-width: 1024px) {
-            .testing-card {
-                flex: 1 1 calc(50% - 20px);
+            .testing-container {
+                flex-wrap: wrap;
             }
         }
 
         @media (max-width: 768px) {
             .testing-card {
-                flex: 1 1 100%;
+                width: 100%;
             }
         }
 
@@ -1489,9 +1457,9 @@
                     <h6>Web Design and Development</h6>
                     <p>At Amaze One, we create stunning, high-performance websites that establish your brand’s unique
                         identity and captivate your audience. Our expertly crafted designs enhance user experience,
-                        engagement, and business growth, turning your vision into a powerful digital presence.
-                    </p>
+                        engagement, and business growth, turning your vision into a powerful digital presence.</p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/logodesign.svg" alt="Logo and Branding Kit">
                     <h6>Logo and Branding Kit</h6>
@@ -1501,34 +1469,33 @@
                         identity that inspires and resonates.
                     </p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/digimarketing.svg" alt="Digital Marketing">
                     <h6>Digital Marketing</h6>
                     <p>Unlock your brand’s full potential with our comprehensive digital marketing solutions. We
                         specialize in expert SEO, Google Ads optimization, targeted social media campaigns on Facebook,
                         Instagram, and Twitter, and powerful lead generation strategies to drive engagement, visibility,
-                        and conversions.
-                    </p>
+                        and conversions.</p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/sms.svg" alt="SMS and Email Marketing">
                     <h6>SMS and Email Marketing</h6>
                     <p>Revolutionize your marketing strategy with our Bulk SMS & Email Pack Service. Effortlessly send,
                         monitor, and track campaigns with precision, ensuring maximum reach, engagement, and impact for
-                        your brand.
-                    </p>
+                        your brand.</p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/seo.svg" alt="Search Engine Optimization">
                     <h6>Search Engine Optimization</h6>
                     <p>Enhance your online presence with strategic SEO solutions, including keyword research, website
                         optimization, competitor analysis, backlink building, and directory listings. Stay ahead of the
-                        competition and attract the right audience with data-driven strategies.
-                    </p>
+                        competition and attract the right audience with data-driven strategies</p>
                 </div>
-
-
             </div>
+
         </div>
         <div class="stats-section">
             <p style="color:white;text-align:center">We’re On A Mission</p>
