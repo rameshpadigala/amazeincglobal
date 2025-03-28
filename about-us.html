@@ -258,7 +258,7 @@
 
         .marqueimg {
             width: 160px;
-            height: 80px;
+            /*height: 0px;*/
             margin-left: 50px;
         }
 
@@ -1467,6 +1467,12 @@
                             <label>UAE <img style="width: 13%; margin-left: auto;"
                                     src="img/about-us/flg-06.svg" /></label>
                         </div>
+                        <div class="col-lg-12 mt-4 card addresscard mb-3" onclick="changeAddress('Australia',this)">
+                            <label>
+                                Australia <img style="width: 13%; margin-left: auto;"
+                                    src="img/about-us/Australia flag-01.svg" />
+                            </label>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-1"></div>
@@ -1523,7 +1529,7 @@
         </div>
         <div class="stats-section">
             <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
-            <h2>>Our mission is to Empower Businesses to Scale Faster Than Ever with Innovation and Technology.</h2>
+            <h2>Our mission is to Empower Businesses to Scale Faster Than Ever with Innovation and Technology.</h2>
             <div class="stats-container mt-5">
                 <div class="stat-box">
                     <h2>10+</h2>
@@ -1555,7 +1561,8 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo and discover how Amaze One empowers you with the insights  <br /> to set the right goals and the tools to achieve them seamlessly.
+                    Book a personalized demo and discover how Amaze One empowers you with the insights <br /> to set the
+                    right goals and the tools to achieve them seamlessly.
                 </label><br />
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"
                     onclick="window.location.href='reach-us.html'">
@@ -1673,7 +1680,12 @@
                     email: "contact@amazeone.ae",
                     address: "SHURAA Gold Business Centre Empire Height A, 9th Floor,Business Bay, Dubai",
                     phone: "+971 55 763 4592"
-                }
+                },
+                "Australia": {
+                    email: "contact@amazeone.com.au",
+                    address: "594, Boundary Road, Archerfield, Queensland, Australia - 4108 ",
+                    phone: "+61 0406887887"
+                },
             };
 
             document.getElementById("email").innerHTML = addresses[country].email;
