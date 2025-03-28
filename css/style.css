@@ -1570,8 +1570,21 @@ body.mobile-nav-active #mobile-nav-toggle {
   #mobile-nav-toggle {
     display: inline;
   }
+}
 
-  .dropdownlabel {
-    font-size: 14px !important;
-  }
+.marqueimg {
+  /*width: 50px !important;*/
+  /*height:0px!important;*/
+  margin-left: 50px !important;
+}
+
+.marquee-content {
+  display: flex;
+  animation: scroll-left 20s linear infinite;
+  width: max-content;
+  align-items: center !important;
+}
+
+.dropdownlabel {
+  font-size: 14px !important;
 }
