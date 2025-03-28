@@ -459,7 +459,7 @@
             position: absolute;
             top: 33px;
             background-size: cover;
-            background-color: #336699;
+            background-color: white !important;
             min-width: 120rem;
             min-height: 20rem;
             z-index: 1;
@@ -1130,6 +1130,9 @@
             font-size: 14px;
             margin-top: 3px;
         }
+     .dropdownlabel {
+            font-size: 14px !important;
+        }
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGW1JDBBHN"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-JGW1JDBBHN'); </script>
@@ -1237,7 +1240,7 @@
                         <a class="nav-link">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style="margin: -130px;height:26rem">
+                        <div class="dropdown-content mt-3" style="margin: -130px;/* height:26rem; */">
                             <div class="container one">
                                 <div class="btn-group">
                                     <div class="row mt-3">
@@ -1442,9 +1445,16 @@
             <div class="row">
                 <div class="col-lg-1"></div>
                 <div class="col-lg-6" style=" margin-top: 40px; ">
-                    <label style="letter-spacing:2px">DIGITIZATION OF CLINIC ACTIVITIES </label>
+                    <label style="letter-spacing:2px">SMART CLINIC MANAGEMENT MADE EASY</label>
                     <h1 class="mt-2"><b>What is digiClinic?</b></h1>
-                    <label>digiClinic is a Platform for patients to book appointments with their clinic Doctor working out at nearby locality.</label>
+                    <label><b>digiClinic</b> is a comprehensive healthcare platform designed to simplify clinic
+                        operations and
+                        enhance patient care. It enables patients to conveniently book appointments with doctors at
+                        nearby clinics, reducing wait times and improving scheduling efficiency. For healthcare
+                        providers, digiClinic offers advanced practice management tools, including digital patient
+                        records, automated appointment reminders, and secure communication channels. The platform is
+                        user-friendly, mobile-compatible, and scalable for clinics of all sizes, ensuring a seamless
+                        experience for both doctors and patients</label>
                 </div>
                 <div class="col-lg-5"></div>
 

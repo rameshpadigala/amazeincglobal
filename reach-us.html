@@ -148,7 +148,7 @@
             position: absolute;
             top: 33px;
             background-size: cover;
-            background-color: #336699;
+            background-color: white !important;
             min-width: 120rem;
             min-height: 20rem;
             z-index: 1;
@@ -796,8 +796,9 @@
         }
 
             .card:hover {
-                background-color: aquamarine;
-            }
+            background-color: #336699 !important;
+            color: white !important;
+        }
 
         .one label {
             font-size: 12px !important; margin-top:3px;
@@ -807,6 +808,9 @@
             color: black;
             font-size: 14px;
             margin-top: 3px;
+        }
+     .dropdownlabel {
+            font-size: 14px !important;
         }
     </style>
 
@@ -917,7 +921,7 @@
                         <a class="nav-link">Services</a>
                         <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
-                        <div class="dropdown-content mt-3" style="margin: -130px;height:26rem">
+                        <div class="dropdown-content mt-3" style="margin: -130px;/* height:26rem; */">
                             <div class="container one">
                                 <div class="btn-group">
                                     <div class="row mt-3">
@@ -1173,6 +1177,18 @@
                             <label>+63 9171826293</label>
                         </div>
                         <div class="col-lg-6">
+                            <hr>
+                            <h2 style="color: #4173ae; "><b>Queensland <span
+                                        style="font-size: 18px; color: #a1bf36;">Australia</span></b></h2>
+                            <label>
+                                594, Boundary Road, Archerfield, Queensland, Australia - 4108
+                            </label><br>
+                            <label>
+                                contact@amazeone.com.au
+                            </label><br>
+                            <label>+61 0406887887</label>
+                        </div>
+                        <div class="col-lg-6">
                             <hr />
                             <h2 style="color: #4173ae; "><b>Texas <span style="font-size: 18px; color: #a1bf36;">USA</span></b></h2>
                             <label>
@@ -1282,7 +1298,8 @@
         <div class="footer-container">
             <div class="footer-logo">
                 <img src="img/common/logo.png" alt="Amaze One Logo">
-                <p>Amaze One is the USA's leading IT service provider. We provide services to business enterprises to create a strong impact in the online market. You have a purpose for your business and we have the technology to serve your purpose.</p>
+                <p>Amaze One is a global leader in IT services, empowering enterprises worldwide to thrive in the
+                    digital landscape. Your business has a purpose—we provide the technology to drive it forward.</p>
             </div>
 
             <div class="footer-links">
@@ -1320,10 +1337,14 @@
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href=" https://www.facebook.com/amazeoneincph" target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-facebook.svg" /></a>
-                <a href="https://www.instagram.com/amazeoneUAE/" target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-insta.svg" /></a>
-                <a href="https://x.com/AmazePh" target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-twitter.svg" /></a>
-                <a href="https://www.linkedin.com/company/71648016/admin/dashboard/" target="_blank" rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
+                <a href=" https://www.facebook.com/amazeoneincph" target="_blank" rel="noopener noreferrer"><img
+                        style="width:20px" src="img/icons/ic-facebook.svg" /></a>
+                <a href="https://www.instagram.com/amazeonephilippines/" target="_blank" rel="noopener noreferrer"><img
+                        style="width:20px" src="img/icons/ic-insta.svg" /></a>
+                <a href="https://x.com/AmazePh" target="_blank" rel="noopener noreferrer"><img style="width:20px"
+                        src="img/icons/ic-twitter.svg" /></a>
+                <a href="https://www.linkedin.com/company/71648016/admin/dashboard/" target="_blank"
+                    rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
             </div>
             <div>
                 <a href="termsofservice.html" class="footer-txt">Terms of Service</a> |
