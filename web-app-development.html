@@ -469,7 +469,7 @@
             text-align: left;
         }
 
-        .marquee-container {
+         .marquee-container {
             width: 100%;
             overflow: hidden;
             background-color: #fff;
@@ -593,10 +593,9 @@
                     font-size: 12px;
                 }
         }
-
         .testing-container {
             display: flex;
-            flex-wrap: wrap;
+            /* flex-wrap: wrap; */
             justify-content: space-around;
             gap: 20px;
             max-width: 1200px;
@@ -605,35 +604,35 @@
         }
 
         .testing-card {
-            max-width: 350px;
+            height: 72%;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
-            padding: 20px;
-            border-radius: 10px;
+            padding: 8px;
+            border-radius: 1.5rem;
             background-color: #2E3C4E;
         }
 
 
-            .testing-card img {
-                width: 50px;
-                height: 50px;
-                margin-bottom: 10px;
-            }
+        .testing-card img {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 10px;
+        }
 
-            .testing-card h6 {
-                font-size: 20px;
-                font-weight: bold;
-                margin-bottom: 10px;
-                color: white;
-            }
+        .testing-card h6 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: white;
+        }
 
-            .testing-card p {
-                margin-top: 4%;
-                font-size: 14px;
-                color: white;
-            }
+        .testing-card p {
+            margin-top: 4%;
+            font-size: 14px;
+            color: white;
+        }
 
 
         @media (max-width: 1024px) {
@@ -643,6 +642,8 @@
 
             .testing-container {
                 width: 100%;
+                display: flex;
+                flex-direction: column;
             }
         }
 
@@ -650,10 +651,8 @@
             .testing-card {
                 flex: 1 1 100%;
             }
-        }
-
-
-        @media (max-width: 768px) {
+        } 
+          @media (max-width: 768px) {
             .card {
                 width: 70%;
             }
@@ -1414,25 +1413,31 @@
 
         </div>
     </header>
-    <main style="margin-top:50px;">
-
+    <main style="margin-top:50px;"> 
 
         <div class="row align-items-center">
             <div class="col-md-1 d-none d-md-block">
                 <img src="img/common/left-frame.png" style="width:90%" />
             </div>
 
-            <div class="col-md-5 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column">
-                <label class="frame-head">Innovation begins with us discovering infinite possibilities.</label>
-                <h2><b>Web App Development Company in India </b></h2>
-                <p class="content-description">Customized web development in India services to empower your business and delight your users.</p>
-                <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'" style="width:40%">Contact Us Now</button>
+            <div class="col-md-6 col-12 p-md-5 p-3 text-md-start text-center d-flex flex-column">
+                <label class="frame-head">Innovation Starts Here – Unlock Infinite Possibilities</label>
+                <h2><b>Leading Web App Development Company</b></h2>
+                <p class="content-description">We deliver <b> customized web development solutions</b> that empower
+                    businesses
+                    and enhance user experiences. With cutting-edge technology and user-centric design, we create
+                    <b>scalable, high-performance web applications </b> tailored to your needs. Our expertise ensures
+                    seamless
+                    functionality, security, and adaptability for a future-ready digital presence.
+                </p>
+                <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'"
+                    style="width:40%">Contact Us Now</button>
 
 
             </div>
 
 
-            <div class="col-md-6 col-12 background-frame d-flex justify-content-md-end justify-content-center webview">
+            <div class="col-md-5 col-12 background-frame d-flex justify-content-md-end justify-content-center webview">
                 <img src="img/web-app/macbook.png" class="img-fluid" />
             </div>
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
@@ -1440,15 +1445,11 @@
             </div>
 
             <div class="col-12 mt-3 mobileview">
-                <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'" style=" width: 95%;">Contact Us Now</button>
+                <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'"
+                    style=" width: 95%;">Contact Us Now</button>
             </div>
 
-        </div>
-
-
-
-
-
+        </div> 
         <div class="row mt-5 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
                 <h2 class="trusted">Trusted by over 100+ MNCs and businesses</h2>
@@ -1507,27 +1508,38 @@
                 <div class="testing-card">
                     <img src="img/icons/entpress.svg" alt="Icon">
                     <h6>Enterprise Solutions</h6>
-                    <p>We work closely with enterprise-level clients; we create outstanding, high-performing custom web apps & Websites; we understand the specific functionality and requirements of businesses; and we develop solutions that align with your goals and objectives.</p>
+                    <p>We collaborate with enterprise-level clients to develop high-performing, custom web applications
+                        and websites. Understanding your unique business needs, we create scalable, secure, and
+                        feature-rich solutions that align with your goals and drive efficiency.</p>
                 </div>
                 <div class="testing-card">
                     <img src="img/icons/bxs_store.svg" alt="Icon">
                     <h6>E-Commerce</h6>
-                    <p>At Amaze we specialize in building e-commerce portals from scratch enhancing platforms. we create user-friendly interfaces, attractive designs, and seamless navigation to ensure a smooth shopping experience.</p>
+                    <p>At Amaze, we build custom e-commerce platforms from the ground up, enhancing functionality and
+                        user experience. Our solutions feature intuitive interfaces, engaging designs, and seamless
+                        navigation, ensuring a smooth and enjoyable shopping journey.
+                    </p>
                 </div>
                 <div class="testing-card">
                     <img src="img/icons/contmag.svg" alt="Icon">
                     <h6>Content Management</h6>
-                    <p>We develop custom CMS solutions that cater to specific content management needs. Our CMS solutions enable businesses to efficiently manage and update website content, including text, images, videos, and other multimedia elements.</p>
+                    <p>We develop custom CMS solutions tailored to your content management needs, enabling businesses to
+                        easily create, update, and organize website content. Our platforms support text, images, videos,
+                        and multimedia, ensuring seamless content control with flexibility and efficiency.
+                    </p>
                 </div>
                 <div class="testing-card">
                     <img src="img/icons/cosweb.svg" alt="Icon">
                     <h6>Custom Web</h6>
-                    <p>At Amaze, we offer custom web application development services, we create solutions from scratch, tailored to meet specific requirements and unique design preferences. We offer more flexibility and control over the design and functionality.</p>
+                    <p>At Amaze, we specialize in custom web application development, building solutions from scratch to
+                        meet your unique requirements and design preferences. Our approach ensures greater flexibility,
+                        control, and scalability, delivering a web experience that aligns perfectly with your vision.
+                    </p>
                 </div>
 
 
             </div>
-            <div class="col-1 d-none d-md-block" style="margin-top:15%">
+            <div class="col-1 d-none d-md-block">
                 <img src="img/common/right-frame.png" />
             </div>
 
