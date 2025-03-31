@@ -951,7 +951,7 @@
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="about-us.html" class="nav-link">About Us</a>
                     <div class="dropdown">
-                        <a class="nav-link">Products</a>
+                         <a class="nav-link" href="saas-products.html">Products</a>
                         <label for="dropdowntoggle" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggle">
                         <div class="dropdown-content mt-3">
@@ -1049,9 +1049,8 @@
                         </div>
                     </div>
                     <div class="dropdown">
-                        <a class="nav-link">Services</a>
-                        <label for="dropdowntoggleService" class="arrow"
-                            onclick="this.classList.toggle('clicked')">▼</label>
+                        <a class="nav-link" href="services.html">Services</a>
+                        <label for="dropdowntoggleService" class="arrow" onclick="this.classList.toggle('clicked')">▼</label>
                         <input type="checkbox" id="dropdowntoggleService">
                         <div class="dropdown-content mt-3" style="margin: -130px;/* height:26rem; */">
                             <div class="container one">
@@ -1190,15 +1189,14 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about-us.html">About Us</a></li>
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between"
-                            onclick="toggleDropdown('Products-menu')">
-                            <div class="col-5" style="margin: 3%;">
+                      <div class="row d-flex align-items-center justify-content-between" onclick="window.location.href='saas-products.html'">
+<div class="col-5" style="margin: 3%;">
                                 Products
-                            </div>
-                            <div class="col-5" style="margin-top: 3%;">
-                                <label class="arrow">▼</label>
-                            </div>
-
+</div>
+<div class="col-5" style="margin-top: 3%;" onclick="toggleDropdown('Products-menu')">
+<label class="arrow">▼</label>
+</div>
+ 
                         </div>
 
                         <ul id="Products-menu" class="dropdown-submenu" style="display:none;">
@@ -1216,15 +1214,14 @@
                     </li>
 
                     <li class="dropdown-item">
-                        <div class="row d-flex align-items-center justify-content-between"
-                            onclick="toggleDropdown('Services-menu')">
-                            <div class="col-5" style="margin: 3%;">
+                        <div class="row d-flex align-items-center justify-content-between" onclick="window.location.href='services.html'">
+<div class="col-5" style="margin: 3%;">
                                 Services
-                            </div>
-                            <div class="col-5" style="margin-top: 3%;">
-                                <label class="arrow">▼</label>
-                            </div>
-
+</div>
+<div class="col-5" style="margin-top: 3%;" onclick="toggleDropdown('Services-menu')">
+<label class="arrow">▼</label>
+</div>
+ 
                         </div>
                         <ul id="Services-menu" class="dropdown-submenu" style="display:none;">
                             <li class="one"><a href="mobile-app-development.html">Mobile App Development</a></li>
@@ -1672,8 +1669,8 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo to see how Amaze Inc provides the visibility <br />
-                    you need to set the right goals - and the tools you need.
+                    Book a personalized demo and discover how Amaze One empowers you with the insights
+                    to set the right goals and the tools to achieve them seamlessly.
                 </label><br />
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px" onclick="window.location.href='reach-us.html'">
                     <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
