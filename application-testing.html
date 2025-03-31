@@ -833,16 +833,16 @@
         }
 
         .dropdown-content {
-    display: none;
-    position: absolute;
-    top: 33px;
-    background-size: cover;
-    background-color: #fff;
-    min-width: 120rem;
-    min-height: 20rem;
-    z-index: 1;
-    transform: translateX(-45%);
-}
+            display: none;
+            position: absolute;
+            top: 33px;
+            background-size: cover;
+            background-color: #fff;
+            min-width: 120rem;
+            min-height: 20rem;
+            z-index: 1;
+            transform: translateX(-45%);
+        }
 
         .dropdown-content label {
             color: grey;
@@ -905,9 +905,9 @@
         }
 
         .card:hover {
-    background-color: #336699;
-    color: #fff;
-}
+            background-color: #336699;
+            color: #fff;
+        }
 
         .one label {
             font-size: 12px !important;
@@ -918,6 +918,40 @@
             color: black;
             font-size: 14px;
             margin-top: 3px;
+        }
+
+        .marquee-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: #fff;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .marquee-content {
+            display: flex;
+            animation: scroll-left 20s linear infinite;
+            width: max-content;
+        }
+
+        .marquee-content::after {
+            content: "";
+            display: flex;
+        }
+
+        .marqueimg {
+            width: 160px;
+            height: 80px;
+            margin-left: 50px;
+        }
+        @keyframes scroll-left {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
         }
     </style>
     <!-- Google tag (gtag.js) -->
@@ -1048,41 +1082,53 @@
                                     <div class="row mt-3">
                                         <div class="col-lg-9">
                                             <div class="row">
-                                                <div class="col-lg-3 me-4 card" onclick="window.location.href='mobile-app-development.html'">
-    <div class="cardbox">
-        <h5>Mobile App Development</h5>
-        <img src="img/services/mobApp.svg" style="width:40px;height:45px" />
-    </div>
-    <p style="font-size:14px;">Transform Your Ideas into Powerful Mobile Apps with Our Expert Development Services</p>
-</div>
-<div class="col-lg-3 me-4 card" onclick="window.location.href='web-app-development.html'">
-    <div class="cardbox">
-        <h5>Web App Development</h5>
-        <img src="img/services/webApp.svg" style="width:40px;height:45px" />
-    </div>
-    <p style="font-size: 14px; ">Unlock the Full Potential of Web Technology with Our Cutting-Edge Web App Development</p>
-</div>
-<div class="col-lg-3 me-4 card" onclick="window.location.href='amaze-starter-kit.html'">
-    <div class="cardbox">
-        <h5>Amaze Starter Kit</h5>
-        <img src="img/services/amazeKit.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Get Your App Off the Ground with our Comprehensive Amaze Starter Kit</p>
-</div>
-<div class="col-lg-3 me-4 mt-3 card" onclick="window.location.href='application-testing.html'">
-    <div class="cardbox">
-        <h5>Application Testing</h5>
-        <img src="img/services/apptesting.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Ensure Flawless Performance and Exceptional Quality with Our Application Testing Services</p>
-</div>
-<div class="col-lg-3 me-4 mt-3 card" onclick="window.location.href='digital-marketing.html'">
-    <div class="cardbox">
-        <h5>digital Marketing</h5>
-        <img src="img/services/digitalMarket.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Expert digital marketing for business success</p>
-</div>
+                                                <div class="col-lg-3 me-4 card"
+                                                    onclick="window.location.href='mobile-app-development.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Mobile App Development</h5>
+                                                        <img src="img/services/mobApp.svg"
+                                                            style="width:40px;height:45px" />
+                                                    </div>
+                                                    <p style="font-size:14px;">Transform Your Ideas into Powerful Mobile
+                                                        Apps with Our Expert Development Services</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 card"
+                                                    onclick="window.location.href='web-app-development.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Web App Development</h5>
+                                                        <img src="img/services/webApp.svg"
+                                                            style="width:40px;height:45px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Unlock the Full Potential of Web
+                                                        Technology with Our Cutting-Edge Web App Development</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 card"
+                                                    onclick="window.location.href='amaze-starter-kit.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Amaze Starter Kit</h5>
+                                                        <img src="img/services/amazeKit.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Get Your App Off the Ground with our
+                                                        Comprehensive Amaze Starter Kit</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 mt-3 card"
+                                                    onclick="window.location.href='application-testing.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Application Testing</h5>
+                                                        <img src="img/services/apptesting.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Ensure Flawless Performance and
+                                                        Exceptional Quality with Our Application Testing Services</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 mt-3 card"
+                                                    onclick="window.location.href='digital-marketing.html'">
+                                                    <div class="cardbox">
+                                                        <h5>digital Marketing</h5>
+                                                        <img src="img/services/digitalMarket.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Expert digital marketing for business
+                                                        success</p>
+                                                </div>
                                                 <!-- <div class="col-lg-3 me-4 mt-3 card"
                                                     onclick="window.location.href='ecommerce-seo-services.html'">
                                                     <div class="cardbox">
@@ -1230,7 +1276,7 @@
                 <label class="frame-head">
                     Amaze One – Precision in Software Testing
                 </label>
-                <h1><b>Best Application Testing Services in Australia</b></h1>
+                <h1><b>Best Application Testing Services in USA</b></h1>
                 <p class="content-description">We guarantee <b> flawless software quality</b> with meticulous testing,
                     leaving
                     nothing to chance. Our expert<b> QA engineers</b> implement a <b>fine-tuned methodology</b>,
@@ -1239,30 +1285,62 @@
                 </p>
                 <button type="button" class="submibtn mt-3 webview" onclick="window.location.href='reach-us.html'"
                     style="width:40%">Contact Us Now</button>
-        
-        
+
+
             </div>
-        
-        
+
+
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center webview">
                 <img src="img/apptesting/backgroundframe.svg" class="img-fluid" style=" max-width: 85%;" />
             </div>
             <div class="col-md-6 col-12 d-flex justify-content-md-end justify-content-center mobileview">
                 <img src="img/apptesting/mobileframe.png" class="img-fluid" />
             </div>
-        
+
             <div class="col-12 mt-3 mobileview">
                 <button type="button" class="submibtn" onclick="window.location.href='reach-us.html'"
                     style=" width: 95%;">Contact Us Now</button>
             </div>
-        
+
         </div>
-        <div class="row mt-5 mb-1">
+        <div class="row mt-5 mb-4">
             <div class="col-12" style=" display: flex; align-items: center; flex-direction: column;">
                 <h2 class="trusted">Trusted by over 100+ MNCs and businesses</h2>
-                <marquee behavior="scroll" direction="left" style="background-color:#fff">
-                    <img src="img/about-us/aboutus-logo 1.png" />
-                </marquee>
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <img class="marqueimg" src="img/about-us/all logos-09.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-10.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-11.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-12.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-13.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-14.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-15.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-16.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-17.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-18.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-19.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-20.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-21.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-22.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-23.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-24.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-25.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-26.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-27.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-28.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-29.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-30.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-31.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-32.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-33.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-34.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-35.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-36.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-37.png" />
+                        <img class="marqueimg" src="img/about-us/all logos-38.png" />
+                    </div>
+                </div>
+
             </div>
 
         </div>
@@ -1271,7 +1349,7 @@
             <div class="col-12 home-head-section">
 
                 <label class="head-font">QA Testing services</label>
-                <h1><b class="heading-font">Elevate Quality and Ensure Flawless Performance</b></h1>
+                <h1><b class="heading-font">Achieve Unmatched Quality & Flawless Performance</b></h1>
             </div>
             <div class="col-1 d-none d-md-block">
                 <img src="img/common/left-frame.png" />
@@ -1280,29 +1358,33 @@
                 <div class="testing-card">
                     <img src="img/apptesting/testplanning.svg" alt="Strategic Test Planning">
                     <h6>Strategic Test Planning</h6>
-                    <p>We analyse requirements to develop the best test strategy in software testing, ensuring a
-                        comprehensive design and regulation of the process.</p>
+                    <p>We craft a comprehensive test strategy, aligning with project goals to ensure seamless execution,
+                        risk mitigation, and top-tier software quality.
+                    </p>
                 </div>
 
                 <div class="testing-card">
                     <img src="img/apptesting/QAdoc.svg" alt="QA Documentation">
                     <h6>QA Documentation</h6>
-                    <p>We are the vigilant guardians of service quality, using our expertise to detect, assess, and
-                        rectify any software issues that might impact the user experience..</p>
+                    <p>As quality guardians, we meticulously document every aspect of testing, ensuring early defect
+                        detection, issue resolution, and a flawless user experience.
+                    </p>
                 </div>
 
                 <div class="testing-card">
                     <img src="img/apptesting/manualQAtest.svg" alt="Manual QA Testing">
                     <h6>Manual QA Testing</h6>
-                    <p>In the realm of manual testing, we use a manual approach to detect and pinpoint flaws and
-                        glitches within software systems.</p>
+                    <p>Our expert testers meticulously inspect every detail, identifying and eliminating flaws to
+                        guarantee seamless functionality and superior performance.
+                    </p>
                 </div>
 
                 <div class="testing-card">
                     <img src="img/apptesting/network-settings.svg" alt="Web Testing Automation">
                     <h6>Web Testing Automation</h6>
-                    <p>Our experts are dedicated to providing exceptional value through automation testing, recognizing
-                        reliability & efficiency in the rapidly evolving digital landscape.</p>
+                    <p>Through advanced A/B testing and real-world simulations, we fine-tune mobile apps for peak
+                        performance, user engagement, and seamless navigation.
+                    </p>
                 </div>
 
                 <div class="testing-card">
@@ -1315,50 +1397,55 @@
                 <div class="testing-card">
                     <img src="img/apptesting/performancetesting.svg" alt="Performance Testing">
                     <h6>Performance Testing</h6>
-                    <p>Through rigorous performance testing, we thoroughly assess various system parameters,
-                        guaranteeing that our services exceed the highest standards of quality and reliability.</p>
+                    <p>We push systems to their limits, evaluating speed, responsiveness, and stability, ensuring they
+                        perform flawlessly under any condition.
+                    </p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/functtesting.svg" alt="Performance Testing">
                     <h6>Functional Testing</h6>
-                    <p>Functional testing is a crucial service that we provide to ensure the seamless performance and
-                        reliability of applications and systems.</p>
+                    <p>We rigorously validate every feature to ensure your application operates flawlessly, meets
+                        specifications, and delivers an outstanding user experience.
+                    </p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/black-boxtesting.svg" alt="Performance Testing">
                     <h6>Black Box Testing</h6>
-                    <p>With our black-box testing expertise, we assure that software will perform as intended, ensuring
-                        the overall success of the project.</p>
+                    <p>Our end-to-end black-box testing ensures software behaves as intended, validating inputs,
+                        outputs, and system interactions for peak reliability.</p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/smoketesting.svg" alt="Performance Testing">
                     <h6>Smoke Testing</h6>
-                    <p>We conduct smoke tests on each build to ensure the product is ready for testing, preventing
-                        further testing from being time-consuming and resource-intensive.</p>
+                    <p>We eliminate roadblocks early by running smoke tests on every build, ensuring a stable foundation
+                        before deeper testing begins.</p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/intetesting.svg" alt="Performance Testing">
                     <h6>Integration Testing</h6>
-                    <p>Our dedicated testers diligently assess how each module of our service performs within the
-                        integrated environment.</p>
+                    <p>We validate seamless module interaction, ensuring smooth data flow, interoperability, and system
+                        integrity across all components.
+                    </p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/loadtesting.svg" alt="Performance Testing">
                     <h6>Stress/Load Testing</h6>
-                    <p>We leverage tools and methodologies to conduct comprehensive load tests to improve performance
-                        bottlenecks and ensure stability on sites, applications, and systems.</p>
+                    <p>By simulating high-traffic and extreme conditions, we uncover performance bottlenecks, optimizing
+                        applications for real-world scalability.</p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/whiteboxtesting.svg" alt="Performance Testing">
                     <h6>White-Box Testing</h6>
-                    <p>White box testing is an indispensable part of our service offering, designed to provide a
-                        reliable software solution.</p>
+                    <p>We dive into the core architecture, conducting in-depth code-level testing to enhance security,
+                        efficiency, and software integrity.
+                    </p>
                 </div>
                 <div class="testing-card">
                     <img src="img/apptesting/regressionTesting.svg" alt="Performance Testing">
                     <h6>Regression Testing</h6>
-                    <p>At our service, we prioritise regression testing to identify and rectify any potential issues
-                        that might arise as code evolves and maintain impeccable performance.</p>
+                    <p>With every update, we ensure new enhancements don’t disrupt existing functionality, maintaining
+                        flawless performance and stability.
+                    </p>
                 </div>
             </div>
             <div class="col-1 d-none d-md-block" style="margin-top:15%">
@@ -1371,9 +1458,10 @@
 
 
 
-        <div class="stats-section">
-            <p style="color:white;text-align:center">WE RE ON A MISSION TO</p>
-            <h2>Help Business Grow Faster than Ever</h2>
+
+          <div class="stats-section">
+            <p style="color:white;text-align:center">We’re On A Mission</p>
+            <h2>Our mission is to Empower Businesses to Scale Faster Than Ever with Innovation and Technology.</h2>
             <div class="stats-container mt-5">
                 <div class="stat-box">
                     <h2>10+</h2>
@@ -1385,7 +1473,7 @@
                 </div>
                 <div class="stat-box">
                     <h2>80+</h2>
-                    <span><img src="img/about-us/mobile app.png"></span> <label>Mobile Apps <br /> Developed</label>
+                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
                 </div>
                 <div class="stat-box">
                     <h2>200+</h2>
@@ -1405,7 +1493,8 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo and discover how Amaze One empowers you with the insights  <br /> to set the right goals and the tools to achieve them seamlessly.
+                    Book a personalized demo and discover how Amaze One empowers you with the insights <br /> to set the
+                    right goals and the tools to achieve them seamlessly.
                 </label><br />
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"
                     onclick="window.location.href='reach-us.html'">

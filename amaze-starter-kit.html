@@ -686,53 +686,46 @@
             display: flex;
             /* flex-wrap: wrap; */
             justify-content: center;
+            /* Ensures cards stay centered */
             gap: 20px;
             padding: 20px;
-        }
-
+        } 
         .testing-card {
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
             width: 250px;
+            /* Consistent card width */
             background: #2E3C4E;
             padding: 20px;
             border-radius: 1.5rem;
-        }
-
-
+        } 
         .testing-card img {
-            width: 50px;
-            height: 50px;
+            width: 60px;
+            height: 60px;
             margin-bottom: 10px;
+            /* Space below the image */
         }
-
+ 
         .testing-card h6 {
-            font-size: 20px;
-            font-weight: bold;
-            margin-bottom: 10px;
+            font-size: 18px;
             color: white;
-            text-align: center;
-        }
-
+            margin-bottom: 10px;
+        } 
         .testing-card p {
-            margin-top: 4%;
             font-size: 14px;
             color: white;
-            text-align: center;
-        }
-
-
+        } 
         @media (max-width: 1024px) {
-            .testing-card {
-                flex: 1 1 calc(50% - 20px);
+            .testing-container {
+                flex-wrap: wrap;
             }
         }
 
         @media (max-width: 768px) {
             .testing-card {
-                flex: 1 1 100%;
+                width: 100%;
             }
         }
 
@@ -1511,43 +1504,51 @@
                 <div class="testing-card">
                     <img src="img/amazekit/webpage.svg" alt="Web Design and Development">
                     <h6>Web Design and Development</h6>
-                    <p>Transform your vision into reality with our website development services. At Amaze One we craft
-                        websites that not only establish your brand's unique identity but also enthrall customers,
-                        fostering business growth.</p>
+                    <p>At Amaze One, we create stunning, high-performance websites that establish your brand’s unique
+                        identity and captivate your audience. Our expertly crafted designs enhance user experience,
+                        engagement, and business growth, turning your vision into a powerful digital presence.</p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/logodesign.svg" alt="Logo and Branding Kit">
                     <h6>Logo and Branding Kit</h6>
-                    <p>We are logo design services USA, our vibrant logo concepts with harmonious colours, vector files
-                        for print, and captivating logo samples across diverse platforms to spark your design
-                        inspiration.</p>
+                    <p>We specialize in professional logo design that brings your brand to life with vibrant concepts,
+                        harmonious colors, and versatile vector files for both digital and print use. Our branding kits
+                        include captivating logo samples across diverse platforms, ensuring a strong, cohesive visual
+                        identity that inspires and resonates.
+                    </p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/digimarketing.svg" alt="Digital Marketing">
                     <h6>Digital Marketing</h6>
-                    <p>Unlock digital success through expert Search Engine Optimization, Google AdWords mastery,
-                        engaging Social Media posts & Ads on Facebook, Instagram, Twitter, and dynamic Lead Generation
-                        strategies.</p>
+                    <p>Unlock your brand’s full potential with our comprehensive digital marketing solutions. We
+                        specialize in expert SEO, Google Ads optimization, targeted social media campaigns on Facebook,
+                        Instagram, and Twitter, and powerful lead generation strategies to drive engagement, visibility,
+                        and conversions.</p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/sms.svg" alt="SMS and Email Marketing">
                     <h6>SMS and Email Marketing</h6>
-                    <p>Revolutionize marketing with our Bulk SMS/Email Pack Service - Send, monitor, and track SMS
-                        campaigns with precision and ease.</p>
+                    <p>Revolutionize your marketing strategy with our Bulk SMS & Email Pack Service. Effortlessly send,
+                        monitor, and track campaigns with precision, ensuring maximum reach, engagement, and impact for
+                        your brand.</p>
                 </div>
+
                 <div class="testing-card">
                     <img src="img/amazekit/seo.svg" alt="Search Engine Optimization">
                     <h6>Search Engine Optimization</h6>
-                    <p>Elevate your online presence with keyword research, website optimization, competitor analysis,
-                        backlink generation, and strategic directory listing.</p>
+                    <p>Enhance your online presence with strategic SEO solutions, including keyword research, website
+                        optimization, competitor analysis, backlink building, and directory listings. Stay ahead of the
+                        competition and attract the right audience with data-driven strategies</p>
                 </div>
-
-
             </div>
+
         </div>
-        <div class="stats-section">
-            <p style="color:white;text-align:center">WE RE ON A MISSION TO</p>
-            <h2>Help Business Grow Faster than Ever</h2>
+          <div class="stats-section">
+            <p style="color:white;text-align:center">We’re On A Mission</p>
+            <h2>Our mission is to Empower Businesses to Scale Faster Than Ever with Innovation and Technology.</h2>
             <div class="stats-container mt-5">
                 <div class="stat-box">
                     <h2>10+</h2>
@@ -1559,7 +1560,7 @@
                 </div>
                 <div class="stat-box">
                     <h2>80+</h2>
-                    <span><img src="img/about-us/mobile app.png"></span> <label>Mobile Apps <br /> Developed</label>
+                    <san><img src="img/about-us/mobile app.png"></san> <label>Mobile Apps <br /> Developed</label>
                 </div>
                 <div class="stat-box">
                     <h2>200+</h2>
