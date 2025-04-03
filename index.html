@@ -2580,7 +2580,7 @@
                         var message = document.getElementById('MessageID').value;
                         var emailBody = `
                 <p>Dear Team,</p>
-                <p>We have received an enquiry from the website. Below are the details:</p>
+                <p>We have received an enquiry related to <strong>digiClinic</strong> from the website. Below are the details:</p>
                 <table  cellpadding="5" cellspacing="0" style="border-collapse: collapse;">
                     <tr>
                         <td><strong>First Name:</strong></td>
@@ -2607,8 +2607,8 @@
                             type: "POST",
                             contentType: "application/json",
                             data: JSON.stringify({
-                                "To": "meghana@amazeinc.in",
-                                "CC": ["chethana@amazeinc.in"],
+                                "To": "sales@amazeone.com.au",
+                                "CC": ["judson@amazeinc.in"],
                                 "BCC": [],
                                 "Subject": "Enquiry from website",
                                 "Body": emailBody,
@@ -2628,7 +2628,7 @@
                                 swal('There was an error sending the email. Please try again later.');
                                 console.error("Error sending email:", xhr.responseText);
                             }
-                            
+
                         });
                     }
                 }
