@@ -1439,7 +1439,7 @@
     <script>
         document.getElementById("year").innerHTML = new Date().getFullYear();
     </script>
-    <script>
+   <script>
         function Save() {
             if (document.getElementById('FirstNameID').value == '') {
                 swal('Please Enter First Name.');
@@ -1458,59 +1458,64 @@
                 var isemailID = document.getElementById("EmailAddressID").value;
                 if (reg.test(isemailID) == false) {
                     swal('Please enter a valid email.');
-                }
-                else {
-                    // $.post("https://103.12.1.103/EcoworkxAPI/Master/SendMailcomman",
-                    //     {
-                    //         "emailto": "sekhar.amazeinc@gmail.com",
-                    //         "emailsubject": "ENQUIRY FROM WEBSITE",
-                    //         "FromEmail": "mauly@amazeinc.in",
-                    //         "ContentType": "text/html",
-                    //         "emailbody": 'The below has enquired on Amazeone Philippines Website. Please contact them. <br> <b>Name : </b>' + document.getElementById("FirstNameID").value +
-                    //             '<b>Email ID : </b>' + document.getElementById("EmailAddressID").value + '<br>' +
-                    //             '<b>Phone Number : </b>' + document.getElementById("phonenumber").value + '<br>' +
-                    //             '<b>Message : </b>' + document.getElementById("MessageID").value
-                    //     },
-                    //     function (data, status) {
-                    //         swal('Thank you. Our team will get back to you soon.');
-                    //         document.getElementById("FirstNameID").value = '';
-                    //         document.getElementById("EmailAddressID").value = '';
-                    //         document.getElementById("MessageID").value = '';
-                    //         document.getElementById("phonenumber").value = '';
-
-                    //     });
+                } else {
+                    var firstName = document.getElementById('FirstNameID').value;
+                    var emailAddress = document.getElementById('EmailAddressID').value;
+                    var phoneNumber = document.getElementById('phonenumber').value;
+                    var message = document.getElementById('MessageID').value;
+                    var emailBody = `
+           <p>Dear Team,</p>
+           <p>We have received an enquiry from the website. Below are the details:</p>
+           <table  cellpadding="5" cellspacing="0" style="border-collapse: collapse;">
+               <tr>
+                   <td><strong>First Name:</strong></td>
+                   <td>${firstName}</td>
+               </tr>
+               <tr>
+                   <td><strong>Email Address:</strong></td>
+                   <td>${emailAddress}</td>
+               </tr>
+               <tr>
+                   <td><strong>Phone Number:</strong></td>
+                   <td>${phoneNumber}</td>
+               </tr>
+               <tr>
+                   <td><strong>Message:</strong></td>
+                   <td>${message}</td>
+               </tr>
+           </table>
+           <p>Best regards,<br>Website Enquiry Form</p>
+       `;
 
                     $.ajax({
-
                         url: "https://103.12.1.103/AmazeAPI/Master/SendEmail",
                         type: "POST",
                         contentType: "application/json",
                         data: JSON.stringify({
                             "To": "contact@amazeone.ph",
                             "CC": ["jean@amazeone.ph", "judson@amazeinc.in"],
-                            "BCC": [],
                             "Subject": "Enquiry from website",
-                            "Body": "Enquiry from website"
+                            "Body": emailBody,
+                            "IsHtml": true
                         }),
                         success: function (response) {
-                            console.log("Email sent successfully", response);
-                        },
-                        error: function (xhr, status, error) {
-                            console.error("Error sending email", xhr.responseText);
-                        }
-                    },
-                        function (data, status) {
                             swal('Thank you. Our team will get back to you soon.');
+
                             document.getElementById("FirstNameID").value = '';
                             document.getElementById("EmailAddressID").value = '';
-                            document.getElementById("MessageID").value = '';
                             document.getElementById("phonenumber").value = '';
-
-                        });
+                            document.getElementById("MessageID").value = '';
+                        },
+                        error: function (xhr, status, error) {
+                            swal('There was an error sending the email. Please try again later.');
+                            console.error("Error sending email:", xhr.responseText);
+                        }
+                    });
                 }
             }
         }
     </script>
+
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             let currentPage = window.location.pathname.split("/").pop();
