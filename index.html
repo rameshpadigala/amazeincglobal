@@ -19,7 +19,8 @@
         gtag('js', new Date());
 
         gtag('config', 'G-VSEZWV53Q3');
-    </script> <link href="img/common/urlicon.png" rel="icon">
+    </script>
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -801,16 +802,16 @@
         }
 
         .dropdown-content {
-    display: none;
-    position: absolute;
-    top: 33px;
-    background-size: cover;
-    background-color: #fff;
-    min-width: 120rem;
-    min-height: 20rem;
-    z-index: 1;
-    transform: translateX(-45%);
-}
+            display: none;
+            position: absolute;
+            top: 33px;
+            background-size: cover;
+            background-color: #fff;
+            min-width: 120rem;
+            min-height: 20rem;
+            z-index: 1;
+            transform: translateX(-45%);
+        }
 
         .dropdown-content label {
             color: grey;
@@ -1528,15 +1529,7 @@
             font-size: 14px;
             font-weight: 500;
         }
-
-
-        .highlight {
-            /* background-color: #5577FF !important;*/
-        }
-
-
-
-
+ 
         .main-info-card {
             background-color: #3788CC;
             border-radius: 15px;
@@ -1592,9 +1585,7 @@
             width: 100%;
         }
 
-        .highlight-item {
-            /*background-color: #5577FF;*/
-        }
+       
 
         .image-div {
             display: flex;
@@ -1688,9 +1679,9 @@
         }
 
         .dropdowncard:hover {
-    background-color: #336699;
-    color: #fff;
-}
+            background-color: #336699;
+            color: #fff;
+        }
 
         .one label {
             font-size: 12px !important;
@@ -1935,6 +1926,108 @@
             font-weight: bold;
             justify-content: center;
         }
+
+
+
+
+        .modal {
+            display: none;
+            /* Hidden by default */
+            position: fixed;
+            z-index: 1;
+            /* Sit on top */
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            /* Enable scroll if needed */
+            background-color: rgb(0, 0, 0);
+            /* Fallback color */
+            background-color: rgba(0, 0, 0, 0.4);
+            /* Black with opacity */
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 45%;
+        }
+
+        @media (max-width: 600px) {
+            .modal-content {
+                width: 100%;
+                /* margin: 10% auto; */
+            }
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: black;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .input-group {
+            display: flex;
+            align-items: center;
+            background: #fff;
+            border: 1px solid #A8B5C2;
+            border-radius: 5px;
+            padding: 1%;
+            margin-bottom: 15px;
+        }
+
+        .input-group i {
+            margin-right: 10px;
+            color: gray;
+        }
+
+        .input-group input,
+        .input-group textarea {
+            width: 100%;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+
+        .input-row {
+            display: flex;
+            gap: 10px;
+        }
+
+        .input-row .input-group {
+            flex: 1;
+        }
+
+
+
+
+        @media (max-width: 500px) {
+            .input-row {
+                flex-direction: column;
+            }
+        }
+
+        .input-group ::placeholder {
+            color: lightgrey;
+            opacity: 1;
+        }
     </style>
 
     <!-- Google tag (gtag.js) -->
@@ -2067,59 +2160,60 @@
                                         <div class="col-lg-9">
                                             <div class="row">
                                                 <div class="col-lg-3 me-4 card dropdowncard"
-     onclick="window.location.href='mobile-app-development.html'">
-    <div class="cardbox">
-        <h5>Mobile App Development</h5>
-        <img src="img/services/mobApp.svg"
-             style="width:40px;height:45px" />
-    </div>
-    <p style="font-size: 14px; ">
-        Transform Your Ideas into Powerful Mobile Apps with Our
-        Expert Development Services
-    </p>
-</div>
-<div class="col-lg-3 me-4 card dropdowncard"
-     onclick="window.location.href='web-app-development.html'">
-    <div class="cardbox">
-        <h5>Web App Development</h5>
-        <img src="img/services/webApp.svg"
-             style="width:40px;height:45px" />
-    </div>
-    <p style="font-size: 14px; ">
-        Unlock the Full Potential of Web Technology with Our
-        Cutting-Edge Web App Development
-    </p>
-</div>
-<div class="col-lg-3 me-4 card dropdowncard"
-     onclick="window.location.href='amaze-starter-kit.html'">
-    <div class="cardbox">
-        <h5>Amaze Starter Kit</h5>
-        <img src="img/services/amazeKit.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">
-        Get Your App Off the Ground with our Comprehensive Amaze
-        Starter Kit
-    </p>
-</div>
-<div class="col-lg-3 me-4 mt-3 card dropdowncard"
-     onclick="window.location.href='application-testing.html'">
-    <div class="cardbox">
-        <h5>Application Testing</h5>
-        <img src="img/services/apptesting.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">
-        Ensure Flawless Performance and Exceptional Quality with Our
-        Application Testing Services
-    </p>
-</div>
-<div class="col-lg-3 me-4 mt-3 card dropdowncard"
-     onclick="window.location.href='digital-marketing.html'">
-    <div class="cardbox">
-        <h5>digital Marketing</h5>
-        <img src="img/services/digitalMarket.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Expert digital marketing for business success</p>
-</div>
+                                                    onclick="window.location.href='mobile-app-development.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Mobile App Development</h5>
+                                                        <img src="img/services/mobApp.svg"
+                                                            style="width:40px;height:45px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">
+                                                        Transform Your Ideas into Powerful Mobile Apps with Our
+                                                        Expert Development Services
+                                                    </p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 card dropdowncard"
+                                                    onclick="window.location.href='web-app-development.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Web App Development</h5>
+                                                        <img src="img/services/webApp.svg"
+                                                            style="width:40px;height:45px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">
+                                                        Unlock the Full Potential of Web Technology with Our
+                                                        Cutting-Edge Web App Development
+                                                    </p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 card dropdowncard"
+                                                    onclick="window.location.href='amaze-starter-kit.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Amaze Starter Kit</h5>
+                                                        <img src="img/services/amazeKit.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">
+                                                        Get Your App Off the Ground with our Comprehensive Amaze
+                                                        Starter Kit
+                                                    </p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 mt-3 card dropdowncard"
+                                                    onclick="window.location.href='application-testing.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Application Testing</h5>
+                                                        <img src="img/services/apptesting.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">
+                                                        Ensure Flawless Performance and Exceptional Quality with Our
+                                                        Application Testing Services
+                                                    </p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 mt-3 card dropdowncard"
+                                                    onclick="window.location.href='digital-marketing.html'">
+                                                    <div class="cardbox">
+                                                        <h5>digital Marketing</h5>
+                                                        <img src="img/services/digitalMarket.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Expert digital marketing for business
+                                                        success</p>
+                                                </div>
                                                 <!-- <div class="col-lg-3 me-4 mt-3 card dropdowncard"
                                                     onclick="window.location.href='ecommerce-seo-services.html'">
                                                     <div class="cardbox">
@@ -2268,6 +2362,27 @@
                 <div class="carousel-container showinweb">
 
                     <div class="carousel">
+                        <div class="slide" id="four"
+                            style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover; background-position: center; justify-content: flex-end">
+                            <div class="content-box">
+                                <div class="title"
+                                    style="color: #4285F4; margin-top: 17px !important;margin-bottom:0px">Try digiClinic
+                                    for FREE!<br>Limited-Time Offer!</div>
+                                <div class="description">
+                                    <p style="color: #4285F4"> Get <strong>1 MONTH FREE</strong> and experience the
+                                        <strong>all-in-one clinic management platform</strong> designed for doctors and
+                                        healthcare professionals!
+                                    </p>
+                                    <p style="color: #4285F4">
+                                        <strong>Promo Rate:</strong> As low as <strong>₱750/month</strong> or
+                                        <strong>₱8,100/year</strong><br>
+                                        <strong> Register today and simplify your practice!</strong>
+                                    </p>
+                                </div>
+                                <a href="#" class="read-more" style="background-color: #4285F4;color:white"
+                                    id="registerBtn">Register Here</a>
+                            </div>
+                        </div>
                         <div class="slide" id="one"
                             style="background-image: url('img/index/digioffice_carousel.svg'); background-size: cover; background-position: center;">
                             <div class="content-box">
@@ -2319,31 +2434,172 @@
                             </div>
                         </div>
 
-                        <div class="slide" id="four"
-                            style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover; background-position: center; justify-content: flex-end">
-                            <div class="content-box">
-                                <div class="title"
-                                    style="color: #4285F4; margin-top: 17px !important;margin-bottom:0px">Try digiClinic
-                                    for FREE!<br>Limited-Time Offer!</div>
-                                <div class="description">
-                                    <p style="color: #4285F4"> Get <strong>1 MONTH FREE</strong> and experience the
-                                        <strong>all-in-one clinic management platform</strong> designed for doctors and
-                                        healthcare professionals!</p>
-                                    <p style="color: #4285F4">
-                                        <strong>Promo Rate:</strong> As low as <strong>₱750/month</strong> or <strong>₱8,100/year</strong><br>
-                                        <strong> Register today and simplify your practice!</strong>
-                                    </p>
-                                </div>
-                                <a href="https://digiclinicapp.com/" class="read-more"
-                                    style="background-color: #4285F4;color:white">Register Here</a>
-                            </div>
-                        </div>
+
                     </div>
                 </div>
             </div>
             <div class="col-1"></div>
         </div>
+        <div class="row">
+            <div id="myModal" class="modal">
+                <div class="modal-content">
 
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center;flex-direction: row;  padding: 5px;">
+                        <h2 style="color:#4285F4">Register here</h2>
+                        <img src="img/common/close.png" style="width: 20px;" id="closeBtn" />
+                    </div>
+                    <form>
+                        <div class="input-group">
+                            <img src="img/icons/ic-person.svg" />
+                            <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID" required>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="input-group">
+                                <img src="img/icons/ic-call.svg" />
+                                <input type="text" class="form-control" placeholder="Phone Number" id="phonenumber"
+                                    required>
+                            </div>
+                            <div class="input-group">
+                                <img src="img/icons/ic-email.svg" />
+                                <input type="email" class="form-control" placeholder="Your Email" id="EmailAddressID"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <textarea placeholder="Your message..." id="MessageID" required></textarea>
+                        </div>
+
+                        <button class="submibtn mt-3"
+                            style="background-color: #4285F4;border: 1px solid #4285F4;color:#fff;padding:2%;"
+                            onclick="Save()">
+                            <img src="img/about-us/Send.png" />Register Now
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                var modal = document.getElementById("myModal");
+                var btn = document.getElementById("registerBtn");
+                var span = document.getElementById("closeBtn");
+                var carousel = document.querySelector(".carousel");
+
+                btn.onclick = function () {
+                    modal.style.display = "block";
+                    carousel.style.animationPlayState = "paused";
+                };
+
+                span.onclick = function () {
+                    modal.style.display = "none";
+                    carousel.style.animationPlayState = "paused";
+                };
+
+                window.onclick = function (event) {
+                    if (event.target == modal) {
+                        modal.style.display = "none";
+                        carousel.style.animationPlayState = "paused";
+                    }
+                };
+
+                document.getElementById("registrationForm").addEventListener("submit", function (e) {
+                    e.preventDefault();
+                    var phone = document.getElementById("phone").value;
+                    var email = document.getElementById("email").value;
+                    console.log("Phone: " + phone + ", Email: " + email);
+                    alert("Thank you for registering! We will contact you soon.");
+                    modal.style.display = "none";
+                    carousel.style.animationPlayState = "running";
+                });
+            });
+
+
+
+        </script>
+
+        <script>
+            function Save() {
+                if (document.getElementById('FirstNameID').value == '') {
+                    swal('Please Enter First Name.');
+                }
+                else if (document.getElementById('EmailAddressID').value == '') {
+                    swal('Please Enter EmailID');
+                }
+                else if (document.getElementById('phonenumber').value == '') {
+                    swal('Please Enter Phone number');
+                }
+                else if (document.getElementById('MessageID').value == '') {
+                    swal('Please Enter Message');
+                }
+                else {
+                    var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                    var isemailID = document.getElementById("EmailAddressID").value;
+                    if (reg.test(isemailID) == false) {
+                        swal('Please enter a valid email.');
+                    } else {
+                        var firstName = document.getElementById('FirstNameID').value;
+                        var emailAddress = document.getElementById('EmailAddressID').value;
+                        var phoneNumber = document.getElementById('phonenumber').value;
+                        var message = document.getElementById('MessageID').value;
+                        var emailBody = `
+                <p>Dear Team,</p>
+                <p>We have received an enquiry related to <strong>digiClinic</strong> from the website. Below are the details:</p>
+                <table  cellpadding="5" cellspacing="0" style="border-collapse: collapse;">
+                    <tr>
+                        <td><strong>First Name:</strong></td>
+                        <td>${firstName}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Email Address:</strong></td>
+                        <td>${emailAddress}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Phone Number:</strong></td>
+                        <td>${phoneNumber}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Message:</strong></td>
+                        <td>${message}</td>
+                    </tr>
+                </table>
+                <p>Best regards,<br>Website Enquiry Form</p>            `
+                        debugger
+                        $.ajax({
+
+                            url: "https://103.12.1.103/AmazeAPI/Master/SendEmail",
+                            type: "POST",
+                            contentType: "application/json",
+                            data: JSON.stringify({
+                                "To": "contact@amazeone.co",
+                                "CC": ["jean@amazeone.ph", "judson@amazeinc.in"],
+                                "BCC": [],
+                                "Subject": "Enquiry from website",
+                                "Body": emailBody,
+                                "IsHtml": true
+                            }),
+                            success: function (response) {
+                                swal('Thank you. Our team will get back to you soon.');
+
+                                document.getElementById("FirstNameID").value = '';
+                                document.getElementById("EmailAddressID").value = '';
+                                document.getElementById("phonenumber").value = '';
+                                document.getElementById("MessageID").value = '';
+                                modal.style.display = "none";
+                                carousel.style.animationPlayState = "running";
+                            },
+                            error: function (xhr, status, error) {
+                                swal('There was an error sending the email. Please try again later.');
+                                console.error("Error sending email:", xhr.responseText);
+                            }
+
+                        });
+                    }
+                }
+            }
+        </script>
         <div class="carousel-container mobile-view showinmob">
             <div class="carousel">
                 <div class="slidemobile" id="one"
@@ -2376,7 +2632,8 @@
                     <div class="slidemobile-webdigicard-content">
                         <h2 style="font-weight: 700; color: white;">Build Smarter with digiCMS!</h2>
                         <p>Take control of your construction projects with <strong>digiCMS</strong>, the complete and
-                            <strong>cost-effective</strong> solution for seamless project management.</p>
+                            <strong>cost-effective</strong> solution for seamless project management.
+                        </p>
                         <p><strong>Digitize Your Construction Projects Today!</strong></p>
                         <a href="digicms.html" class="read-more-mobile" style="color: #72010d">Get Started</a>
                     </div>
@@ -2386,9 +2643,15 @@
                     style="background-image: url('img/index/digiclinic_carousel_mobile.png'); justify-content: flex-end">
                     <div class="slidemobile-webdigicard-content" style="margin: 0 auto 0 50%;">
                         <h2 style="font-weight: 700; color: #4285F4;">Try digiClinic for FREE!</h2>
-                        <p style="color: #4285F4">Get <strong>1 MONTH FREE</strong> and experience the <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare professionals!</p>
-                        <p style="color: #4285F4"><strong>Promo Rate:</strong> As low as <strong>$750/month</strong> or <strong>$8,100/year</strong></p>
-                        <a href="https://digiclinicapp.com/" class="read-more-mobile" style="background-color: #4285F4;color:white">Register Here</a>
+                        <p style="color: #4285F4">Get <strong>1 MONTH FREE</strong> and experience the
+                            <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare
+                            professionals!
+                        </p>
+                        <p style="color: #4285F4"><strong>Promo Rate:</strong> As low as <strong>$750/month</strong> or
+                            <strong>$8,100/year</strong>
+                        </p>
+                        <a href="https://digiclinicapp.com/" class="read-more-mobile"
+                            style="background-color: #4285F4;color:white">Register Here</a>
                     </div>
                 </div>
             </div>
@@ -2759,7 +3022,8 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo and discover how Amaze One empowers you with the insights  <br /> to set the right goals and the tools to achieve them seamlessly.
+                    Book a personalized demo and discover how Amaze One empowers you with the insights <br /> to set the
+                    right goals and the tools to achieve them seamlessly.
                 </label><br />
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"
                     onclick="window.location.href='reach-us.html'">
