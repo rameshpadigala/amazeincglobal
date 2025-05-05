@@ -1977,13 +1977,12 @@
                         type: "POST",
                         contentType: "application/json",
                         data: JSON.stringify({
-                            "To": "sales@amazeone.com.au",
-                            "CC": ["judson@amazeinc.in"],
-                            "BCC": [],
-                            "Subject": "Enquiry from website",
-                            "Body": emailBody,
-                            "IsHtml": true
-                        }),
+                        "To": "sales@amazeone.com.au",
+                        "CC": ["judson@amazeinc.in"],
+                        "BCC": [],
+                        "Subject": "Enquiry from website",
+                        "Body": emailBody 
+                    }),
                         success: function (response) {
                             swal('Thank you. Our team will get back to you soon.');
 
