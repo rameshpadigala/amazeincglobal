@@ -1461,7 +1461,7 @@
     <script>
         document.getElementById("year").innerHTML = new Date().getFullYear();
     </script>
-     <script>
+    <script>
         function Save() {
             if (document.getElementById('FirstNameID').value == '') {
                 swal('Please Enter First Name.');
@@ -1508,7 +1508,7 @@
            </table>
            <p>Best regards,<br>Website Enquiry Form</p>
        `;
-
+  
                     $.ajax({
                         url: "https://103.12.1.103/AmazeAPI/Master/SendEmail",
                         type: "POST",
@@ -1523,7 +1523,7 @@
                         }),
                         success: function (response) {
                             swal('Thank you. Our team will get back to you soon.');
-
+  
                             document.getElementById("FirstNameID").value = '';
                             document.getElementById("EmailAddressID").value = '';
                             document.getElementById("phonenumber").value = '';
