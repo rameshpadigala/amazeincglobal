@@ -1721,13 +1721,15 @@
 
         .slide {
             min-width: 100%;
-            height: 85vh;
+            height: 65vh;
             display: flex;
             align-items: center;
             justify-content: flex-start;
             padding: 20px;
-            background: linear-gradient(white, #E6FAFE);
+            /* background: linear-gradient(white, #E6FAFE); */
             border-radius: 20px;
+            margin-left: 30px;
+            text-align: center;
         }
 
         /* Add the animation keyframes for slide animation */
@@ -2380,12 +2382,11 @@
     <main style="margin-top:70px">
         <div class="row">
             <div class="col-1"></div>
-            <div class="col-10">
-                <div class="carousel-container showinweb">
-
-                    <div class="carousel">
-                        <div class="slide" id="one"
-                            style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover; background-position: center; justify-content: flex-end">
+            <div class="col-10 carousel">
+                <!-- <div class="carousel-container showinweb"> -->
+                <!-- <div class="carousel"> -->
+                    <div class="slide" id="one">
+                        <!-- style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover;  justify-content: flex-end">
                             <div class="content-box">
                                 <div class="title"
                                     style="color: #4285F4; margin-top: 17px !important;margin-bottom:0px">
@@ -2406,13 +2407,11 @@
                                 </div>
                                 <a href="#" class="read-more" style="background-color: #4285F4;color:white"
                                     id="registerBtn">Register Here</a>
-                            </div>
-                        </div>
-
-
-
-                        <div class="slide" id="two"
-                            style="background-image: url('img/index/digioffice_carousel.svg'); background-size: cover; background-position: center;">
+                            </div> -->
+                        <img src="img\index\digiclinic_carousel.jpg" alt="" style="width:95%; height:100%;">
+                    </div>
+                    <div class="slide" id="two">
+                        <!-- style="background-image: url('img/index/digioffice_carousel.svg'); background-size: cover; background-position: center;">
                             <div class="content-box">
                                 <div class="title">The Future of HR is Here!</div>
                                 <div class="description">
@@ -2423,10 +2422,11 @@
                                     </p>
                                 </div>
                                 <a href="https://digiofficeapp.com/" class="read-more">Enquire Now</a>
-                            </div>
-                        </div>
-                        <div class="slide" id="three"
-                            style="background-image: url('img/index/digicrm_carousel.png'); background-size: cover; background-position: center;">
+                            </div> -->
+                        <img src="img\index\digioffice_carousel.jpg" alt="" style="width:95%; height:100%;">
+                    </div>
+                    <div class="slide" id="three">
+                        <!-- style="background-image: url('img/index/digicrm_carousel.png'); background-size: cover; background-position: center;">
                             <div class="content-box">
                                 <div class="title">
                                     Supercharge Your Sales with digiCRM!
@@ -2440,37 +2440,38 @@
                                 </div>
                                 <a href="digicrm.html" class="read-more"
                                     style="margin-top:30%;background-color:#14C4FF;color:white">Grow with us</a>
-                            </div>
-                        </div>
-
-                        <div class="slide" id="four"
-                            style="background-image: url('img/index/digiCMS_carousel.svg'); background-size: cover; background-position: center;">
-                            <div class="content-box">
-                                <div class="title" style="width:150%">
-                                    Build Smarter with digiCMS – Your All-in-One
-                                    Construction Management Platform!
-                                </div>
-                                <div class="description">
-                                    <p>
-                                        Take control of your construction projects with <strong>digiCMS</strong>, the
-                                        complete and <strong>cost-effective</strong> solution for seamless project
-                                        management.
-                                    </p>
-                                    <p>
-                                        <strong>
-                                            Digitize Your Construction Projects Today!
-                                        </strong>
-                                    </p>
-                                </div>
-                                <a href="digicms.html" class="read-more" style="color: #72010d">
-                                    Get Started
-                                </a>
-                            </div>
-                        </div>
-
-
+                            </div> -->
+                        <img src="img\index\digicrm_carousel.jpg" alt="" style="width:95%; height:100%;">
                     </div>
-                </div>
+
+                    <!-- <div class="slide" id="four"
+                    style="background-image: url('img/index/digiCMS_carousel.svg'); background-size: cover; background-position: center;">
+                    <div class="content-box">
+                        <div class="title" style="width:150%">
+                            Build Smarter with digiCMS – Your All-in-One
+                            Construction Management Platform!
+                        </div>
+                        <div class="description">
+                            <p>
+                                Take control of your construction projects with <strong>digiCMS</strong>, the
+                                complete and <strong>cost-effective</strong> solution for seamless project
+                                management.
+                            </p>
+                            <p>
+                                <strong>
+                                    Digitize Your Construction Projects Today!
+                                </strong>
+                            </p>
+                        </div>
+                        <a href="digicms.html" class="read-more" style="color: #72010d">
+                            Get Started
+                        </a>
+                    </div>
+                </div> -->
+
+
+                <!-- </div> -->
+                <!-- </div> -->
             </div>
             <div class="col-1"></div>
         </div>
@@ -2940,40 +2941,54 @@
         <div class="main-wrapper">
             <div class="text-section">
                 <label style="color: #000; font-size: 30px; "><b>Service Catalog</b></label>
-                <h2 style="font-size: 25px;"><b>Unleashing Innovation and Efficiency</b></h2>
-                <p style="color: #6a7682; font-size: 18px ">
-                    Maximize Your Business Potential with our Expert IT
-                    Consulting.
-                </p>
+                <h2 style="font-size: 24px;"><b>Driving Innovation and Efficiency for Australian Businesses</b></h2>
+                <label style="color: black; font-size: 17px ">
+                    <b> Unlock your full potential with expert IT consulting trusted across Australia.</b>
+
+                </label>
                 <div class="services">
                     <div class="service">
                         <img src="img/index/websitecloud.png" alt="Website and Cloud Solutions" class="service-icon">
                         <div class="service-content">
-                            <h3>Website and Cloud Solutions</h3>
-                            <p>
-                                We craft an extensive range of web design and development services and deploy web
-                                applications, as well as cloud-based solutions.
-                            </p>
+                            <h2><b>Website and Cloud Solutions</b></h2>
+                            <label>
+                                <b style="font-size: 17px;">Smart, Scalable Digital Solutions for the Australian
+                                    Market</b><br />
+                                We design and develop modern websites, eCommerce platforms, and cloud-native
+                                applications tailored to local businesses—from sole traders to large enterprises. Our
+                                solutions are built for performance, security, and scalability, hosted on
+                                Australian-based servers where required.
+                            </label>
                         </div>
                     </div>
                     <div class="service">
                         <img src="img/index/mobile_development.png" alt="Mobile Development Icon" class="service-icon">
                         <div class="service-content">
-                            <h3>Mobile Application Development</h3>
-                            <p>
-                                Our team creates seamless interfaces, designs, develops, and deploys constantly evolving
-                                mobile apps for iOS and Android platforms.
-                            </p>
+                            <h2>
+                                <b>Mobile Application Development</b>
+                            </h2>
+                            <label>
+                                <b stye="font-size: 17px;">User-Friendly Apps for iOS and Android, Built for Aussie
+                                    Users</b><br />
+                                Our team delivers intuitive, high-performance mobile apps that meet the expectations of
+                                Australia’s mobile-first market. From concept to deployment, we build apps that engage
+                                users and drive growth, with ongoing updates to keep up with evolving platforms and
+                                regulations.
+
+                            </label>
                         </div>
                     </div>
                     <div class="service">
                         <img src="img/index/applicationtest.png" alt="Application Testing" class="service-icon">
                         <div class="service-content">
-                            <h3>Application Testing</h3>
-                            <p>
-                                Ensure flawless performance and exceptional quality with our application testing
-                                services. Your application's features work as intended.
-                            </p>
+                            <h2><b>Application Testing</b></h2>
+                            <label><b style="font-size: 17px;"> Rigorous Quality Assurance for Reliable
+                                    Performance</b><br />
+                                We provide comprehensive testing services to ensure your software performs flawlessly
+                                across devices and platforms. Whether you’re launching a startup MVP or scaling an
+                                enterprise system, we help you deliver a reliable, bug-free experience to Australian
+                                users.
+                            </label>
                         </div>
                     </div>
                 </div>
@@ -3005,8 +3020,11 @@
                     </div>
                 </div>
                 <p class="frame-description">
-                    Where the Magic happens Steering brands, we're the navigators of reach, the
-                    architects of online presence, and the alchemists of ROI.
+                    <b style="color: black;">Where the magic happens.</b><br />
+                    We help Australian brands cut through the noise steering strategy, building presence, and turning
+                    clicks into real ROI. Think of us as your digital navigators and growth partners in the
+                    ever-evolving online world.
+
                 </p>
 
                 <!--<div class="link-container" onclick="window.location.href='digital-marketing.html'">
@@ -3020,7 +3038,7 @@
                 <img src="img/index/searchengineframe.png" class="frame-icon" />
                 <div class="row mt-2">
                     <div class="col-lg-10" style="text-align:right">
-                        <h6 class="frame-section">Search Engine Optimization</h6>
+                        <h6 class="frame-section">Search Engine Optimisation (SEO)</h6>
                     </div>
                     <div class="col-lg-2">
                         <button class="digicardbutton" onclick="window.location.href='seo-services.html'">
@@ -3029,8 +3047,11 @@
                     </div>
                 </div>
                 <p class="frame-description">
-                    Elevate your online presence with keyword research, website optimization,
-                    competitor analysis, backlink generation, and strategic directory listing.
+                    <b style="color: black;"> Be found where it matters most.</b><br />
+                    Boost your online visibility with targeted keyword research, on-site optimisation, competitor
+                    analysis, quality backlink strategies,
+                    and listings in trusted Australian directories so your customers find you first, not your
+                    competitors.
                 </p>
 
 
@@ -3051,15 +3072,21 @@
                     </div>
                 </div>
                 <p class="frame-description">
-                    Start small, dream big Ignite your journey with the Amaze Starter Kit
-                    Explore 10+ realms of wonder with the Amaze Starter Kit; Innovation & Digital Transformation.
+                    <b style="color: black;">Start small. Dream big. Scale smart.</b><br />
+                    Kickstart your digital journey with the Amaze Starter Kit. Your gateway to over 10 powerful tools
+                    designed to fuel innovation and fast-track transformation for Australian businesses.
                 </p>
             </div>
         </div>
 
         <div class="stats-section">
-            <p style="color:white;text-align:center">WE’RE ON A MISSION TO</p>
-            <h2>Our mission is to Empower Businesses to Scale Faster Than Ever with Innovation and Technology.</h2>
+            <h2 style="color:white;text-align:center">
+                We’re on a Mission to Help Aussie Businesses Grow Smarter and Faster
+            </h2>
+            <label style="font-size: 19px;">
+                Our mission is to empower businesses across Australia to scale with confidence through innovative,
+                reliable, and future-ready technology solutions.
+            </label>
             <div class="stats-container mt-5">
                 <div class="stat-box">
                     <h2>10+</h2>
@@ -3089,11 +3116,14 @@
             </div>
             <div class="col-12 col-lg-7 text-center text-lg-left">
                 <p style="color:#fff">CONNECT WITH US</p>
-                <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
+                <h1 class="mt-2" style="color:#fff"><b>Ready to Take Your Business Further?</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo and discover how Amaze One empowers you with the insights <br /> to set the
-                    right goals and the tools to achieve them seamlessly.
+                    Have a chat with our local experts and see how Amaze One can help transform the way you work.<br />
+                    Book a personalised demo today and discover how our Aussie-ready tools and insights can help you set
+                    the<br /> right goals and actually hit them.
                 </label><br />
+
+                <br />
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"
                     onclick="window.location.href='reach-us.html'">
                     <img src="img/about-us/Send.png" alt="Send Enquiry" />Send Enquiry
@@ -3111,10 +3141,9 @@
         <div class="footer-container">
             <div class="footer-logo">
                 <img src="img/common/logo.png" alt="Amaze One Logo">
-                <p>
-                    Amaze One is a global leader in IT services, empowering enterprises worldwide to thrive in the
-                    digital landscape. Your business has a purpose—we provide the technology to drive it forward.
-                </p>
+                <label><b style="color:black">Amaze One</b> is a global IT solutions provider with a strong local
+                    presence in Australia, helping businesses of all sizes thrive in today’s digital landscape. Your
+                    business has a purpose. We deliver the technology and local expertise to drive it forward.</label>
             </div>
 
             <div class="footer-links">
