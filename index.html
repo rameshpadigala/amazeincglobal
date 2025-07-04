@@ -1711,13 +1711,59 @@
         .carousel {
             display: flex;
             transition: transform 0.5s ease-in-out;
-            animation: slideAnimation 20s infinite;
+            /* animation: slideAnimation 20s infinite; */
         }
 
-        .carousel:hover {
-            animation-play-state: paused;
+        .carousel-btn {
+            border: 2px solid #003366;
+            border-radius: 20px;
+            background: none;
+            color: #003366;
+            padding: 8px 15px;
             cursor: pointer;
+            z-index: 1000;
+            transition: background-color 0.3s, color 0.3s;
         }
+
+        .carousel-btn:hover {
+            background: #003366 !important;
+            color: white !important;
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            margin: 0 5px;
+            background-color: transparent;
+            border: 2px solid #717171;
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .carousel-dot.active {
+            background-color: darkblue;
+            transform: scale(1.2);
+            border: 2px solid darkblue;
+        }
+
+        .carousel-controls {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            margin-bottom: 40px;
+            align-items: baseline;
+        }
+
 
         .slide {
             min-width: 100%;
@@ -1726,10 +1772,10 @@
             align-items: center;
             justify-content: flex-start;
             padding: 20px;
-            background: linear-gradient(white, #E6FAFE);
+            /* background: linear-gradient(white, #E6FAFE); */
             border-radius: 20px;
             text-align: center;
-            margin-left: 20px;
+            margin-left: 29px;
         }
 
         /* Add the animation keyframes for slide animation */
@@ -2382,94 +2428,47 @@
     <main style="margin-top:70px">
         <div class="row">
             <div class="col-1"></div>
-            <div class="col-10 carousel container mt-5">
-                <!-- <div class="carousel-container showinweb"> -->
 
-                <div class="slide" id="one">
-                    <!-- style="background-image: url('img/index/digiclinic_carousel.png'); background-size: cover;  justify-content: flex-end">
-                            <div class="content-box">
-                                <div class="title"
-                                    style="color: #4285F4; margin-top: 17px !important;margin-bottom:0px">
-                                    Try digiClinic
-                                    for FREE!<br>Limited-Time Offer!
-                                </div>
-                                <div class="description">
-                                    <p style="color: #4285F4">
-                                        Get <strong>1 MONTH FREE</strong> and experience the
-                                        <strong>all-in-one clinic management platform</strong> designed for doctors and
-                                        healthcare professionals!
-                                    </p>
-                                    <p style="color: #4285F4">
-                                        <strong>Promo Rate:</strong> As low as <strong>$50/month</strong> or
-                                        <strong>$550/year</strong><br>
-                                        <strong> Register today and simplify your practice!</strong>
-                                    </p>
-                                </div>
-                                <a href="#" class="read-more" style="background-color: #4285F4;color:white"
-                                    id="registerBtn">Register Here</a>
-                            </div> -->
-                    <img src="img\index\digiclinic_carousel(1).png" alt="" style="width:100%; height:100%;">
-                </div>
-                <div class="slide" id="two">
-                    <!-- style="background-image: url('img/index/digioffice_carousel.svg'); background-size: cover; background-position: center;">
-                            <div class="content-box">
-                                <div class="title">The Future of HR is Here!</div>
-                                <div class="description">
-                                    <p>
-                                        <strong>One powerful platform</strong> to manage your workforce
-                                        <strong>end-to-end</strong>—from hiring to retirement.
-                                        <strong>digiOffice</strong> makes HR seamless, efficient, and hassle-free!
-                                    </p>
-                                </div>
-                                <a href="https://digiofficeapp.com/" class="read-more">Enquire Now</a>
-                            </div> -->
-                    <img src="img\index\digioffice_carousel.png" alt="" style="width:100%; height:100%;">
-                </div>
-                <div class="slide" id="three">
-                    <!-- style="background-image: url('img/index/digicrm_carousel.png'); background-size: cover; background-position: center;">
-                            <div class="content-box">
-                                <div class="title">
-                                    Supercharge Your Sales with digiCRM!
-                                </div>
-                                <div class="description">
-                                    <p>
-                                        Close deals faster with an <strong>AI-powered, all-in-one CRM </strong>designed
-                                        for growing businesses. Customize digiCRM to fit your business needs—whether
-                                        you’re a startup, SME, or enterprise.
-                                    </p>
-                                </div>
-                                <a href="digicrm.html" class="read-more"
-                                    style="margin-top:30%;background-color:#14C4FF;color:white">Grow with us</a>
-                            </div> -->
-                    <img src="img\index\digicrm_carousel(1).png" alt="" style="width:100%; height:100%;">
+            <div class="col-10 carousel mt-5">
+                <!-- <div class="article-container"> -->
+                <div class="slide" id="slide1">
+                    <img src="img\index\digiclinic_carousel(1).png" alt="" style="width:95%; height:100%;">
+
                 </div>
 
-                <!-- <div class="slide" id="four"
-                    style="background-image: url('img/index/digiCMS_carousel.svg'); background-size: cover; background-position: center;">
-                    <div class="content-box">
-                        <div class="title" style="width:150%">
-                            Build Smarter with digiCMS – Your All-in-One
-                            Construction Management Platform!
-                        </div>
-                        <div class="description">
-                            <p>
-                                Take control of your construction projects with <strong>digiCMS</strong>, the
-                                complete and <strong>cost-effective</strong> solution for seamless project
-                                management.
-                            </p>
-                            <p>
-                                <strong>
-                                    Digitize Your Construction Projects Today!
-                                </strong>
-                            </p>
-                        </div>
-                        <a href="digicms.html" class="read-more" style="color: #72010d">
-                            Get Started
-                        </a>
-                    </div>
-                </div> -->
+                <div class="slide" id="slide2">
+                    <img src="img\index\digievent_carousel(1).png" alt="" style="width:95%; height:100%;">
 
+                </div>
+
+
+                <div class="slide" id="slide3">
+                    <img src="img\index\digiclinicerp_carousel(1).png" alt="" style="width:95%; height:100%;">
+
+                </div>
+
+                <div class="slide" id="slide4">
+                    <img src="img\index\digioffice_carousel.png" alt="" style="width:95%; height:100%;">
+
+                </div>
+
+                <div class="slide" id="slide5">
+                    <img src="img\index\digicrm_carousel(1).png" alt="" style="width:95%; height:100%;">
+
+                </div>
                 <!-- </div> -->
+            </div>
+            <div class="carousel-controls">
+                <!-- <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button> -->
+                <div class="carousel-dots">
+                    <!-- 5 dots -->
+                    <span class="carousel-dot" onclick="moveSlideTo(0)"></span>
+                    <span class="carousel-dot" onclick="moveSlideTo(1)"></span>
+                    <span class="carousel-dot" onclick="moveSlideTo(2)"></span>
+                    <span class="carousel-dot" onclick="moveSlideTo(3)"></span>
+                    <span class="carousel-dot" onclick="moveSlideTo(4)"></span>
+                </div>
+                <!-- <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button> -->
             </div>
             <div class="col-1"></div>
         </div>
@@ -2514,6 +2513,38 @@
                 </div>
             </div>
         </div>
+
+
+        <script>
+            let currentIndex = 0;
+            const track = document.querySelector('.carousel');
+            const slides = Array.from(document.querySelectorAll('.slide'));
+            const dots = Array.from(document.querySelectorAll('.carousel-dot'));
+            const totalSlides = slides.length;
+
+            const slideWidth = slides[0].getBoundingClientRect().width;
+
+            function moveToSlide(index) {
+                currentIndex = index;
+                track.style.transform = `translateX(-${slideWidth * index}px)`;
+                updateDots();
+            }
+
+            function updateDots() {
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === currentIndex);
+                });
+            }
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => moveToSlide(index));
+            });
+
+            window.addEventListener('load', () => moveToSlide(0));
+            window.addEventListener('resize', () => moveToSlide(currentIndex));
+
+        </script>
+
         <script>
             document.addEventListener("DOMContentLoaded", function () {
                 var modal = document.getElementById("myModal");
@@ -2653,8 +2684,10 @@
                     <div class="slidemobile-webdigicard-content">
                         <h2 style="font-weight: 700; color: white;">Supercharge Your Sales with digiCRM!</h2>
                         <p>
-                            Close deals faster with an <strong>AI-powered, all-in-one CRM</strong> designed for growing
-                            businesses. Customize digiCRM to fit your business needs—whether you’re a startup, SME, or
+                            Close deals faster with an <strong>AI-powered, all-in-one CRM</strong> designed for
+                            growing
+                            businesses. Customize digiCRM to fit your business needs—whether you’re a startup, SME,
+                            or
                             enterprise.
                         </p>
                         <a href="digicrm.html" class="read-more-mobile"
@@ -2667,7 +2700,8 @@
                     <div class="slidemobile-webdigicard-content">
                         <h2 style="font-weight: 700; color: white;">Build Smarter with digiCMS!</h2>
                         <p>
-                            Take control of your construction projects with <strong>digiCMS</strong>, the complete and
+                            Take control of your construction projects with <strong>digiCMS</strong>, the complete
+                            and
                             <strong>cost-effective</strong> solution for seamless project management.
                         </p>
                         <p><strong>Digitize Your Construction Projects Today!</strong></p>
@@ -2681,7 +2715,8 @@
                         <h2 style="font-weight: 700; color: #4285F4;">Try digiClinic for FREE!</h2>
                         <p style="color: #4285F4">
                             Get <strong>1 MONTH FREE</strong> and experience the
-                            <strong>all-in-one clinic management platform</strong> designed for doctors and healthcare
+                            <strong>all-in-one clinic management platform</strong> designed for doctors and
+                            healthcare
                             professionals!
                         </p>
                         <p style="color: #4285F4">
@@ -2712,7 +2747,8 @@
                                 <div class="mt-3">
                                     <p><strong>digiOffice</strong></p>
                                     <p>
-                                        Experience the latest in security and seamless design-our new security and UI
+                                        Experience the latest in security and seamless design-our new security and
+                                        UI
                                         enhancements are now live!
                                     </p>
 
@@ -2725,7 +2761,8 @@
                                 <img src="img/index/office_story.jpg" alt="DigiOffice">
                                 <div class="mt-3">
                                     <p>
-                                        We're excited to welcome our newest digiOffice users-<strong>QuadX Inc.</strong>
+                                        We're excited to welcome our newest digiOffice users-<strong>QuadX
+                                            Inc.</strong>
                                         and <strong>Playmate!</strong> Thrilled to have you on board!
                                     </p>
 
@@ -2738,7 +2775,8 @@
                                 <img src="img/index/story_1.jpg" alt="DigiOffice">
                                 <div class="mt-3">
                                     <p>
-                                        In 2025, Al and Generative Al will redefine business priorities and reshape the
+                                        In 2025, Al and Generative Al will redefine business priorities and reshape
+                                        the
                                         future of companies, driving innovation and smarter decision-making.
                                     </p>
 
@@ -2777,7 +2815,8 @@
                                 <div class="mt-3">
                                     <p><strong>Why digiOffice Was the Right Fit:</strong></p>
                                     <p>
-                                        digiOffice's robust features make it ideal for companies in the Australia and
+                                        digiOffice's robust features make it ideal for companies in the Australia
+                                        and
                                         globally.
                                     </p>
 
@@ -2792,7 +2831,8 @@
                                 <div class="mt-3">
                                     <p><strong>Early Benefits and Impact</strong></p>
                                     <p>
-                                        Since going live, OrderMo has already begun reaping the benefits of digiOffice:
+                                        Since going live, OrderMo has already begun reaping the benefits of
+                                        digiOffice:
                                     </p>
                                 </div>
                             </div>
@@ -2804,7 +2844,8 @@
                                 <div class="mt-3">
                                     <p><strong>A New Era in Healthcare Management:</strong><br></p>
                                     <p>
-                                        digiClinic is set to transform healthcare in the Australia, improving care and
+                                        digiClinic is set to transform healthcare in the Australia, improving care
+                                        and
                                         operations.
                                     </p>
 
@@ -2820,7 +2861,7 @@
 
         </div>
         <script>
-            let currentIndex = 0;
+            // let currentIndex = 0;
             const totalCards = document.querySelectorAll('.web-webdigicard').length;
             const visibleCards = 5;
 
@@ -2855,7 +2896,8 @@
                             <div class="mobile-webdigicard-content">
                                 <img src="img/index/office_story.jpg" alt="DigiOffice">
                                 <p>
-                                    We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice users.
+                                    We’re also thrilled to welcome Quad X and Playmate as our newest digiOffice
+                                    users.
                                 </p>
                             </div>
                         </div>
@@ -2953,7 +2995,8 @@
                                 <b style="font-size: 17px;">Smart, Scalable Digital Solutions for the Australian
                                     Market</b><br />
                                 We design and develop modern websites, eCommerce platforms, and cloud-native
-                                applications tailored to local businesses—from sole traders to large enterprises. Our
+                                applications tailored to local businesses—from sole traders to large enterprises.
+                                Our
                                 solutions are built for performance, security, and scalability, hosted on
                                 Australian-based servers where required.
                             </label>
@@ -2968,8 +3011,10 @@
                             <label>
                                 <b stye="font-size: 17px;">User-Friendly Apps for iOS and Android, Built for Aussie
                                     Users</b><br />
-                                Our team delivers intuitive, high-performance mobile apps that meet the expectations of
-                                Australia’s mobile-first market. From concept to deployment, we build apps that engage
+                                Our team delivers intuitive, high-performance mobile apps that meet the expectations
+                                of
+                                Australia’s mobile-first market. From concept to deployment, we build apps that
+                                engage
                                 users and drive growth, with ongoing updates to keep up with evolving platforms and
                                 regulations.
 
@@ -2982,7 +3027,8 @@
                             <h2><b>Application Testing</b></h2>
                             <label><b style="font-size: 17px;"> Rigorous Quality Assurance for Reliable
                                     Performance</b><br />
-                                We provide comprehensive testing services to ensure your software performs flawlessly
+                                We provide comprehensive testing services to ensure your software performs
+                                flawlessly
                                 across devices and platforms. Whether you’re launching a startup MVP or scaling an
                                 enterprise system, we help you deliver a reliable, bug-free experience to Australian
                                 users.
@@ -3019,7 +3065,8 @@
                 </div>
                 <p class="frame-description">
                     <b style="color: black;">Where the magic happens.</b><br />
-                    We help Australian brands cut through the noise steering strategy, building presence, and turning
+                    We help Australian brands cut through the noise steering strategy, building presence, and
+                    turning
                     clicks into real ROI. Think of us as your digital navigators and growth partners in the
                     ever-evolving online world.
 
@@ -3071,7 +3118,8 @@
                 </div>
                 <p class="frame-description">
                     <b style="color: black;">Start small. Dream big. Scale smart.</b><br />
-                    Kickstart your digital journey with the Amaze Starter Kit. Your gateway to over 10 powerful tools
+                    Kickstart your digital journey with the Amaze Starter Kit. Your gateway to over 10 powerful
+                    tools
                     designed to fuel innovation and fast-track transformation for Australian businesses.
                 </p>
             </div>
@@ -3116,8 +3164,10 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Ready to Take Your Business Further?</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Have a chat with our local experts and see how Amaze One can help transform the way you work.<br />
-                    Book a personalised demo today and discover how our Aussie-ready tools and insights can help you set
+                    Have a chat with our local experts and see how Amaze One can help transform the way you
+                    work.<br />
+                    Book a personalised demo today and discover how our Aussie-ready tools and insights can help you
+                    set
                     the<br /> right goals and actually hit them.
                 </label><br />
 
