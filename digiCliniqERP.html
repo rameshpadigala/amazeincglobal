@@ -461,6 +461,7 @@
             font-size: 14px;
             /* width: 100%; */
             width: 428px;
+            margin-bottom: 28px;
         }
 
         .listcontent {
@@ -508,7 +509,7 @@
             background-size: cover;
             background-color: white;
             min-width: 120rem;
-            min-height: 20rem;
+            min-height: 26rem;
             z-index: 1;
             transform: translateX(-45%);
         }
@@ -575,8 +576,8 @@
             transition: color 0.3s;
         }
 
-       
-      
+
+
         .imageback {
             background-image: url('img/digiproducts_services/digicliniqERP.png');
             background-size: cover;
@@ -584,7 +585,7 @@
             background-repeat: no-repeat;
             margin-top: 15px;
             padding: 60px 20px;
-           
+
         }
 
 
@@ -616,11 +617,25 @@
         .cardflexbox {
             border: 3px solid #9D4295;
             width: 30%;
-            margin-left: 33px;
+            margin-left: 55px;
             border-radius: 8px;
             height: 95%;
-            text-align: center;
+            /* text-align: center; */
             margin-top: 35px;
+            position: relative;
+        }
+
+        .corner-icon {
+            position: absolute;
+            top: 0;
+            right: 0;
+            max-width: 60px;
+            width: 10vw;
+            height: auto;
+            z-index: 16;
+            left: 93%;
+            transform: translate(0, -50%);
+            /* optional: shift up by half its height */
         }
 
         .submibtn {
@@ -1612,7 +1627,7 @@
             <div class="row mt-4">
                 <div class="col-lg-1"></div>
                 <div class="col-lg-5">
-                    <label>
+                    <label style="text-align: justify;">
                         <h1> What is digiCliniqERP?</h1>
                         digiCliniqERP is a comprehensive, cloud-based clinic management system purpose-built for
                         aesthetic and beauty clinics. From patient bookings and digital records to inventory,
@@ -1642,12 +1657,12 @@
                 <!-- <div class="col-lg-10" style=" margin-top: 40px; ">
                     <img src="img\digiproducts_services\digicliniqERPimgbox.png" width="100%">
                 </div> -->
-                 <div class="col-lg-10 mt-4" style="display: flex;">
+                <div class="col-lg-10 mt-4" style="display: flex;">
                     <div class="cardflexbox">
+                        <img src="img\digiproducts_services\digiclinicqERPicon1.png" class="corner-icon">
                         <div class="card-body">
-                              <img src="img\digiproducts_services\digiclinicqERPicon1.png" style="position: absolute;left: 30%; top:0in;" >
                             <h4 style="text-align: left;margin-left: 15px;">Clinic Management Platform</h4>
-                            <label style="text-align: left;margin-left: 14px; ">
+                            <label style=" text-align: left; margin-left: 14px;  ">
                                 A complete solution for managing Doctors, Therapists, and Clinic Staff . Handle
                                 appointments, client records, treatment packages, inventory, revenue, and performance
                                 tracking—everything in one platform built for aesthetic, wellness, and beauty clinics.
@@ -1655,9 +1670,11 @@
                         </div>
                     </div>
 
+
+
                     <div class="cardflexbox">
+                        <img src="img/digiproducts_services/digiclinicqERPicon2.png" class="corner-icon">
                         <div class="card-body">
-                              <img src="img\digiproducts_services\digiclinicqERPicon2.png" style="position: absolute;left: 62%; top:0in;" >
                             <h4 style="text-align: left;margin-left: 15px;">Patient Mobile App</h4>
                             <label style="text-align: left;margin-left: 14px;">
                                 Clients can easily book appointments, track package usage, and receive session reminders
@@ -1667,8 +1684,8 @@
                         </div>
                     </div>
                     <div class="cardflexbox">
+                        <img src="img\digiproducts_services\digiclinicqERPicon3.png" class="corner-icon">
                         <div class="card-body">
-                              <img src="img\digiproducts_services\digiclinicqERPicon3.png" style="position: absolute;left: 94%; top:0in;" >
                             <h4 style="text-align: left;margin-left: 15px;">Clinic Owner Dashboard</h4>
                             <label style="text-align: left;margin-left: 14px;">
                                 A powerful web-based tool for clinic owners to monitor daily operations, view real -
@@ -1678,7 +1695,7 @@
                         </div>
                     </div>
 
-                </div>  
+                </div>
                 <div class="col-lg-1"></div>
             </div>
 
@@ -1701,7 +1718,7 @@
                                         <li style="margin-left: 5px;">
                                             <b style="color:#9D4295;">Built-In Messaging & Notifications</b>
                                             <p class="mt-2" style="text-align: left;">
-                                                In-app, WhatsApp, SMS, and email reminders to minimize no-shows and
+                                                In-app, WhatsApp, SMS, and email reminders to minimize no shows and
                                                 improve
                                                 client
                                                 engagement.
@@ -1717,9 +1734,8 @@
                                         <li style="margin-left: 5px;">
                                             <b style="color:#9D4295;">End-to-End Package Tracking</b>
                                             <p class="mt-2" style="text-align: left;">
-                                                Monitor redemptions, sessions, and balance per patient—automatically
-                                                synced
-                                                across devices and staff.
+                                                Monitor redemptions, sessions, and balance per patient automatically
+                                                synced across devices and staff.
                                             </p>
                                         </li>
 
@@ -1780,7 +1796,7 @@
                                         <li style="margin-left: 5px;">
                                             <b style="color:#9D4295;">Built-In Messaging & Notifications</b>
                                             <p class="mt-2" style="text-align: left;">
-                                                In-app, WhatsApp, SMS, and email reminders to minimize no-shows and
+                                                In-app, WhatsApp, SMS, and email reminders to minimize no shows and
                                                 improve
                                                 client engagement.
                                         </li>
@@ -1796,7 +1812,7 @@
                                             <b style="color:#9D4295;">Customizable to Your Workflow</b>
                                             <p class="mt-2" style="text-align: left;">
                                                 Whether you have 1 or 10 branches, we adjust to your clinic’s
-                                                structure—not the
+                                                structure not the
                                                 other way around.
                                             </p>
                                         </li>
@@ -2157,8 +2173,8 @@
                 <div class="col-lg-1 d-none d-lg-block"></div>
                 <div class="col-lg-7">
                     <h3 class="mt-3"><b>Doctor Module</b></h3>
-                    <p>Solution designed specifically for healthcare providers, such as doctors, physicians, or medical
-                        practitioners.</p>
+                    <!-- <p>Solution designed specifically for healthcare providers, such as doctors, physicians, or medical
+                        practitioners.</p> -->
                     <div class="row mt-4">
                         <div class="col-md-6 col-sm-12">
                             <div class="d-flex align-items-center mb-2">
@@ -2210,8 +2226,8 @@
                 <div class="col-lg-1"></div>
                 <div class="col-lg-7 col-md-6 mt-4">
                     <h3 class="mt-3"><b>Clinic App Module</b></h3>
-                    <p>Designed to support caregivers, nurses, physiotherapists, and midwives in providing care and
-                        assistance to individuals in need.</p>
+                    <!-- <p>Designed to support caregivers, nurses, physiotherapists, and midwives in providing care and
+                        assistance to individuals in need.</p> -->
                     <div class="row mt-3">
                         <div class="col-md-6 mb-4">
                             <div class="d-flex align-items-center mb-2">
@@ -2240,8 +2256,8 @@
                 <div class="col-lg-1"></div>
                 <div class="col-lg-7 col-md-6">
                     <h3 class="mt-3"><b>Patient Module</b></h3>
-                    <p>It provides tools and features to streamline administrative tasks, enhancing communication
-                        between patients and healthcare providers.</p>
+                    <!-- <p>It provides tools and features to streamline administrative tasks, enhancing communication
+                        between patients and healthcare providers.</p> -->
                     <div class="row mt-4">
                         <div class="col-md-6">
                             <div class="d-flex align-items-center mb-2">
