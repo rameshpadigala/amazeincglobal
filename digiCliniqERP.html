@@ -246,6 +246,11 @@
             .dropdown-item {
                 cursor: pointer;
             }
+
+            .digiCliniqERP {
+                width: 50%;
+                text-align: justify;
+            }
         }
 
         #Products-menu,
@@ -356,11 +361,7 @@
         }
 
         #Products-menu .ten:after {
-            background-image: url("iimg/products/ic-digiSchool.svg");
-        }
-
-        #Products-menu .ten:after {
-            background-image: url("img\products\digicliniqERPicon.svg");
+            background-image: url("img/products/digicliniqERPicon.svg");
         }
 
         #Services-menu li {
@@ -417,9 +418,7 @@
             background-image: url("img/services/aso.svg");
         }
 
-        #Services-menu .ten:after {
-            background-image: url("img\products\digicliniqERPicon.svgg");
-        }
+
 
         .dropdown-item:active,
         .dropdown-item:focus {
@@ -462,7 +461,7 @@
             /* width: 100%; */
             width: 428px;
             margin-bottom: 28px;
-            padding: 5px 0px 1px 4px;
+            margin: 3px 3px 0px 4px;
         }
 
         .listcontent {
@@ -510,7 +509,7 @@
             background-size: cover;
             background-color: white;
             min-width: 120rem;
-            min-height: 26rem;
+            min-height: 30rem;
             z-index: 1;
             transform: translateX(-45%);
         }
@@ -580,7 +579,7 @@
 
 
         .imageback {
-            background-image: url('img/digiproducts_services/digiclinqerpae bg.png');
+             background-image: url('img/digiproducts_services/digiclinqerpae bg.png');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -599,6 +598,63 @@
                 justify-content: center;
                 align-items: center;
             }
+
+            .cardsheading {
+                font-size: 15px;
+                width: 85%;
+                text-align: justify;
+                margin-left: 12px;
+            }
+
+            .cardcontent {
+                /* background-color: white;
+                font-size: 14px;
+                width: 154px;
+                height: 22%;
+                margin-bottom: 28px; */
+                /* background-color: white;
+                font-size: 6px;
+                width: 121px;
+                height: 15%;
+                margin-bottom: 28px; */
+
+                background-color: white;
+                font-size: 6px;
+                width: 155px;
+                height: 15%;
+                margin-bottom: 28px;
+                position: relative;
+                top: 0.15in;
+                left: 5%;
+
+            }
+
+
+            .mobh1 {
+                font-size: 23px;
+                font-weight: bold;
+                margin-left: 2%;
+            }
+
+            .imgmob {
+
+                max-width: 90vw;
+                width: 600px;
+                height: auto;
+                display: block;
+                margin: 1rem auto;
+            }
+
+            .TopMNC {
+                font-size: 15px;
+            }
+
+            .marqueimg {
+                width: 160px;
+                height: 75px;
+
+            }
+
         }
 
         .topdiv label {
@@ -617,11 +673,10 @@
 
         .cardflexbox {
             border: 3px solid #9D4295;
-            width: 30%;
+            width: 78%;
             margin-left: 55px;
             border-radius: 8px;
-            height: 95%;
-            /* text-align: center; */
+            height: 84%;
             margin-top: 35px;
             position: relative;
         }
@@ -869,6 +924,26 @@
                 min-width: 150px;
                 list-style: none;
             }
+
+            .cardflexbox {
+                border: 3px solid #9D4295;
+                width: 86%;
+                margin-left: 8px;
+                border-radius: 11px;
+                height: 84%;
+                margin-top: 35px;
+                position: relative;
+                left: 6%;
+                font-size: 14px;
+                text-align: justify;
+            }
+
+            h4 {
+                font-size: 14px;
+                font-weight: bold;
+                margin-top: 18px;
+            }
+
         }
 
         footer {
@@ -978,7 +1053,8 @@
             }
 
             .tab {
-                width: 90%;
+                /* width: 90%; */
+                width: 50%;
                 text-align: center;
                 font-size: 16px;
             }
@@ -1506,6 +1582,7 @@
                             <li class="two"><a href="digiclinic.html">digiClinic</a></li>
                             <li class="six"><a href="digilms.html">digiLMS</a></li>
                             <li class="seven"><a href="digicrm.html">digiCRM</a></li>
+                            <li class="ten"><a href="digicliniqERP.html">digicliniqERP</a></li>
                         </ul>
                     </li>
 
@@ -1628,7 +1705,7 @@
             <div class="row mt-4">
                 <div class="col-lg-1"></div>
                 <div class="col-lg-5">
-                    <label style="text-align: justify;">
+                    <label class="digiCliniqERP" style="text-align: justify;">
                         <h1> What is digiCliniqERP?</h1>
                         digiCliniqERP is a comprehensive, cloud-based clinic management system purpose-built for
                         aesthetic and beauty clinics. From patient bookings and digital records to inventory,
@@ -1653,12 +1730,9 @@
 
             </div>
 
-            <div class="row">
-                <div class="col-lg-1"></div>
-                <!-- <div class="col-lg-10" style=" margin-top: 40px; ">
-                    <img src="img\digiproducts_services\digicliniqERPimgbox.png" width="100%">
-                </div> -->
-                <div class="col-lg-10 mt-4" style="display: flex;">
+            <div class="row mt-4">
+                <!-- <div class="col-lg-1"></div> -->
+                <div class="col-lg-4">
                     <div class="cardflexbox">
                         <img src="img\digiproducts_services\digiclinicqERPicon1.png" class="corner-icon">
                         <div class="card-body">
@@ -1670,9 +1744,9 @@
                             </label>
                         </div>
                     </div>
+                </div>
 
-
-
+                <div class="col-lg-4">
                     <div class="cardflexbox">
                         <img src="img/digiproducts_services/digiclinicqERPicon2.png" class="corner-icon">
                         <div class="card-body">
@@ -1684,6 +1758,9 @@
                             </label>
                         </div>
                     </div>
+                </div>
+
+                <div class="col-lg-4">
                     <div class="cardflexbox">
                         <img src="img\digiproducts_services\digiclinicqERPicon3.png" class="corner-icon">
                         <div class="card-body">
@@ -1695,209 +1772,167 @@
                             </label>
                         </div>
                     </div>
-
                 </div>
-                <div class="col-lg-1"></div>
-            </div>
-
-            <div class="row mt-5" style="background-color: #c6c6de3d;">
-                <div class="col-lg-1"></div>
-                <div class="col-lg-11" style="margin-top: 40px; display: flex;">
-                    <div class="">
-                        <h1 style="background-color: 9D4295;">Why are we Different?</h1>
-                        <label>
-                            What sets <span style="color: #9D4295;"><b>digiCliniqERP</b></span> apart is our deep focus
-                            on
-                            the real needs of aesthetic and beauty
-                            clinics—built from the ground up to match your workflow, goals, and growth.
-                        </label>
-
-                        <div class="mt-3" style="display: flex;">
-                            <div class="">
-                                <div class="cardcontent">
-                                    <div class="card-body">
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Built-In Messaging & Notifications</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                In-app, WhatsApp, SMS, and email reminders to minimize no shows and
-                                                improve
-                                                client
-                                                engagement.
-                                            </p>
-                                        </li>
-
-                                    </div>
-                                </div>
 
 
-                                <div class="cardcontent">
-                                    <div class="card-body">
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">End-to-End Package Tracking</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                Monitor redemptions, sessions, and balance per patient automatically
-                                                synced across devices and staff.
-                                            </p>
-                                        </li>
-
-                                    </div>
-                                </div>
-
-
-                                <div class="cardcontent">
-                                    <div class="card-body">
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Doctor Revenue & Performance Dashboards</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                Track real-time revenue per doctor or service, perfect for
-                                                commission-based
-                                                setups.
-                                            </p>
-                                        </li>
-
-                                    </div>
-                                </div>
-
-
-
-                                <div class="cardcontent">
-                                    <div class="card-body">
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Mobile Access for Staff & Clients</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                Log-ins by role, with access for reception, therapists, managers, and
-                                                even
-                                                roving or part-time staff.
-                                            </p>
-                                        </li>
-
-
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="" style="margin-left: 20px;">
-                                <div class="cardcontent">
-                                    <div class="card-body">
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Integrated Appointments + Digital Consent Form</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                Eliminate paperwork and delays with automated forms and streamlined
-                                                booking.
-                                            </p>
-                                        </li>
-
-
-                                    </div>
-                                </div>
-
-
-                                <div class="cardcontent">
-                                    <div class="card-body">
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Built-In Messaging & Notifications</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                In-app, WhatsApp, SMS, and email reminders to minimize no shows and
-                                                improve
-                                                client engagement.
-                                        </li>
-
-                                    </div>
-                                </div>
-
-
-                                <div class="cardcontent">
-                                    <div class="card-body">
-
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Customizable to Your Workflow</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                Whether you have 1 or 10 branches, we adjust to your clinic’s
-                                                structure not the
-                                                other way around.
-                                            </p>
-                                        </li>
-                                    </div>
-                                </div>
-
-
-                                <div class="cardcontent">
-                                    <div class="card-body">
-
-                                        <li style="margin-left: 5px;">
-                                            <b style="color:#9D4295;">Performance + Profitability Insights</b>
-                                            <p class="mt-2" style="text-align: left;">
-                                                Track sales, expenses, inventory movement, and profitability all in one
-                                                platform.
-                                            </p>
-                                        </li>
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-
-
-
-
-                    </div>
-                    <div class="">
-                        <img src="img\digiproducts_services\digiclinqERPdoc.png" alt="" style="width: 100%;height: 100%; margin-left: 30px;">
-                 </div>
-
-                </div>
                 <!-- <div class="col-lg-1"></div> -->
-                <!-- <div class="col-lg-11 showinweb" style="margin-bottom:10%">
-                <div class="d-flex">
-                    <form>
-                        <div class="mb-3">
-                            <div class="input-group">
-                                <span class="input-group-text">
-                                    <img src="img/digiproducts_services/name.svg" alt="Name Icon">
-                                </span>
-                                <input type="text" class="form-control" placeholder="Your Name" id="FirstNameID"
-                                    required>
-                            </div>
-                        </div>
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <div class="input-group">
-                                    <span class="input-group-text">
-                                        <img src="img/digiproducts_services/phone.svg" alt="Phone Icon">
-                                    </span>
-                                    <input type="tel" class="form-control" placeholder="Enter Phone" id="phonenumber"
-                                        required>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="input-group">
-                                    <span class="input-group-text">
-                                        <img src="img/digiproducts_services/email.svg" alt="Email Icon">
-                                    </span>
-                                    <input type="email" class="form-control" placeholder="Enter Email"
-                                        id="EmailAddressID" required>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-3">
-                            <textarea class="form-control" rows="4" placeholder="Type something..." id="MessageID"
-                                required></textarea>
-                        </div>
-                        <div class="mt-4 text-center">
-                            <button type="submit" class="btn-custom w-100" onclick="Save()">
-                                <img src="img/about-us/Send.png" style="width: 20px; margin-right: 5px;"> Send
-                                Inquiry
-                            </button>
-                        </div>
-                    </form>
-                </div>
-            </div> -->
-
-
             </div>
 
 
-            <!-- <div class="showinmob">
+        </div>
+
+        <div class="row mt-5" style="background-color: #c6c6de3d;">
+            <div class="col-lg-1"></div>
+            <div class="col-lg-5" style="margin-top: 40px; display: flex;">
+                <div class="">
+                    <h1 class="mobh1" style="background-color: 9D4295;">Why are we Different?</h1>
+                    <label class="cardsheading">
+                        What sets <span style="color: #9D4295;"><b>digiCliniqERP</b></span> apart is our deep focus
+                        on
+                        the real needs of aesthetic and beauty
+                        clinics—built from the ground up to match your workflow, goals, and growth.
+                    </label>
+
+                    <div class="mt-3" style="display: flex;">
+                        <div class="">
+                            <div class="cardcontent">
+                                <div class="card-body">
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Built-In Messaging & Notifications</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            In-app, WhatsApp, SMS, and email reminders to minimize no shows and
+                                            improve
+                                            client
+                                            engagement.
+                                        </p>
+                                    </li>
+
+                                </div>
+                            </div>
+
+
+                            <div class="cardcontent">
+                                <div class="card-body">
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">End-to-End Package Tracking</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            Monitor redemptions, sessions, and balance per patient automatically
+                                            synced across devices and staff.
+                                        </p>
+                                    </li>
+
+                                </div>
+                            </div>
+
+
+                            <div class="cardcontent">
+                                <div class="card-body">
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Doctor Revenue & Performance Dashboards</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            Track real-time revenue per doctor or service, perfect for
+                                            commission-based
+                                            setups.
+                                        </p>
+                                    </li>
+
+                                </div>
+                            </div>
+
+
+
+                            <div class="cardcontent">
+                                <div class="card-body">
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Mobile Access for Staff & Clients</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            Log-ins by role, with access for reception, therapists, managers, and
+                                            even
+                                            roving or part-time staff.
+                                        </p>
+                                    </li>
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="" style="margin-left: 20px;">
+                            <div class="cardcontent">
+                                <div class="card-body">
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Integrated Appointments + Digital Consent Form</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            Eliminate paperwork and delays with automated forms and streamlined
+                                            booking.
+                                        </p>
+                                    </li>
+
+
+                                </div>
+                            </div>
+
+
+                            <div class="cardcontent">
+                                <div class="card-body">
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Built-In Messaging & Notifications</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            In-app, WhatsApp, SMS, and email reminders to minimize no shows and
+                                            improve
+                                            client engagement.
+                                    </li>
+
+                                </div>
+                            </div>
+
+
+                            <div class="cardcontent">
+                                <div class="card-body">
+
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Customizable to Your Workflow</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            Whether you have 1 or 10 branches, we adjust to your clinic’s
+                                            structure not the
+                                            other way around.
+                                        </p>
+                                    </li>
+                                </div>
+                            </div>
+
+
+                            <div class="cardcontent">
+                                <div class="card-body">
+
+                                    <li style="margin-left: 5px;">
+                                        <b style="color:#9D4295;">Performance + Profitability Insights</b>
+                                        <p class="mt-2" style="text-align: left;">
+                                            Track sales, expenses, inventory movement, and profitability all in one
+                                            platform.
+                                        </p>
+                                    </li>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+                </div>
+
+            </div>
+            <div class="col-lg-5 imgmob">
+                <img src="img\digiproducts_services\digiclinqerpaenurse.png" alt=""
+                    style="margin-left: 51%;width: 72%; height: 100%;" />
+            </div>
+
+        </div>
+
+
+        <!-- <div class="showinmob">
                 <div class="form-container">
                     <form>
                         <div class="mb-3">
@@ -1941,48 +1976,48 @@
                     </form>
                 </div>
             </div> -->
-            <div style="text-align:center">
-                <h2 class="mt-3" style="text-align:center"><b>Trusted by over 100+ MNCs and businesses</b></h2>
-                <div class="marquee-container my-5">
-                    <div class="marquee-content">
-                        <img class="marqueimg" src="img/about-us/all logos-09.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-10.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-11.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-12.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-13.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-14.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-15.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-16.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-17.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-18.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-19.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-20.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-21.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-22.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-23.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-24.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-25.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-26.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-27.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-28.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-29.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-30.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-31.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-32.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-33.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-34.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-35.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-36.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-37.png" />
-                        <img class="marqueimg" src="img/about-us/all logos-38.png" />
-                    </div>
+        <div style="text-align:center">
+            <h2 class="mt-3 TopMNC" style="text-align:center"><b>Trusted by over 100+ MNCs and businesses</b></h2>
+            <div class="marquee-container my-5">
+                <div class="marquee-content">
+                    <img class="marqueimg" src="img/about-us/all logos-09.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-10.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-11.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-12.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-13.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-14.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-15.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-16.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-17.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-18.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-19.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-20.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-21.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-22.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-23.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-24.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-25.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-26.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-27.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-28.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-29.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-30.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-31.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-32.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-33.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-34.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-35.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-36.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-37.png" />
+                    <img class="marqueimg" src="img/about-us/all logos-38.png" />
                 </div>
-
-
             </div>
 
 
-            <!-- <div class="container">
+        </div>
+
+
+        <!-- <div class="container">
                 <div class="row  mt-3">
                     <div class="col-lg-5  order-1 order-lg-2">
                         <img src="img/digiproducts_services/digiclinic 1.png" style="width:100%" />
