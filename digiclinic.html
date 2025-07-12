@@ -347,6 +347,10 @@
             background-image: url("img/products/ic-digiFMS.svg");
         }
 
+        #Products-menu .ten:after {
+            background-image: url("img/products/digicliniqERPicon.svg");
+        }
+
         #Services-menu li {
             position: relative;
             padding-left: 30px;
@@ -481,7 +485,7 @@
             background-size: cover;
             background-color: #fff;
             min-width: 120rem;
-            min-height: 20rem;
+            min-height: 30rem;
             z-index: 1;
             transform: translateX(-45%);
         }
@@ -1252,6 +1256,15 @@
                                                     </div>
                                                     <p style="font-size: 14px; ">School Management Software</p>
                                                 </div>
+                                                  <div class="col-lg-3 me-4 mt-3 card dropdowncard"
+                                                    onclick="window.location.href='digiCliniqERP.html'">
+                                                    <div class="cardbox">
+                                                        <h4>digiCliniqERP</h4>
+                                                        <img src="img\products\digicliniqERPicon.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">digiCliniqERP Management Software</p>
+                                                </div>
+
                                             </div>
                                         </div>
                                         <div class="col-lg-3">
@@ -1425,6 +1438,7 @@
                             <li class="two"><a href="digiclinic.html">digiClinic</a></li>
                             <li class="six"><a href="digilms.html">digiLMS</a></li>
                             <li class="seven"><a href="digicrm.html">digiCRM</a></li>
+                            <li class="ten"><a href="digiCliniqERP.html">digiCliniqERP</a></li>
                         </ul>
                     </li>
 
@@ -1498,7 +1512,13 @@
                     <label style="letter-spacing:2px">SMART CLINIC MANAGEMENT MADE EASY.</label>
                     <h1 class="mt-2"><b>What is digiClinic?</b></h1>
                     <label>
-                        <b>digiClinic</b> is a comprehensive healthcare platform designed to simplify clinic operations and enhance patient care. It enables patients to conveniently book appointments with doctors at nearby clinics, reducing wait times and improving scheduling efficiency. For healthcare providers, digiClinic offers advanced practice management tools, including digital patient records, automated appointment reminders, and secure communication channels. The platform is user-friendly, mobile-compatible, and scalable for clinics of all sizes, ensuring a seamless experience for both doctors and patients
+                        <b>digiClinic</b> is a comprehensive healthcare platform designed to simplify clinic operations
+                        and enhance patient care. It enables patients to conveniently book appointments with doctors at
+                        nearby clinics, reducing wait times and improving scheduling efficiency. For healthcare
+                        providers, digiClinic offers advanced practice management tools, including digital patient
+                        records, automated appointment reminders, and secure communication channels. The platform is
+                        user-friendly, mobile-compatible, and scalable for clinics of all sizes, ensuring a seamless
+                        experience for both doctors and patients
                     </label>
                 </div>
                 <div class="col-lg-5"></div>
@@ -1955,7 +1975,9 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Ready to Take Your Business Further?</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Have a chat with our local experts and see how Amaze One can help transform the way you work.<br /> Book a personalised demo today and discover how our Aussie-ready tools and insights can help you set the<br /> right goals and actually hit them.
+                    Have a chat with our local experts and see how Amaze One can help transform the way you work.<br />
+                    Book a personalised demo today and discover how our Aussie-ready tools and insights can help you set
+                    the<br /> right goals and actually hit them.
                 </label><br>
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"
                     onclick="window.location.href='reach-us.html'">
@@ -1968,7 +1990,9 @@
         <div class="footer-container">
             <div class="footer-logo">
                 <img src="img/common/logo.png" alt="Amaze One Logo">
-                <label><b style="color:black">Amaze One</b> is a global IT solutions provider with a strong local presence in Australia, helping businesses of all sizes thrive in today’s digital landscape. Your business has a purpose. We deliver the technology and local expertise to drive it forward.</label>
+                <label><b style="color:black">Amaze One</b> is a global IT solutions provider with a strong local
+                    presence in Australia, helping businesses of all sizes thrive in today’s digital landscape. Your
+                    business has a purpose. We deliver the technology and local expertise to drive it forward.</label>
 
             </div>
 
@@ -2001,19 +2025,21 @@
                     <li><a href="digiclinic.html">digiClinic</a></li>
                     <li><a href="digihospital.html">digiHospital</a></li>
                     <li><a href="digiSchool.html">digiSchool</a></li>
+                    <li><a href="digiCliniqERP.html">digiCliniqERP</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
             <div class="social-icons">
-                <a href=" https://www.facebook.com/profile.php?id=61575073611218" target="_blank" rel="noopener noreferrer">
+                <a href=" https://www.facebook.com/profile.php?id=61575073611218" target="_blank"
+                    rel="noopener noreferrer">
                     <img style="width:20px" src="img/icons/ic-facebook.svg" />
                 </a>
                 <a href="https://www.instagram.com/amazeoneaustralia/" target="_blank" rel="noopener noreferrer">
                     <img style="width:20px" src="img/icons/ic-insta.svg" />
                 </a>
-                
+
                 </a>
                 <a href="https://www.linkedin.com/company/106455545/admin/dashboard/" target="_blank"
                     rel="noopener noreferrer"><img style="width:20px" src="img/icons/ic-linkedin.svg" /></a>
@@ -2057,30 +2083,30 @@
         });
     </script>
     <script>
-        function Save() { 
-        if (document.getElementById('FirstNameID').value == '') {
-            swal('Please Enter First Name.');
-        }
-        else if (document.getElementById('EmailAddressID').value == '') {
-            swal('Please Enter EmailID');
-        }
-        else if (document.getElementById('phonenumber').value == '') {
-            swal('Please Enter Phone number');
-        }
-        else if (document.getElementById('MessageID').value == '') {
-            swal('Please Enter Message');
-        }
-        else {
-            var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
-            var isemailID = document.getElementById("EmailAddressID").value;
-            if (reg.test(isemailID) == false) {
-                swal('Please enter a valid email.');
-            } else {
-                var firstName = document.getElementById('FirstNameID').value;
-                var emailAddress = document.getElementById('EmailAddressID').value;
-                var phoneNumber = document.getElementById('phonenumber').value;
-                var message = document.getElementById('MessageID').value; 
-                var emailBody = `
+        function Save() {
+            if (document.getElementById('FirstNameID').value == '') {
+                swal('Please Enter First Name.');
+            }
+            else if (document.getElementById('EmailAddressID').value == '') {
+                swal('Please Enter EmailID');
+            }
+            else if (document.getElementById('phonenumber').value == '') {
+                swal('Please Enter Phone number');
+            }
+            else if (document.getElementById('MessageID').value == '') {
+                swal('Please Enter Message');
+            }
+            else {
+                var reg = /^[\w._-]+[+]?[\w._-]+@[\w.-]+\.[a-zA-Z]{2,6}$/;
+                var isemailID = document.getElementById("EmailAddressID").value;
+                if (reg.test(isemailID) == false) {
+                    swal('Please enter a valid email.');
+                } else {
+                    var firstName = document.getElementById('FirstNameID').value;
+                    var emailAddress = document.getElementById('EmailAddressID').value;
+                    var phoneNumber = document.getElementById('phonenumber').value;
+                    var message = document.getElementById('MessageID').value;
+                    var emailBody = `
             <p>Dear Team,</p>
             <p>We have received an enquiry from the website. Below are the details:</p>
             <table  cellpadding="5" cellspacing="0" style="border-collapse: collapse;">
@@ -2104,33 +2130,33 @@
             <p>Best regards,<br>Website Enquiry Form</p>
         `;
 
-                $.ajax({
-                    url: "https://103.12.1.103/AmazeAPI/Master/SendEmail",
-                    type: "POST",
-                    contentType: "application/json",
-                    data: JSON.stringify({
-                        "To": "sales@amazeone.com.au",
-                        "CC": ["judson@amazeinc.in"],
-                        "BCC": [],
-                        "Subject": "Enquiry from website",
-                        "Body": emailBody 
-                    }),
-                    success: function (response) {
-                        swal('Thank you. Our team will get back to you soon.');
+                    $.ajax({
+                        url: "https://103.12.1.103/AmazeAPI/Master/SendEmail",
+                        type: "POST",
+                        contentType: "application/json",
+                        data: JSON.stringify({
+                            "To": "sales@amazeone.com.au",
+                            "CC": ["judson@amazeinc.in"],
+                            "BCC": [],
+                            "Subject": "Enquiry from website",
+                            "Body": emailBody
+                        }),
+                        success: function (response) {
+                            swal('Thank you. Our team will get back to you soon.');
 
-                        document.getElementById("FirstNameID").value = '';
-                        document.getElementById("EmailAddressID").value = '';
-                        document.getElementById("phonenumber").value = '';
-                        document.getElementById("MessageID").value = '';
-                    },
-                    error: function (xhr, status, error) {
-                        swal('There was an error sending the email. Please try again later.');
-                        console.error("Error sending email:", xhr.responseText);
-                    }
-                });
+                            document.getElementById("FirstNameID").value = '';
+                            document.getElementById("EmailAddressID").value = '';
+                            document.getElementById("phonenumber").value = '';
+                            document.getElementById("MessageID").value = '';
+                        },
+                        error: function (xhr, status, error) {
+                            swal('There was an error sending the email. Please try again later.');
+                            console.error("Error sending email:", xhr.responseText);
+                        }
+                    });
+                }
             }
         }
-    }
     </script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
