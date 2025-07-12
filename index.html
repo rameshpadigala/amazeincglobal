@@ -121,6 +121,72 @@
             .showinmob {
                 display: block !important;
             }
+
+            .slide {
+                flex: 0 0 100%;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                padding: 20px;
+                /* background: linear-gradient(white, #E6FAFE); */
+                border-radius: 20px;
+                scroll-snap-align: start;
+                animation: slideAnimation 20s infinite;
+                background-size: 100% 100%;
+                background-position: center;
+                background-repeat: no-repeat; 
+                width: 100%;
+                height: 250px;
+            }
+
+            .carousel {
+                display: flex;
+                transition: transform 0.5s ease-in-out;
+                /* animation: slideAnimation 5s infinite; */
+            }
+
+
+            .carousel-btn {
+                border: 2px solid #003366;
+                border-radius: 20px;
+                background: none;
+                color: #003366;
+                padding: 8px 15px;
+                cursor: pointer;
+                z-index: 1000;
+                transition: background-color 0.3s, color 0.3s;
+            }
+
+            .carousel-btn:hover {
+                background: #003366 !important;
+                color: white !important;
+            }
+
+            .carousel-dots {
+                display: flex;
+                justify-content: center;
+                margin-top: 10px;
+            }
+
+            .carousel-dot {
+                width: 12px;
+                height: 12px;
+                margin: 0 5px;
+                background-color: transparent;
+                border: 2px solid #717171;
+                border-radius: 50%;
+                display: inline-block;
+                cursor: pointer;
+                transition: background-color 0.3s ease, transform 0.3s ease;
+            }
+
+            .carousel-dot.active {
+                background-color: darkblue;
+                transform: scale(1.2);
+                border: 2px solid darkblue;
+            }
+
+
         }
 
         @media only screen and (min-width: 600px) {
@@ -1721,8 +1787,9 @@
         .carousel {
             display: flex;
             transition: transform 0.5s ease-in-out;
-            /* animation: slideAnimation 20s infinite; */
+            /* animation: slideAnimation 5s infinite; */
         }
+
 
         .carousel-btn {
             border: 2px solid #003366;
@@ -1776,16 +1843,14 @@
 
 
         .slide {
+
             min-width: 100%;
-            height: 65vh;
             display: flex;
             align-items: center;
-            justify-content: flex-start;
+            justify-content: center;
             padding: 20px;
+            margin-left: 5px;
             /* background: linear-gradient(white, #E6FAFE); */
-            border-radius: 20px;
-            text-align: center;
-            margin-left: 29px;
         }
 
         /* Add the animation keyframes for slide animation */
@@ -1921,6 +1986,8 @@
         .carousel {
             display: flex;
             width: 100%;
+
+
         }
 
         .slidemobile-webdigicard-content {
@@ -2220,16 +2287,17 @@
                                                     <p style="font-size: 14px; ">School Management Software</p>
                                                 </div>
 
-                                                
+
                                                 <div class="col-lg-3 me-4 mt-3 card dropdowncard"
                                                     onclick="window.location.href='digiCliniqERP.html'">
                                                     <div class="cardbox">
                                                         <h4>digiCliniqERP</h4>
-                                                        <img src="img\products\digicliniqERPicon.svg" style="width:40px" />
+                                                        <img src="img\products\digicliniqERPicon.svg"
+                                                            style="width:40px" />
                                                     </div>
                                                     <p style="font-size: 14px; ">digiCliniqERP Management Software</p>
                                                 </div>
-                                                
+
                                             </div>
                                         </div>
                                         <div class="col-lg-3">
@@ -2447,50 +2515,93 @@
 
 
     <main style="margin-top:70px">
-        <div class="row">
-            <div class="col-1"></div>
+        <!-- <div class="row">
+            <div class="col-lg-1"> phghdhfgfgfdgfgfgfgfgf</div>
 
-            <div class="col-10 carousel mt-5">
-                <div class="slide" id="slide1">
-                    <img src="img\index\digiclinic_carousel(1).png" alt="" style="width:95%; height:100%;">
+            <div class="col-lg-8 carousel mt-5">
+                <div class="slide" id="slid1">
+                    <img src="img\index\digiclinic_carousel(1).png" alt="" style="width:100%; height:100%;">
 
                 </div>
 
                 <div class="slide" id="slide2">
-                    <img src="img\index\digievent_carousel(1).png" alt="" style="width:95%; height:100%;">
+                    <img src="img\index\digievent_carousel(1).png" alt="" style="width:100%; height:100%;">
 
                 </div>
 
 
                 <div class="slide" id="slide3">
-                    <img src="img\index\digiclinicerp_carousel(1).png" alt="" style="width:95%; height:100%;">
+                    <img src="img\index\digiclinicerp_carousel(1).png" alt="" style="width:100%; height:100%;">
 
                 </div>
 
                 <div class="slide" id="slide4">
-                    <img src="img\index\digioffice_carousel.png" alt="" style="width:95%; height:100%;">
+                    <img src="img\index\digioffice_carousel.png" alt="" style="width:100%; height:100%;">
 
                 </div>
 
                 <div class="slide" id="slide5">
-                    <img src="img\index\digicrm_carousel(1).png" alt="" style="width:95%; height:100%;">
+                    <img src="img\index\digicrm_carousel(1).png" alt="" style="width:100%; height:100%;">
 
                 </div>
             </div>
             <div class="carousel-controls">
-                <!-- <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button> -->
+                <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
                 <div class="carousel-dots">
                     <!-- 5 dots -->
-                    <span class="carousel-dot" onclick="moveSlideTo(0)"></span>
+        <!-- <span class="carousel-dot" onclick="moveSlideTo(0)"></span>
                     <span class="carousel-dot" onclick="moveSlideTo(1)"></span>
                     <span class="carousel-dot" onclick="moveSlideTo(2)"></span>
                     <span class="carousel-dot" onclick="moveSlideTo(3)"></span>
                     <span class="carousel-dot" onclick="moveSlideTo(4)"></span>
                 </div>
-                <!-- <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button> -->
+                <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
             </div>
-            <div class="col-1"></div>
+
+            <div class="col-lg-1"> jgfhdhffjhgfhjgfhj</div>
+        </div> -->
+
+        <div class="row">
+            <!-- <div class="col-lg-1"></div> -->
+            <div class="col-lg-12">
+                <div class="carousel mt-5">
+                    <!-- <div class="carousel"> -->
+                    <div class="slide">
+                        <img class="" src="img/index/digiclinic_carousel(1).png" alt="" style="width: 100%;">
+                    </div>
+                    <div class="slide">
+                        <img class="" src="img/index/digievent_carousel(1).png" alt="" style="width: 100%;">
+                    </div>
+                    <div class="slide">
+                        <img class="" src="img/index/digiclinicerp_carousel(1).png" alt="" style="width: 100%;">
+                    </div>
+                    <div class="slide">
+                        <img class="" src="img/index/digioffice_carousel.png" alt="" style="width: 100%;">
+                    </div>
+                    <div class="slide">
+                        <img class="" src="img/index/digicrm_carousel(1).png" alt="" style="width: 100%;">
+                    </div>
+                    <!-- </div> -->
+
+                </div>
+                <div class="carousel-controls">
+                    <!-- <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button> -->
+                    <div class="carousel-dots">
+                        <!-- 5 dots -->
+                        <span class="carousel-dot" onclick="moveSlideTo(0)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(1)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(2)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(3)"></span>
+                        <span class="carousel-dot" onclick="moveSlideTo(4)"></span>
+                    </div>
+                    <!-- <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button> -->
+                </div>
+
+            </div>
+            <!-- <div class="col-lg-1"></div> -->
         </div>
+
+
         <div class="row">
             <div id="myModal" class="modal">
                 <div class="modal-content">
