@@ -19,7 +19,8 @@
         gtag('js', new Date());
 
         gtag('config', 'G-VSEZWV53Q3');
-    </script> <link href="img/common/urlicon.png" rel="icon">
+    </script>
+    <link href="img/common/urlicon.png" rel="icon">
 
     <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -1098,6 +1099,12 @@
             background-image: url("img/products/ic-digiFMS.svg");
         }
 
+        #Products-menu .ten:after {
+            background-image: url("img/products/ic-digicliniqERPicon.svg");
+
+        }
+
+
         #Services-menu li {
             position: relative;
             padding-left: 30px;
@@ -1202,16 +1209,16 @@
         }
 
         .dropdown-content {
-    display: none;
-    position: absolute;
-    top: 33px;
-    background-size: cover;
-    background-color: #fff;
-    min-width: 120rem;
-    min-height: 20rem;
-    z-index: 1;
-    transform: translateX(-45%);
-}
+            display: none;
+            position: absolute;
+            top: 33px;
+            background-size: cover;
+            background-color: #fff;
+            min-width: 120rem;
+            min-height: 30rem;
+            z-index: 1;
+            transform: translateX(-45%);
+        }
 
         .dropdown-content label {
             color: grey;
@@ -1283,9 +1290,9 @@
         }
 
         .card:hover {
-    background-color: #336699;
-    color: #fff;
-}
+            background-color: #336699;
+            color: #fff;
+        }
 
         .one label {
             font-size: 12px !important;
@@ -1405,6 +1412,16 @@
                                                     </div>
                                                     <p style="font-size: 14px; ">School Management Software</p>
                                                 </div>
+
+                                                <div class="col-lg-3 me-4 mt-3 card dropdowncard"
+                                                    onclick="window.location.href='digicliniqERP.html'">
+                                                    <div class="cardbox">
+                                                        <h4>digicliniqERP</h4>
+                                                        <img src="img/products/ic-digicliniqERPicon.svg"
+                                                            style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">digicliniqERP Management Software</p>
+                                                </div>
                                             </div>
                                         </div>
                                         <div class="col-lg-3">
@@ -1427,41 +1444,53 @@
                                     <div class="row mt-3">
                                         <div class="col-lg-9">
                                             <div class="row">
-                                                <div class="col-lg-3 me-4 card" onclick="window.location.href='mobile-app-development.html'">
-    <div class="cardbox">
-        <h5>Mobile App Development</h5>
-        <img src="img/services/mobApp.svg" style="width:40px;height:45px" />
-    </div>
-    <p style="font-size:14px;">Transform Your Ideas into Powerful Mobile Apps with Our Expert Development Services</p>
-</div>
-<div class="col-lg-3 me-4 card" onclick="window.location.href='web-app-development.html'">
-    <div class="cardbox">
-        <h5>Web App Development</h5>
-        <img src="img/services/webApp.svg" style="width:40px;height:45px" />
-    </div>
-    <p style="font-size: 14px; ">Unlock the Full Potential of Web Technology with Our Cutting-Edge Web App Development</p>
-</div>
-<div class="col-lg-3 me-4 card" onclick="window.location.href='amaze-starter-kit.html'">
-    <div class="cardbox">
-        <h5>Amaze Starter Kit</h5>
-        <img src="img/services/amazeKit.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Get Your App Off the Ground with our Comprehensive Amaze Starter Kit</p>
-</div>
-<div class="col-lg-3 me-4 mt-3 card" onclick="window.location.href='application-testing.html'">
-    <div class="cardbox">
-        <h5>Application Testing</h5>
-        <img src="img/services/apptesting.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Ensure Flawless Performance and Exceptional Quality with Our Application Testing Services</p>
-</div>
-<div class="col-lg-3 me-4 mt-3 card" onclick="window.location.href='digital-marketing.html'">
-    <div class="cardbox">
-        <h5>digital Marketing</h5>
-        <img src="img/services/digitalMarket.svg" style="width:40px" />
-    </div>
-    <p style="font-size: 14px; ">Expert digital marketing for business success</p>
-</div>
+                                                <div class="col-lg-3 me-4 card"
+                                                    onclick="window.location.href='mobile-app-development.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Mobile App Development</h5>
+                                                        <img src="img/services/mobApp.svg"
+                                                            style="width:40px;height:45px" />
+                                                    </div>
+                                                    <p style="font-size:14px;">Transform Your Ideas into Powerful Mobile
+                                                        Apps with Our Expert Development Services</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 card"
+                                                    onclick="window.location.href='web-app-development.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Web App Development</h5>
+                                                        <img src="img/services/webApp.svg"
+                                                            style="width:40px;height:45px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Unlock the Full Potential of Web
+                                                        Technology with Our Cutting-Edge Web App Development</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 card"
+                                                    onclick="window.location.href='amaze-starter-kit.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Amaze Starter Kit</h5>
+                                                        <img src="img/services/amazeKit.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Get Your App Off the Ground with our
+                                                        Comprehensive Amaze Starter Kit</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 mt-3 card"
+                                                    onclick="window.location.href='application-testing.html'">
+                                                    <div class="cardbox">
+                                                        <h5>Application Testing</h5>
+                                                        <img src="img/services/apptesting.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Ensure Flawless Performance and
+                                                        Exceptional Quality with Our Application Testing Services</p>
+                                                </div>
+                                                <div class="col-lg-3 me-4 mt-3 card"
+                                                    onclick="window.location.href='digital-marketing.html'">
+                                                    <div class="cardbox">
+                                                        <h5>digital Marketing</h5>
+                                                        <img src="img/services/digitalMarket.svg" style="width:40px" />
+                                                    </div>
+                                                    <p style="font-size: 14px; ">Expert digital marketing for business
+                                                        success</p>
+                                                </div>
                                                 <!-- <div class="col-lg-3 me-4 mt-3 card"
                                                     onclick="window.location.href='ecommerce-seo-services.html'">
                                                     <div class="cardbox">
@@ -1563,6 +1592,7 @@
                             <li class="two"><a href="digiclinic.html">digiClinic</a></li>
                             <li class="six"><a href="digilms.html">digiLMS</a></li>
                             <li class="seven"><a href="digicrm.html">digiCRM</a></li>
+                            <li class="ten"><a href="digiCliniqERP.html">digiCliniqERP</a></li>
                         </ul>
                     </li>
 
@@ -1840,7 +1870,7 @@
             }
 
         </script>
-          <div class="stats-section">
+        <div class="stats-section">
             <p style="color:white;text-align:center">We’re On A Mission</p>
             <h2>Our mission is to Empower Businesses to Scale Faster Than Ever with Innovation and Technology.</h2>
             <div class="stats-container mt-5">
@@ -1874,7 +1904,8 @@
                 <p style="color:#fff">CONNECT WITH US</p>
                 <h1 class="mt-2" style="color:#fff"><b>Talk to our experts today and start your Transformation.</b></h1>
                 <label class="mt-2" style="color:#fff">
-                    Book a personalized demo and discover how Amaze One empowers you with the insights  <br /> to set the right goals and the tools to achieve them seamlessly.
+                    Book a personalized demo and discover how Amaze One empowers you with the insights <br /> to set the
+                    right goals and the tools to achieve them seamlessly.
                 </label><br />
                 <button class="submibtn mt-3" style="color:#fff;margin-bottom:10px"
                     onclick="window.location.href='reach-us.html'">
@@ -1922,6 +1953,7 @@
                     <li><a href="digiclinic.html">digiClinic</a></li>
                     <li><a href="digihospital.html">digiHospital</a></li>
                     <li><a href="digiSchool.html">digiSchool</a></li>
+                    <li><a href="digiCliniqERP.html">digiCliniqERP</a></li>
                 </ul>
             </div>
         </div>
