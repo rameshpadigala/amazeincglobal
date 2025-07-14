@@ -182,15 +182,9 @@
                 transition: background-color 0.3s ease, transform 0.3s ease;
             }
 
-            /* .carousel-dot.active {
-                background-color: darkblue;
-                transform: scale(1.2);
-                border: 2px solid darkblue;
-            } */
-
-            .carousel-dot.active:hover {
-                background-color: darkblue;
-                transform: scale(1.2);
+            .carousel-btn:hover {
+                background: #003366 !important;
+                color: white !important;
             }
 
             .carousel-controls {
@@ -1831,17 +1825,29 @@
             transition: background-color 0.3s ease, transform 0.3s ease;
         }
 
-    
-        .carousel-dot {
-            width: 12px;
-            height: 12px;
-            margin: 0 5px;
-            background-color: transparent;
-            border: 2px solid #717171;
-            border-radius: 50%;
-            display: inline-block;
+
+        .carousel-btn {
+            border: 2px solid #003366;
+            border-radius: 20px;
+            background: none;
+            color: #003366;
+            padding: 8px 15px;
             cursor: pointer;
-            transition: background-color 0.3s ease, transform 0.3s ease;
+            z-index: 1000;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .carousel-btn:hover {
+            background: #003366 !important;
+            color: white !important;
+        }
+
+        .carousel-controls {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
         }
 
         .carousel-controls {
@@ -2611,7 +2617,7 @@
         </div>
 
 
-       
+
 
         <script>
             let currentIndex = 0;
