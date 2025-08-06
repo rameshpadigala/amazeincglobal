@@ -159,10 +159,6 @@
                 transition: background-color 0.3s, color 0.3s;
             }
 
-            .carousel-btn:hover {
-                background: #003366 !important;
-                color: white !important;
-            }
 
             .carousel-dots {
                 display: flex;
@@ -1801,6 +1797,11 @@
             /* animation: slideAnimation 5s infinite; */
         }
 
+        .carousel-dot.active {
+            background-color: #003366;
+            border-color: #003366;
+            transform: scale(1.2);
+        }
 
         .carousel-btn:hover {
             background: #003366 !important;
@@ -2621,12 +2622,14 @@
 
         <script>
             let currentIndex = 0;
-            // const track = document.querySelectorAll('.carousel');
-            //const articles = document.querySelectorAll('.article-container');
+
             const dots = document.querySelectorAll('.carousel-dot');
             const track = document.querySelector('.carousel');
             const slides = Array.from(document.querySelectorAll('.slide'));
             const totalSlides = slides.length;
+
+            // Optional: only if you're showing/hiding external content per slide
+            const articles = document.querySelectorAll('.article-container');
 
             function moveSlide(step) {
                 let newIndex = currentIndex + step;
@@ -2638,20 +2641,31 @@
             function moveSlideTo(index) {
                 currentIndex = index;
 
-                document.querySelector('.carousel').style.transform = `translateX(-${currentIndex * 100}%)`;
+                // Slide the carousel
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
 
-                articles.forEach(article => article.style.display = 'none');
-                articles[currentIndex].style.display = 'block';
+                // Optional: show/hide article content based on current slide
+                if (articles.length > 0) {
+                    articles.forEach((article, idx) => {
+                        article.style.display = idx === currentIndex ? 'block' : 'none';
+                    });
+                }
 
+                // Update active dot
                 dots.forEach(dot => dot.classList.remove('active'));
                 dots[currentIndex].classList.add('active');
             }
 
-            articles.forEach((article, index) => {
-                article.style.display = index === 0 ? 'block' : 'none';
-            });
+            // Initialize on load
+            window.addEventListener('DOMContentLoaded', () => {
+                if (articles.length > 0) {
+                    articles.forEach((article, idx) => {
+                        article.style.display = idx === 0 ? 'block' : 'none';
+                    });
+                }
 
-            dots[currentIndex].classList.add('active');
+                dots[currentIndex].classList.add('active');
+            });
         </script>
 
 
